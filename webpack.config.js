@@ -3,7 +3,7 @@ const webpack  = require('webpack');
 const HtmlWebpackPlugin = require('html-webpack-plugin');
 const MiniCssExtractPlugin = require('mini-css-extract-plugin');
 const { CleanWebpackPlugin } = require('clean-webpack-plugin');
-const FileIncludeWebpackPlugin = require('file-include-webpack-plugin')
+const HtmlWebpackPartialsPlugin = require('html-webpack-partials-plugin');
 
 module.exports = {
     mode: process.env.NODE_ENV,// development production
@@ -53,25 +53,26 @@ module.exports = {
         new MiniCssExtractPlugin({
             filename: "asset/css/[name][hash].css"
         }),
-        new CleanWebpackPlugin(),
-        new FileIncludeWebpackPlugin(
-            {
-                source: './', // relative path to your templates
-                replace: [{
-                    regex: /\[\[FILE_VERSION]]/, // additional things to replace
-                    to: 'v=1.0.0',
-                }],
-            },
-        ),
+        new CleanWebpackPlugin(),        
         new HtmlWebpackPlugin({//要多一頁html 就new一個HtmlWebpackPlugin 格式照下面填空就好
-            template: path.resolve(__dirname, './index.html'),
+            template: path.resolve(__dirname, './src/index.html'),
             filename: 'index.html',
             chunks: ['main'],//要多吃別支JS在後面新增就好 ex:['index','about']，先後順序有影響喔
         }),
         new HtmlWebpackPlugin({
-            template: path.resolve(__dirname, './about.html'),
+            template: path.resolve(__dirname, './src/about.html'),
             filename: 'about.html',
             chunks: ['main'],
+        }),
+        new HtmlWebpackPartialsPlugin({
+            path: path.join(__dirname, './src/layout/header.html'),
+            location: 'header',//要放入的html tag位置
+            template_filename: ['index.html','about.html']//需引用的頁面記得新增在這裡
+        }),
+        new HtmlWebpackPartialsPlugin({
+            path: path.join(__dirname, './src/layout/footer.html'),
+            location: 'footer',
+            template_filename: ['index.html']
         }),
     ],
     // devtool: 'source-map',// 開發完請刪掉pro裡的map檔或是先註解這個工具再建立發布包裝

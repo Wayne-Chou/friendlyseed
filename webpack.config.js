@@ -14,8 +14,8 @@ module.exports = {
     },
     output: {
         path: path.resolve(__dirname, 'pro'),
-        filename: 'asset/js/[name][hash].js',
-        assetModuleFilename: 'asset/images/[name][ext][query]',//圖檔輸出在pro的哪裡
+        filename: 'assets/js/[name][hash].js',
+        assetModuleFilename: 'storage/images/[name][ext][query]',//圖檔輸出在pro的哪裡
         publicPath: 'auto',
     },
     module: {
@@ -41,7 +41,7 @@ module.exports = {
                   {
                     loader: 'file-loader',
                     options: {
-                        name: 'asset/images/[name].[ext]'
+                        name: 'storage/images/[name].[ext]'
                     }
                   },
                 ],
@@ -65,7 +65,7 @@ module.exports = {
             jQuery: 'jquery'
         }),
         new MiniCssExtractPlugin({
-            filename: "asset/css/[name][hash].css"
+            filename: "assets/css/[name][hash].css"
         }),
         new CleanWebpackPlugin(),        
         new HtmlWebpackPlugin({//要多一頁html 就new一個HtmlWebpackPlugin 格式照下面填空就好

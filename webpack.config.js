@@ -9,17 +9,19 @@ module.exports = {
     mode: process.env.NODE_ENV,// development production
     entry: {//頁面檔名:"對應檔名路徑"
         main: './src/sass/style.scss',
-        // index: './src/js/index.js',
+        index: './src/js/index.js',
         // about: './src/js/about.js',
     },
     output: {
         path: path.resolve(__dirname, 'pro'),
         filename: 'asset/js/[name][hash].js',
+        assetModuleFilename: 'asset/images/[name][ext][query]',//圖檔輸出在pro的哪裡
+        publicPath: 'auto',
     },
     module: {
         rules: [
             {
-                test: /\.(css|sass|scss)$/i,
+                test: /\.(scss|sass)$/,
                 use: [MiniCssExtractPlugin.loader,"css-loader",
                 {
                     loader: "postcss-loader",
@@ -30,10 +32,22 @@ module.exports = {
                             ],
                         },
                     },
-                  },"sass-loader"],
+                },"sass-loader"],
             },
             {
-                test: /\.m?js$/,
+                test: /\.(png|jpe?g|gif|svg|webp)$/,
+                dependency: { not: ['url'] },
+                use: [
+                  {
+                    loader: 'file-loader',
+                    options: {
+                        name: 'asset/images/[name].[ext]'
+                    }
+                  },
+                ],
+            },
+            {
+                test: /\.js$/,
                 exclude: /(node_modules|bower_components)/,
                 use: {
                     loader: 'babel-loader',
@@ -57,7 +71,7 @@ module.exports = {
         new HtmlWebpackPlugin({//要多一頁html 就new一個HtmlWebpackPlugin 格式照下面填空就好
             template: path.resolve(__dirname, './src/index.html'),
             filename: 'index.html',
-            chunks: ['main'],//要多吃別支JS在後面新增就好 ex:['index','about']，先後順序有影響喔
+            chunks: ['main','index'],//要多吃別支JS在後面新增就好 ex:['index','about']，先後順序有影響喔
         }),
         new HtmlWebpackPlugin({
             template: path.resolve(__dirname, './src/about.html'),

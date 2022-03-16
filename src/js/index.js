@@ -1,4 +1,1 @@
-import '../css/index.css'
-import '../css/index.css'
-
-console.log(1)
+import Group from '../img/Group.png'

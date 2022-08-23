@@ -15,7 +15,7 @@ module.exports = {
     output: {
         path: path.resolve(__dirname, 'pro'),
         filename: 'assets/js/[name][hash].js',
-        assetModuleFilename: 'storage/images/[name][ext][query]',//圖檔輸出在pro的哪裡
+        assetModuleFilename: 'storage/images/resources/[name][ext][query]',//圖檔輸出在pro的哪裡
         publicPath: 'auto',
     },
     module: {
@@ -41,7 +41,7 @@ module.exports = {
                   {
                     loader: 'file-loader',
                     options: {
-                        name: 'storage/images/[name].[ext]'
+                        name: 'storage/images/resources/[name].[ext]'
                     }
                   },
                 ],

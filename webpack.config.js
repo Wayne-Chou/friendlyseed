@@ -41,7 +41,7 @@ module.exports = {
                   {
                     loader: 'file-loader',
                     options: {
-                        name: 'storage/images/resources/[name].[ext]'
+                        name: 'assets/img/[name].[ext]'
                     }
                   },
                 ],

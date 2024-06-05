@@ -93,7 +93,7 @@ module.exports = {
     ],
     // devtool: 'source-map',// 開發完請刪掉pro裡的map檔或是先註解這個工具再建立發布包裝
     devServer:{
-        host: 'localhost',
+        host: '0.0.0.0',
         port: 8080,
         open: true
     },

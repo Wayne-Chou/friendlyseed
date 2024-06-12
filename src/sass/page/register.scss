@@ -1,0 +1,128 @@
+.register{
+    max-width: 1170px;
+    width: 100%;
+    background: #FFFFFF;
+    margin: 0 auto;
+    padding: 50px 100px;
+    border-radius: 10px;
+    
+    .register-titlle{
+    color: #00A0E9;
+    font-family: "Noto Sans TC";
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 1.5px;
+    text-align: center;
+    margin-bottom: 30px;
+    }
+    .form-inputbox{
+        display: flex;
+        gap:30px;
+        
+        .inputbox{
+            flex: 1;
+            margin-bottom: 30px;
+            width: 100%;
+            
+            label{
+                margin-bottom: 15px;
+                position: relative;
+                &::after{
+                    content: "*";
+                    display: inline-block;
+                    width: 5px;
+                    height: 5px;
+                    color:#FF2828;
+                    margin: 0;
+                    position: absolute;
+                    top: 0;
+                }
+            }
+             input[type='radio']{
+                display: none;
+            }
+            .radio{
+                margin: 0;
+                display: inline-block;
+                border-radius: 2px;
+                border: 1px solid #C6C6C6;
+                background: #FFF;
+                padding: 10px 15px;
+                &::after{
+                    content: "";
+                    
+                }
+            }
+            input[type="radio"]:checked + .radio{
+                background: #00A0E9;
+                color:#FFF;
+                border: 1px solid transparent;
+            }
+            .input{
+                width: 100%;
+                height: 40px;
+                border:1px solid #C6C6C6;
+            }
+            .radio-box{
+                display: flex;
+                gap: 15px;
+            }
+            select{
+                width: 100%;
+                height: 40px;
+                border:1px solid #C6C6C6;
+            }
+        }
+        .checkedPassword{
+            flex:0.5;
+            margin-right: 30px;
+        }
+       
+    }
+     .btn-box{
+            max-width: 200px;
+            width: 100%;
+            margin: 0 auto;
+             .register-btn{
+                width: 100%;
+                border:none;
+                border-radius: 80px;
+                background: #F39800;
+                padding: 10px 70px;
+                color: #FFF;
+                font-family: "Noto Sans TC";
+                font-size: 18px;
+                font-style: normal;
+                font-weight: 400;
+                line-height: normal;
+                letter-spacing: 0.18px;
+             }
+        }
+}
+
+
+@media(max-width:1024px){
+    .register{
+        width: auto;
+        margin: 0 20px;
+        padding: 50px;
+    }
+}
+
+@media(max-width:560px){
+    .register{
+        padding: 20px;
+        .form-inputbox{
+            flex-wrap: wrap;
+            .inputbox{
+                flex:auto;
+            }
+            .checkedPassword{
+                flex:auto;
+                margin-right: 0;
+            }
+        }
+    }
+}

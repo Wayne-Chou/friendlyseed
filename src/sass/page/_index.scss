@@ -3,11 +3,11 @@ body{
     overflow-x: hidden;
 }
 .content{
-   max-width: 960px;
+   max-width: 1097px;
    width: 100%;
    margin: 0 auto;
     .content-img{
-        max-width: 960px;
+       
         width: 100%;
        img{
         width: 100%;
@@ -24,5 +24,47 @@ body{
      letter-spacing: 0.16px;
      color: #FFF;
      text-align: justify;
+     margin-bottom: 40px;
+    }
+    .startBtn-box{
+        max-width: 600px;
+        width: 100%;
+        display: flex;
+        margin: 0 auto;
+        justify-content: center;
+        gap:40px;
+        button{
+            border: 3px solid #FFF;
+            background:  #FFEE57;
+            padding: 8px 70px;
+            color: #00A4C5;
+
+            font-family: "Noto Sans TC";
+            font-size: 30px;
+            font-style: normal;
+            font-weight: 700;
+            line-height: normal;
+            letter-spacing: 1.5px;
+        }
+    }
+}
+
+
+@media(max-width:1500px){
+    .content{
+        padding: 0 20px;
+    }
+}
+
+
+@media(max-width:680px){
+    .startBtn-box{
+        flex-wrap: wrap;
+        div{
+            width: 100%;
+            button{
+                width: 100%;
+            }
+        }
     }
 }

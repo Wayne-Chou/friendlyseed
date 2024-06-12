@@ -40,3 +40,10 @@
         letter-spacing: 0.12px;
     }
 }
+
+@media(max-width:1500px){
+    .footer{
+        flex-wrap: wrap;
+        padding: 120px 20px 30px;
+    }
+}

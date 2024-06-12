@@ -6,6 +6,12 @@
   margin: 0 auto;
   width: 100%;
   max-width: 1600px;
+  .hader-img{
+    max-width: 250px;
+    img{
+      width: 100%;
+    }
+  }
   .hamburger-icon {
     
     background: #FFFFFF;
@@ -28,6 +34,7 @@
     right: 0;
     background: #FFEE57;
     display: none;
+    z-index: 5;
     .items{
       padding: 100px 0 576px;
       .item{
@@ -67,5 +74,17 @@
     }
      
     
+  }
+}
+@media(max-width:460px){
+  .header{
+    .header-nav{
+      .items{
+        .item{
+          padding: 20px 50px;
+        }
+        
+      }
+    }
   }
 }

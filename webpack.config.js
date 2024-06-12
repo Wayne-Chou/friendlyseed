@@ -86,13 +86,19 @@ module.exports = {
             filename: 'login.html',
             chunks: ['login','index','main'],
         }),
+        new HtmlWebpackPlugin({
+            template: path.resolve(__dirname, './src/register.html'),
+            minify: false,
+            filename: 'register.html',
+            chunks: ['index','main'],
+        }),
 
 
 
         new HtmlWebpackPartialsPlugin({
             path: path.join(__dirname, './src/layout/header.html'),
             location: 'header',//要放入的html tag位置
-            template_filename: ['index.html','about.html','login.html']//需引用的頁面記得新增在這裡
+            template_filename: ['index.html','about.html','login.html','register.html']//需引用的頁面記得新增在這裡
         }),
         new HtmlWebpackPartialsPlugin({
             path: path.join(__dirname, './src/layout/footer.html'),
@@ -102,7 +108,7 @@ module.exports = {
          new HtmlWebpackPartialsPlugin({
             path: path.join(__dirname, './src/layout/head.html'),
             location: 'head',
-            template_filename: ['index.html','about.html','login.html']
+            template_filename: ['index.html','about.html','login.html','register.html']
         }),
     ],
     // devtool: 'source-map',// 開發完請刪掉pro裡的map檔或是先註解這個工具再建立發布包裝

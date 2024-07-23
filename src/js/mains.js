@@ -1,0 +1,44 @@
+
+import good from '../img/good博士.webp'
+import accessibility from '../img/無障礙.webp'
+import homepicture from '../img/首頁圖.webp'
+import indexBac from '../img/首頁背景.webp'
+import gameill1 from '../img/game-ill1.webp'
+import gameill2 from '../img/game-ill2.webp'
+import gameill3 from '../img/game-ill3.webp'
+import gameill4 from '../img/game-ill4.webp'
+import gameill5 from '../img/game-ill5.webp'
+import logregbac from '../img/登入註冊背景.webp'
+import choImg1 from '../img/choImg1.webp'
+import choImg2 from '../img/choImg2.webp'
+import choImg3 from '../img/choImg3.webp'
+import choImg4 from '../img/choImg4.webp'
+import choosetext from '../img/choose-text.webp'
+import Transitions from '../img/動畫圖1.webp'
+import role1 from '../img/role1.webp'
+import role2 from '../img/role2.webp'
+
+
+
+let hamburgerIcon = document.querySelector(".hamburger-icon");
+let headerNav = document.querySelector(".header-nav");
+let illustrateBtn = document.querySelector(".illustrate-btn")
+let gameillustrate = document.querySelector(".game-illustrate");
+let closeIcons = document.querySelectorAll(".fa-x");
+
+hamburgerIcon.addEventListener("click", () => {
+  headerNav.style.display = "block";
+});
+
+illustrateBtn.addEventListener("click", () => {
+  gameillustrate.style.display = "block";
+});
+
+closeIcons.forEach(closeIcon => {
+  closeIcon.addEventListener("click", () => {
+   
+    headerNav.style.display = "none";
+    gameillustrate.style.display = "none";
+  });
+});
+

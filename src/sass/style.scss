@@ -1,17 +1,19 @@
 //base
-@import 'base/var';
-@import 'base/reset';
-@import 'base/extend';
+@import "base/var";
+@import "base/reset";
+@import "base/extend";
 
 //mixins
-@import 'mixins/mixins';
+@import "mixins/mixins";
 
 //layout
-@import 'layout/footer';
-@import 'layout/header';
+@import "layout/footer";
+@import "layout/header";
 
 //page
-@import 'page/index';
-@import 'page/login.scss';
-@import 'page/register.scss';
-
+@import "page/index";
+@import "page/login.scss";
+@import "page/register.scss";
+@import "page/choose-unit.scss";
+@import "page/transitionsPage.scss";
+@import "page/choose-role.scss";

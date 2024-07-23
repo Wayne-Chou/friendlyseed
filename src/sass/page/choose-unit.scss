@@ -1,0 +1,38 @@
+.choose-box {
+  max-width: 1450px;
+  width: 100%;
+  margin: 0 auto;
+  min-height: 800px;
+  .choose-title {
+    color: #00a4c5;
+    text-align: center;
+    font-family: "Noto Sans TC";
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 0.32px;
+    margin-bottom: 80px;
+    text-shadow: 2px 2px 0 #fff, -2px -2px 0 #fff, -2px 2px 0 #fff,
+      2px -2px 0 #fff, 2px 0 0 #fff, -2px 0 0 #fff, 0 2px 0 #fff, 0 -2px 0 #fff;
+  }
+  .choose-item {
+    display: flex;
+    justify-content: space-between;
+    a {
+      width: 100%;
+      img {
+        width: 100%;
+        object-fit: cover;
+      }
+    }
+  }
+}
+
+.choose-text {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  max-width: 620px;
+  width: 100%;
+}

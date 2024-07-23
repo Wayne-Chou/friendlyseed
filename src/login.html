@@ -1,42 +1,96 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
-<head>
-</head>
-<body>
+  <head> </head>
+  <body class="login-reg-bac">
     <header></header>
-     <div class="login">
-        <div class="login-title">登入註冊</div>
-        <div class="login-des">使用帳號密碼登入</div>
+    <div class="login-style login">
+      <div class="login-title">登入註冊</div>
+      <div class="login-des">使用帳號密碼登入</div>
 
-        <div class="login-inputboxs">
-            <form class="login-form" action="">
-                <div class="form-group">
-                    <label for="username">帳號</label>
-                    <input class="input" type="text" id="username"  required>
-                </div>
-                <div class="form-group">
-                    <label for="password">密碼 </label>
-                    <input class="input" type="password" id="password"  required>
-                </div>
+      <div class="login-inputboxs">
+        <form class="login-form" action="">
+          <div class="form-group">
+            <label for="username">帳號</label>
+            <input class="input" type="text" id="username" required />
+          </div>
+          <div class="form-group">
+            <label for="password">密碼 </label>
+            <input class="input" type="password" id="password" required />
+          </div>
 
-
-                <div class="form-options">
-                    <div class="remember-me">
-                    <input type="checkbox" id="remember" >
-                    <label for="remember">記住我的帳號密碼</label>
-                    </div>
-                     <a href="#" class="forgot-password">忘記密碼?</a>
-                </div>
-                <div class="btn-box">
-                    <button class="login-btn">登入</button> 
-                </div>
-               <div class="register-box">
-                <span>沒有帳號嗎?</span><a href="register.html">趕快註冊入學！</a> 
-               </div>
-                
-            </form>
-          
-        </div>
+          <div class="form-options">
+            <div class="remember-me">
+              <input type="checkbox" id="remember" />
+              <label for="remember">記住我的帳號密碼</label>
+            </div>
+            <a href="#" class="forgot-password">忘記密碼?</a>
+          </div>
+          <div class="btn-box">
+            <button class="login-btn">登入</button>
+          </div>
+          <div class="register-box">
+            <span>沒有帳號嗎?</span><a href="register.html">趕快註冊入學！</a>
+          </div>
+        </form>
+      </div>
     </div>
-</body>
+
+    <div class="forget-password login-style">
+      <div class="login-title">忘記密碼</div>
+      <div class="login-inputboxs">
+        <form class="login-form" action="">
+          <div class="form-group">
+            <label for="email">電子郵件</label>
+            <input class="input" type="email" id="email" required />
+          </div>
+          <div class="btn-box">
+            <button class="login-btn forgetBtn">送出</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <div class="sendout login-style">
+      <div class="login-title">發送成功!</div>
+      <p>請檢查信箱開啟連結，您將會在電子郵件信箱中收到重設密碼的連結。</p>
+      </div>
+    </div>
+
+    <div class="login-style restPassword">
+      <div class="login-title">重設密碼</div>
+      <div class="login-inputboxs">
+        <form class="login-form" action="">
+          <div class="form-group">
+            <label for="password">新密碼 </label>
+            <input class="input" type="password" id="password" required />
+            <p class="pass-text">
+                密碼長度至少8字元長度以上、密碼必須包含至少一個數字 (0-9) 、
+                一個英文字母及一個特殊符號
+            </p>
+          </div>
+          
+          <div class="form-group">
+            <label for="restPassword">再次輸入密碼</label>
+            <input class="input" type="password" id="restPassword" required />
+          </div>
+          <div class="btn-box">
+            <button class="login-btn restBtn">設定</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    
+      <div class="login-style successPass">
+        <div class="login-title">成功修改密碼</div>
+        <div class="login-inputboxs">
+          <div class="btn-box">
+            <button class="login-btn successBtn">回到登入</button>
+          </div>
+        </div>
+      </div>
+
+<footer></footer>
+    
+  </body>
 </html>

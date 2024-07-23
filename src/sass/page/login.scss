@@ -1,157 +1,172 @@
-body{
-    background: orange;
-}
-.login{
-    max-width: 640px;
-    width: 100%;
-    margin: 0 auto;
-    background: #FFFFFF;
-    padding: 50px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    border-radius: 10px;
-    .login-title{
-        font-family: "Noto Sans TC";
-        font-size: 30px;
-        font-style: normal;
-        font-weight: 700;
-        line-height: normal;
-        letter-spacing: 1.5px;
-        color:#00A0E9;
-        margin-bottom: 30px;
+.login-style {
+  max-width: 640px;
+  width: 100%;
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  .login-title {
+    font-family: "Noto Sans TC";
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 1.5px;
+    color: #00a0e9;
+    margin-bottom: 30px;
+  }
+  .login-des {
+    font-family: "Noto Sans TC";
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0.12px;
+    color: #333;
+    margin-bottom: 30px;
+    position: relative;
+    &::before {
+      content: "";
+      display: inline-block;
+      width: 100%;
+      height: 1px;
+      background: #333;
+      position: absolute;
+      top: 50%;
+      right: 105%;
     }
-    .login-des{
+    &::after {
+      content: "";
+      display: inline-block;
+      width: 100%;
+      height: 1px;
+      background: #333;
+      position: absolute;
+      top: 50%;
+      left: 105%;
+    }
+  }
+  .login-inputboxs {
+    max-width: 480px;
+    width: 100%;
+    .form-group {
+      margin-bottom: 30px;
+      label {
+        margin-bottom: 15px;
+        position: relative;
+        &::after {
+          content: "*";
+          display: inline-block;
+          width: 5px;
+          height: 5px;
+          color: #ff2828;
+          margin: 0;
+          position: absolute;
+          top: 0;
+        }
+      }
+      .pass-text {
+        color: #c6c6c6;
         font-family: "Noto Sans TC";
         font-size: 15px;
         font-style: normal;
         font-weight: 400;
         line-height: normal;
         letter-spacing: 0.12px;
-        color:#333;
-        margin-bottom: 30px;
-        position: relative;
-        &::before{
-            content: "";
-            display: inline-block;
-            width: 100%;
-            height: 1px;
-            background: #333;
-            position: absolute;
-            top:50%;
-            right: 105%;
-            
-        }
-        &::after{
-            content: "";
-            display: inline-block;
-            width: 100%;
-            height: 1px;
-            background: #333;
-            position: absolute;
-            top:50%;
-            left: 105%;
-        }
+      }
     }
-    .login-inputboxs{
-        max-width: 480px;
+    .input {
+      width: 100%;
+      height: 40px;
+    }
+    .form-options {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 30px;
+    }
+    .forgot-password {
+      color: #333;
+      text-align: right;
+      font-family: "Noto Sans TC";
+      font-size: 15px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: normal;
+      letter-spacing: 0.12px;
+    }
+    .btn-box {
+      max-width: 200px;
+      width: 100%;
+      margin: 0 auto 30px;
+      .login-btn {
         width: 100%;
-        .form-group{
-            margin-bottom: 30px;
-            label{
-                margin-bottom: 15px;
-                position: relative;
-                &::after{
-                    content: "*";
-                    display: inline-block;
-                    width: 5px;
-                    height: 5px;
-                    color:#FF2828;
-                    margin: 0;
-                    position: absolute;
-                    top: 0;
-                }
-            }
+        border: 1px solid transparent;
+        border-radius: 80px;
+        padding: 10px;
+        background: #f39800;
+        color: #ffffff;
+        transition: all 0.3s;
+        &:hover {
+          background: #ffffff;
+          color: #f39800;
+          border: 1px solid #f39800;
         }
-        .input{
-            width: 100%;
-            height: 40px;
-        }
-        .form-options{
-            display: flex;
-            justify-content: space-between;
-            margin-bottom: 30px;
-        }
-        .forgot-password{
-            color: #333;
-            text-align: right;
-            font-family: "Noto Sans TC";
-            font-size: 15px;
-            font-style: normal;
-            font-weight: 400;
-            line-height: normal;
-            letter-spacing: 0.12px;
-            
-        }
-        .btn-box{
-            max-width: 200px;
-            width: 100%;
-            margin: 0 auto 30px;
-            .login-btn{
-                width: 100%;
-                border: 1px solid transparent;
-                border-radius: 80px;
-                padding: 10px 70px;
-                background: #F39800;
-                color:#FFFFFF;
-                transition: all .3s;
-                &:hover{
-                    background:#FFFFFF;
-                    color:#F39800;
-                    border:1px solid #F39800;
-                }
-            }
-        }
-        .register-box{
-            max-width: 250px;
-            width: 100%;
-            text-align: center;
-            margin: 0 auto;
-            span{
-            color: #333;
-            font-family: "Noto Sans TC";
-            font-size: 15px;
-            font-style: normal;
-            font-weight: 400;
-            line-height: normal;
-            letter-spacing: 0.12px;
-            margin-right: 15px;
-            display: inline-block;
-            }
-            a{
-            color: #333;
-            font-family: "Noto Sans TC";
-            font-size: 15px;
-            font-style: normal;
-            font-weight: 400;
-            line-height: normal;
-            letter-spacing: 0.12px;
-            }
-        }
-         
+      }
     }
+    .register-box {
+      max-width: 250px;
+      width: 100%;
+      text-align: center;
+      margin: 0 auto;
+      span {
+        color: #333;
+        font-family: "Noto Sans TC";
+        font-size: 15px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        letter-spacing: 0.12px;
+        margin-right: 15px;
+        display: inline-block;
+      }
+      a {
+        color: #333;
+        font-family: "Noto Sans TC";
+        font-size: 15px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        letter-spacing: 0.12px;
+      }
+    }
+  }
 }
-
-@media(max-width:540px){
-    .login{
-        width: auto;
-        margin: 0 20px;
-        padding: 20px;
-        .login-des{
-            &::before,&::after{
-                width: 60%;
-            }
-        }
+.forget-password {
+  display: none;
+}
+.sendout {
+  display: none;
+}
+.restPassword {
+  display: none;
+}
+.successPass {
+  display: none;
+}
+@media (max-width: 540px) {
+  .login {
+    width: auto;
+    margin: 0 20px;
+    padding: 20px;
+    .login-des {
+      &::before,
+      &::after {
+        width: 60%;
+      }
     }
+  }
 }

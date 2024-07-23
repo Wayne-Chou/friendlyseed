@@ -9,12 +9,12 @@ module.exports = {
     mode: process.env.NODE_ENV,// development production
     entry: {//頁面檔名:"對應檔名路徑"
         main: './src/sass/style.scss',
-        index: './src/js/index.js',
-        // about: './src/js/about.js',
+        mains: './src/js/mains.js',
+        
     },
     output: {
         path: path.resolve(__dirname, 'pro'),
-        filename: 'assets/js/[name][hash].js',
+        filename: 'assets/js/[name].js',
         assetModuleFilename: 'assets/img/[name][ext][query]',//圖檔輸出在pro的哪裡
         publicPath: 'auto',
     },
@@ -65,32 +65,47 @@ module.exports = {
             jQuery: 'jquery'
         }),
         new MiniCssExtractPlugin({
-            filename: "assets/css/[name][hash].css"
+            filename: "assets/css/[name].css"
         }),
         new CleanWebpackPlugin(),        
         new HtmlWebpackPlugin({//要多一頁html 就new一個HtmlWebpackPlugin 格式照下面填空就好
             template: path.resolve(__dirname, './src/index.html'),
             minify: false,//HTML壓縮用，true是壓縮、false是不壓縮
             filename: 'index.html',
-            chunks: ['main','index'],//要多吃別支JS在後面新增就好 ex:['index','about']，先後順序有影響喔
+            chunks: ['main','mains'],//要多吃別支JS在後面新增就好 ex:['index','about']，先後順序有影響喔
         }),
-        new HtmlWebpackPlugin({
-            template: path.resolve(__dirname, './src/about.html'),
-            minify: false,
-            filename: 'about.html',
-            chunks: ['main','index'],
-        }),
+       
         new HtmlWebpackPlugin({
             template: path.resolve(__dirname, './src/login.html'),
             minify: false,
             filename: 'login.html',
-            chunks: ['login','index','main'],
+            chunks: ['login','mains','main'],
         }),
         new HtmlWebpackPlugin({
             template: path.resolve(__dirname, './src/register.html'),
             minify: false,
             filename: 'register.html',
-            chunks: ['index','main'],
+            chunks: ['mains','main'],
+        }),
+
+         new HtmlWebpackPlugin({
+            template: path.resolve(__dirname, './src/choose-unit.html'),
+            minify: false,
+            filename: 'choose-unit.html',
+            chunks: ['mains','main'],
+        }),
+
+         new HtmlWebpackPlugin({
+            template: path.resolve(__dirname, './src/transitionsPage.html'),
+            minify: false,
+            filename: 'transitionsPage.html',
+            chunks: ['mains','main'],
+        }),
+         new HtmlWebpackPlugin({
+            template: path.resolve(__dirname, './src/choose-role.html'),
+            minify: false,
+            filename: 'choose-role.html',
+            chunks: ['mains','main'],
         }),
 
 
@@ -98,17 +113,17 @@ module.exports = {
         new HtmlWebpackPartialsPlugin({
             path: path.join(__dirname, './src/layout/header.html'),
             location: 'header',//要放入的html tag位置
-            template_filename: ['index.html','about.html','login.html','register.html']//需引用的頁面記得新增在這裡
+            template_filename: ['index.html','login.html','register.html','choose-unit.html','transitionsPage.html','choose-role.html']//需引用的頁面記得新增在這裡
         }),
         new HtmlWebpackPartialsPlugin({
             path: path.join(__dirname, './src/layout/footer.html'),
             location: 'footer',
-            template_filename: ['index.html']
+            template_filename: ['index.html','login.html','register.html','choose-unit.html','transitionsPage.html','choose-role.html']
         }),
          new HtmlWebpackPartialsPlugin({
             path: path.join(__dirname, './src/layout/head.html'),
             location: 'head',
-            template_filename: ['index.html','about.html','login.html','register.html']
+            template_filename: ['index.html','login.html','register.html','choose-unit.html','transitionsPage.html','choose-role.html']
         }),
     ],
     // devtool: 'source-map',// 開發完請刪掉pro裡的map檔或是先註解這個工具再建立發布包裝

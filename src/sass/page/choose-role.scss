@@ -1,0 +1,21 @@
+.choose-role-box {
+  min-height: 800px;
+  max-width: 810px;
+  width: 100%;
+  margin: 0 auto;
+  .choose-role-title {
+    text-align: center;
+    color: #fff;
+    font-family: "Noto Sans TC";
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 0.32px;
+    margin-bottom: 20px;
+  }
+  .choose-role-img-box {
+    display: flex;
+    justify-content: space-between;
+  }
+}

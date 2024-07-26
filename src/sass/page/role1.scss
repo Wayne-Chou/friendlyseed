@@ -1,0 +1,41 @@
+.action-img {
+  position: absolute;
+  top: 300px;
+  left: 200px;
+}
+
+.role1-box {
+  max-width: 960px;
+  width: 100%;
+  margin: 0 auto;
+  .role-pes {
+    display: flex;
+    gap: 10px;
+    .role-text1 {
+      align-self: center;
+    }
+    .role-text2 {
+      align-self: flex-end;
+    }
+  }
+  .role1-btns {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 40px;
+    a {
+      display: inline-block;
+      padding: 10px 70px;
+      background: #f39800;
+      text-decoration: none;
+      border-radius: 80px;
+      color: #fff;
+      font-family: "Noto Sans TC";
+      font-size: 18px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: normal;
+      letter-spacing: 0.18px;
+    }
+  }
+}

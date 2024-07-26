@@ -107,23 +107,28 @@ module.exports = {
             filename: 'choose-role.html',
             chunks: ['mains','main'],
         }),
-
+         new HtmlWebpackPlugin({
+            template: path.resolve(__dirname, './src/role1.html'),
+            minify: false,
+            filename: 'role1.html',
+            chunks: ['mains','main'],
+        }),
 
 
         new HtmlWebpackPartialsPlugin({
             path: path.join(__dirname, './src/layout/header.html'),
             location: 'header',//要放入的html tag位置
-            template_filename: ['index.html','login.html','register.html','choose-unit.html','transitionsPage.html','choose-role.html']//需引用的頁面記得新增在這裡
+            template_filename: ['index.html','login.html','register.html','choose-unit.html','transitionsPage.html','choose-role.html','role1.html']//需引用的頁面記得新增在這裡
         }),
         new HtmlWebpackPartialsPlugin({
             path: path.join(__dirname, './src/layout/footer.html'),
             location: 'footer',
-            template_filename: ['index.html','login.html','register.html','choose-unit.html','transitionsPage.html','choose-role.html']
+            template_filename: ['index.html','login.html','register.html','choose-unit.html','transitionsPage.html','choose-role.html','role1.html']
         }),
          new HtmlWebpackPartialsPlugin({
             path: path.join(__dirname, './src/layout/head.html'),
             location: 'head',
-            template_filename: ['index.html','login.html','register.html','choose-unit.html','transitionsPage.html','choose-role.html']
+            template_filename: ['index.html','login.html','register.html','choose-unit.html','transitionsPage.html','choose-role.html','role1.html']
         }),
     ],
     // devtool: 'source-map',// 開發完請刪掉pro裡的map檔或是先註解這個工具再建立發布包裝

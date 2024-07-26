@@ -17,6 +17,11 @@ import choosetext from '../img/choose-text.webp'
 import Transitions from '../img/動畫圖1.webp'
 import role1 from '../img/role1.webp'
 import role2 from '../img/role2.webp'
+import Liu1 from '../img/劉小帥.webp'
+import Liu2 from '../img/劉小帥文字1.webp'
+import Liu3 from '../img/劉小帥文字2.webp'
+import Liu4 from '../img/劉小帥名子.webp'
+import LiuAction from '../img/劉行動力圖.webp'
 
 
 

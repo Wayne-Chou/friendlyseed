@@ -22,7 +22,12 @@ import Liu2 from '../img/劉小帥文字1.webp'
 import Liu3 from '../img/劉小帥文字2.webp'
 import Liu4 from '../img/劉小帥名子.webp'
 import LiuAction from '../img/劉行動力圖.webp'
-
+import Liu5 from '../img/劉小帥平日圖1.webp'
+import Liu6 from '../img/劉小帥平日圖2.webp'
+import Liu7 from '../img/劉小帥平日圖3.webp'
+import Liu8 from '../img/劉小帥平日圖4.webp'
+import Liu9 from '../img/劉小帥假日圖.webp'
+import Liu10 from '../img/劉小帥減碳圖.webp'
 
 
 let hamburgerIcon = document.querySelector(".hamburger-icon");

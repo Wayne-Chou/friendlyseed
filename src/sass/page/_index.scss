@@ -4,6 +4,11 @@
   background-size: cover;
   background-position: center;
   overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.containerBox {
+  flex: 1;
 }
 .content {
   max-width: 1097px;

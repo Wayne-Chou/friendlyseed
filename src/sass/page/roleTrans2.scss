@@ -1,0 +1,65 @@
+.work-rest {
+  max-width: 1800px;
+  width: 100%;
+  min-height: 100vh;
+  margin: 0 auto;
+  position: relative;
+  .work-rest-title {
+    text-align: center;
+    margin: 40px 0 60px;
+    font-size: 40px;
+    color: #fff200;
+    font-weight: 600;
+    text-shadow: 2px 2px 0 #00577b, -2px -2px 0 #00577b, -2px 2px 0 #00577b,
+      2px -2px 0 #00577b, 2px 0 0 #00577b, -2px 0 0 #00577b, 0 2px 0 #00577b,
+      0 -2px 0 #00577b;
+  }
+
+  .work-rest-action-img {
+    position: absolute;
+  }
+  .work-img1 {
+    position: absolute;
+    left: 20%;
+  }
+  .work-img2 {
+    position: absolute;
+    left: 55%;
+  }
+  .work-img3 {
+    position: absolute;
+    right: 0;
+  }
+  .work-img4 {
+    position: absolute;
+    top: 30%;
+  }
+  .work-img5 {
+    position: absolute;
+    top: 50%;
+    left: 30%;
+  }
+  .work-img6 {
+    position: absolute;
+    top: 60%;
+    left: 57%;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 0;
+}
+
+::-webkit-scrollbar-track {
+  background-color: transparent;
+}
+
+@media (max-width: 1800px) {
+  .work-rest-box {
+    overflow-x: auto;
+    .work-rest {
+      width: 1800px;
+      min-height: 800px;
+    }
+  }
+}

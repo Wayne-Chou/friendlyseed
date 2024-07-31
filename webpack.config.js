@@ -119,22 +119,34 @@ module.exports = {
             filename: 'roleTrans2.html',
             chunks: ['mains','main'],
         }),
+         new HtmlWebpackPlugin({
+            template: path.resolve(__dirname, './src/roleTrans3.html'),
+            minify: false,
+            filename: 'roleTrans3.html',
+            chunks: ['mains','main'],
+        }),
+        new HtmlWebpackPlugin({
+            template: path.resolve(__dirname, './src/roleTrans4.html'),
+            minify: false,
+            filename: 'roleTrans4.html',
+            chunks: ['mains','main'],
+        }),
 
 
         new HtmlWebpackPartialsPlugin({
             path: path.join(__dirname, './src/layout/header.html'),
             location: 'header',//要放入的html tag位置
-            template_filename: ['index.html','login.html','register.html','choose-unit.html','transitionsPage.html','choose-role.html','roleTrans1.html','roleTrans2.html']//需引用的頁面記得新增在這裡
+            template_filename: ['index.html','login.html','register.html','choose-unit.html','transitionsPage.html','choose-role.html','roleTrans1.html','roleTrans2.html','roleTrans3.html','roleTrans4.html',]//需引用的頁面記得新增在這裡
         }),
         new HtmlWebpackPartialsPlugin({
             path: path.join(__dirname, './src/layout/footer.html'),
             location: 'footer',
-            template_filename: ['index.html','login.html','register.html','choose-unit.html','transitionsPage.html','choose-role.html','roleTrans1.html','roleTrans2.html']
+            template_filename: ['index.html','login.html','register.html','choose-unit.html','transitionsPage.html','choose-role.html','roleTrans1.html','roleTrans2.html','roleTrans3.html','roleTrans4.html',]
         }),
          new HtmlWebpackPartialsPlugin({
             path: path.join(__dirname, './src/layout/head.html'),
             location: 'head',
-            template_filename: ['index.html','login.html','register.html','choose-unit.html','transitionsPage.html','choose-role.html','roleTrans1.html','roleTrans2.html']
+            template_filename: ['index.html','login.html','register.html','choose-unit.html','transitionsPage.html','choose-role.html','roleTrans1.html','roleTrans2.html','roleTrans3.html','roleTrans4.html',]
         }),
     ],
     // devtool: 'source-map',// 開發完請刪掉pro裡的map檔或是先註解這個工具再建立發布包裝

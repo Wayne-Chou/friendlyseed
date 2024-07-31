@@ -1,0 +1,71 @@
+// 彈窗樣式
+.Pop-style {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  max-width: 1440px;
+  width: 100%;
+  transform: translate(-50%, -50%);
+  background: #eeeeee;
+  padding: 20px;
+  .Pop-title {
+    color: #00a0e9;
+    text-align: center;
+    font-family: "Noto Sans TC";
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 1.5px;
+  }
+  .Pop-content {
+    display: flex;
+    gap: 30px;
+    overflow-x: scroll;
+    padding-bottom: 10px;
+    &::after {
+      content: "";
+      background-image: url("../img/arrow.webp");
+      background-repeat: no-repeat;
+      background-size: cover;
+      display: inline-block;
+      height: 11px;
+      width: 135px;
+      position: absolute;
+      bottom: 118px;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+    img {
+      min-width: 360px;
+    }
+  }
+  .Liu-action-style {
+    text-align: center;
+    .Liu-style {
+      border: 5px #fff;
+      display: inline-block;
+      background: #f9be00;
+      padding: 20px 40px;
+      color: #fff;
+      font-family: "Noto Sans TC";
+      font-size: 30px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: normal;
+      letter-spacing: 1.5px;
+      .Liu-value {
+        color: #068;
+
+        -webkit-text-stroke-width: 5;
+        -webkit-text-stroke-color: #fff100;
+        font-family: "Noto Sans TC";
+        font-size: 40px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: normal;
+        letter-spacing: 2px;
+      }
+    }
+  }
+}

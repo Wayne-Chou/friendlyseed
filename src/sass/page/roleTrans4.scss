@@ -8,6 +8,13 @@
   transform: translate(-50%, -50%);
   background: #eeeeee;
   padding: 20px;
+  .Pop-close-icon {
+    text-align: right;
+    cursor: pointer;
+    i {
+      font-size: 35px;
+    }
+  }
   .Pop-title {
     color: #00a0e9;
     text-align: center;
@@ -17,12 +24,17 @@
     font-weight: 700;
     line-height: normal;
     letter-spacing: 1.5px;
+    margin-bottom: 20px;
   }
   .Pop-content {
     display: flex;
+    justify-content: center;
     gap: 30px;
-    overflow-x: scroll;
+
     padding-bottom: 10px;
+    &.flex-start {
+      justify-content: flex-start;
+    }
     &::after {
       content: "";
       background-image: url("../img/arrow.webp");
@@ -35,9 +47,18 @@
       bottom: 118px;
       left: 50%;
       transform: translateX(-50%);
+      display: none;
     }
-    img {
-      min-width: 360px;
+    .card {
+      border: 3px solid transparent;
+      cursor: pointer;
+      &.active {
+        border: 3px solid red;
+      }
+      &.disabled {
+        opacity: 0.5;
+        pointer-events: none;
+      }
     }
   }
   .Liu-action-style {
@@ -54,11 +75,20 @@
       font-weight: 700;
       line-height: normal;
       letter-spacing: 1.5px;
+
       .Liu-value {
         color: #068;
 
-        -webkit-text-stroke-width: 5;
-        -webkit-text-stroke-color: #fff100;
+        font-family: "Noto Sans TC";
+        font-size: 40px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: normal;
+        letter-spacing: 2px;
+      }
+      .p {
+        color: #068;
+
         font-family: "Noto Sans TC";
         font-size: 40px;
         font-style: normal;
@@ -68,4 +98,57 @@
       }
     }
   }
+}
+
+@media (max-width: 1440px) {
+  .Pop-style {
+    .Pop-content {
+      overflow-x: scroll;
+
+      &::after {
+        content: "";
+        background-image: url("../img/arrow.webp");
+        background-repeat: no-repeat;
+        background-size: cover;
+        display: inline-block;
+        height: 11px;
+        width: 135px;
+        position: absolute;
+        bottom: 118px;
+        left: 50%;
+        transform: translateX(-50%);
+      }
+      .card {
+        border: 3px solid transparent;
+        &.active {
+          border: 3px solid red;
+        }
+      }
+      img {
+        min-width: 360px;
+      }
+    }
+  }
+}
+
+// 各個彈窗隱藏
+.air-conditioner-Pop,
+.desktop,
+.refrigerator,
+.television,
+.water-heater,
+.illumination,
+.transportation,
+.green-life {
+  display: none;
+}
+
+.hidden,
+.hidden-2 {
+  display: none;
+}
+.message {
+  color: red;
+  font-size: 20px;
+  margin-top: 20px;
 }

@@ -11,6 +11,37 @@
       flex-direction: column;
       align-items: center;
       gap: 20px;
+      .floor-plan-action-text {
+        height: 207px;
+        width: 215px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        background: #068;
+        border: 5px solid #fff;
+        .text-1 {
+          color: #ffee57;
+          font-family: "Noto Sans TC";
+          font-size: 30px;
+          font-style: normal;
+          font-weight: 700;
+          line-height: normal;
+          letter-spacing: 1.5px;
+        }
+        .text-2 {
+          display: flex;
+          span {
+            color: #ffee57;
+            font-family: "Noto Sans TC";
+            font-size: 48px;
+            font-style: normal;
+            font-weight: 700;
+            line-height: normal;
+            letter-spacing: 1.5px;
+          }
+        }
+      }
     }
     .floor-plan-content {
       position: relative;

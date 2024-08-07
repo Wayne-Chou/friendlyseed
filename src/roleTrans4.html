@@ -7,8 +7,12 @@
       <div class="floor-plan-box">
         <div class="floor-plan">
           <div class="floor-plan-action">
-            <div class="floor-plan-action-img">
-              <img src="assets/img/劉行動力圖-1.webp" alt="" />
+            <div class="floor-plan-action-text">
+              <div class="text-1">行動力</div>
+              <div class="text-2">
+                <span class="total">40</span>
+                <span>p</span>
+              </div>
             </div>
             <div class="floor-plan-smoke">
               <img src="assets/img/劉小帥平面圖6.webp" alt="" />
@@ -54,11 +58,12 @@
       <div class=""></div>
     </div>
 
-    <div class="Pop-style">
+    <!-- 談窗樣式房間冷氣 -->
+    <div class="Pop-style air-conditioner-Pop">
       <div class="Pop-close-icon"><i class="fa-solid fa-x"></i></div>
 
       <div class="Pop-title">房間冷氣</div>
-      <div class="Pop-content">
+      <div class="Pop-content flex-start">
         <img
           class="card"
           data-value="20"
@@ -86,10 +91,218 @@
       </div>
       <div class="Liu-action-style">
         <div class="Liu-style">
-          剩餘行動力<span id="total" class="Liu-value">40p</span>
+          剩餘行動力<span class="Liu-value total">40</span>
+          <span class="p">p</span>
+        </div>
+      </div>
+      <div id="message" class="message hidden">行動力已經扣完了</div>
+      <div id="message-2" class="message hidden-2">行動力不足</div>
+    </div>
+
+    <!-- 桌上型電腦彈窗 -->
+    <div class="Pop-style desktop">
+      <div class="Pop-close-icon"><i class="fa-solid fa-x"></i></div>
+
+      <div class="Pop-title">桌上型電腦</div>
+      <div class="Pop-content">
+        <img
+          class="card"
+          data-value="1"
+          src="assets/img/劉卡片電腦休眠.webp"
+          alt=""
+        />
+      </div>
+      <div class="Liu-action-style">
+        <div class="Liu-style">
+          剩餘行動力<span class="Liu-value total">40</span>
+          <span class="p">p</span>
+        </div>
+      </div>
+      <div id="message" class="message hidden">行動力已經扣完了</div>
+    </div>
+
+    <!-- 冰箱彈窗 -->
+    <div class="Pop-style refrigerator">
+      <div class="Pop-close-icon"><i class="fa-solid fa-x"></i></div>
+
+      <div class="Pop-title">小冰箱</div>
+      <div class="Pop-content">
+        <img
+          class="card"
+          data-value="3"
+          src="assets/img/劉卡片換更好冰箱.webp"
+          alt=""
+        />
+        <img
+          class="card"
+          data-value="1"
+          src="assets/img/劉卡片冰箱不塞滿.webp"
+          alt=""
+        />
+      </div>
+      <div class="Liu-action-style">
+        <div class="Liu-style">
+          剩餘行動力<span class="Liu-value total">40</span>
+          <span class="p">p</span>
         </div>
       </div>
     </div>
+
+    <!-- 42吋電視彈窗 -->
+    <div class="Pop-style television">
+      <div class="Pop-close-icon"><i class="fa-solid fa-x"></i></div>
+
+      <div class="Pop-title">42吋電視</div>
+      <div class="Pop-content">
+        <img
+          class="card"
+          data-value="1"
+          src="assets/img/劉卡片電視電腦不同時開.webp"
+          alt=""
+        />
+        <img
+          class="card"
+          data-value="3"
+          src="assets/img/劉卡片換更好電視.webp"
+          alt=""
+        />
+      </div>
+      <div class="Liu-action-style">
+        <div class="Liu-style">
+          剩餘行動力<span class="Liu-value total">40</span>
+          <span class="p">p</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 電熱水器 -->
+    <div class="Pop-style water-heater">
+      <div class="Pop-close-icon"><i class="fa-solid fa-x"></i></div>
+
+      <div class="Pop-title">電熱水器</div>
+      <div class="Pop-content">
+        <img
+          class="card"
+          data-value="8"
+          src="assets/img/劉卡片換更好電熱水器.webp"
+          alt=""
+        />
+      </div>
+      <div class="Liu-action-style">
+        <div class="Liu-style">
+          剩餘行動力<span class="Liu-value total">40</span>
+          <span class="p">p</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 照明 -->
+    <div class="Pop-style illumination">
+      <div class="Pop-close-icon"><i class="fa-solid fa-x"></i></div>
+
+      <div class="Pop-title">照明</div>
+      <div class="Pop-content">
+        <img
+          class="card"
+          data-value="1"
+          src="assets/img/劉卡片燈管全部換LED.webp"
+          alt=""
+        />
+        <img
+          class="card"
+          data-value="1"
+          src="assets/img/劉卡片白天使用自然光.webp"
+          alt=""
+        />
+      </div>
+      <div class="Liu-action-style">
+        <div class="Liu-style">
+          剩餘行動力<span class="Liu-value total">40</span>
+          <span class="p">p</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 運具 -->
+    <div class="Pop-style transportation">
+      <div class="Pop-close-icon"><i class="fa-solid fa-x"></i></div>
+
+      <div class="Pop-title">運具</div>
+      <div class="Pop-content">
+        <img
+          class="card"
+          data-value="10"
+          src="assets/img/劉卡片上下班騎電動車.webp"
+          alt=""
+        />
+        <img
+          class="card"
+          data-value="12"
+          src="assets/img/劉卡片上下班搭捷運.webp"
+          alt=""
+        />
+      </div>
+      <div class="Liu-action-style">
+        <div class="Liu-style">
+          剩餘行動力<span class="Liu-value total">40</span>
+          <span class="p">p</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 綠生活 -->
+    <div class="Pop-style green-life">
+      <div class="Pop-close-icon"><i class="fa-solid fa-x"></i></div>
+
+      <div class="Pop-title">綠生活</div>
+      <div class="Pop-content">
+        <img
+          class="card"
+          data-value="2"
+          src="assets/img/劉卡片買二手衣.webp"
+          alt=""
+        />
+        <img
+          class="card"
+          data-value="2"
+          src="assets/img/劉卡片走樓梯.webp"
+          alt=""
+        />
+        <img
+          class="card"
+          data-value="2"
+          src="assets/img/劉卡片出門自帶水壺.webp"
+          alt=""
+        />
+        <img
+          class="card"
+          data-value="2"
+          src="assets/img/劉卡片吃素食.webp"
+          alt=""
+        />
+        <img
+          class="card"
+          data-value="2"
+          src="assets/img/劉卡片走路或騎較踏車.webp"
+          alt=""
+        />
+      </div>
+      <div class="Liu-action-style">
+        <div class="Liu-style">
+          剩餘行動力<span class="Liu-value total">40</span>
+          <span class="p">p</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 以選取的行動-->
+    <div class="Pop-style">
+      <div class="Pop-close-icon"><i class="fa-solid fa-x"></i></div>
+
+      <div class="Pop-title">以選取的行動</div>
+      <div class="Pop-content flex-start" id="Select-action"></div>
+    </div>
+
     <footer></footer>
   </body>
 </html>

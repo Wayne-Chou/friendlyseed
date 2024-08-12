@@ -61,6 +61,11 @@
       }
     }
   }
+  .Select-action {
+    .card {
+      cursor: auto;
+    }
+  }
   .Liu-action-style {
     text-align: center;
     .Liu-style {
@@ -139,16 +144,53 @@
 .water-heater,
 .illumination,
 .transportation,
-.green-life {
+.green-life,
+.card-action {
   display: none;
 }
 
-.hidden,
-.hidden-2 {
+.hidden {
   display: none;
 }
 .message {
   color: red;
   font-size: 20px;
   margin-top: 20px;
+}
+// 選擇角色樣式
+.choose-btn-style {
+  display: flex;
+  justify-content: flex-end;
+  gap: 40px;
+
+  max-width: 1280px;
+  width: 100%;
+  margin: 40px auto 0;
+  a {
+    text-decoration: none;
+    border: 5px solid #fff;
+    padding: 10px 70px;
+    background: #f9be00;
+    display: inline-block;
+    color: #fff;
+    font-family: "Noto Sans TC";
+    font-size: 26px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 0.208px;
+  }
+  .check-action {
+    border: 5px solid #fff;
+    padding: 10px 70px;
+    background: #f9be00;
+    color: #fff;
+    font-family: "Noto Sans TC";
+    font-size: 26px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 0.208px;
+    cursor: pointer;
+  }
 }

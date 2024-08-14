@@ -8,6 +8,23 @@
   transform: translate(-50%, -50%);
   background: #eeeeee;
   padding: 20px;
+
+  &.card-action {
+    .send-out {
+      max-width: 200px;
+      width: 100%;
+      margin: 0 auto;
+      a {
+        display: inline-block;
+
+        padding: 10px 70px;
+        color: #fff;
+        text-decoration: none;
+        border-radius: 80px;
+        background: #f39800;
+      }
+    }
+  }
   .Pop-close-icon {
     text-align: right;
     cursor: pointer;
@@ -31,27 +48,17 @@
     justify-content: center;
     gap: 30px;
 
-    padding-bottom: 10px;
+    margin-bottom: 10px;
+    overflow-x: scroll;
+
     &.flex-start {
       justify-content: flex-start;
     }
-    &::after {
-      content: "";
-      background-image: url("../img/arrow.webp");
-      background-repeat: no-repeat;
-      background-size: cover;
-      display: inline-block;
-      height: 11px;
-      width: 135px;
-      position: absolute;
-      bottom: 118px;
-      left: 50%;
-      transform: translateX(-50%);
-      display: none;
-    }
-    .card {
+
+    .cards {
       border: 3px solid transparent;
       cursor: pointer;
+      background: #fff;
       &.active {
         border: 3px solid red;
       }
@@ -62,7 +69,7 @@
     }
   }
   .Select-action {
-    .card {
+    .cards {
       cursor: auto;
     }
   }
@@ -106,10 +113,23 @@
 }
 
 @media (max-width: 1440px) {
+  ::-webkit-scrollbar {
+    width: 0;
+  }
+
+  ::-webkit-scrollbar-track {
+    background-color: transparent;
+  }
   .Pop-style {
     .Pop-content {
       overflow-x: scroll;
-
+      &.active-style {
+        &::after {
+          bottom: 65px;
+          left: 43%;
+          transform: translateX(0%);
+        }
+      }
       &::after {
         content: "";
         background-image: url("../img/arrow.webp");
@@ -119,20 +139,17 @@
         height: 11px;
         width: 135px;
         position: absolute;
-        bottom: 118px;
+        bottom: 110px;
         left: 50%;
         transform: translateX(-50%);
       }
-      .card {
-        border: 3px solid transparent;
-        &.active {
-          border: 3px solid red;
-        }
-      }
-      img {
-        min-width: 360px;
-      }
     }
+  }
+}
+
+@media (max-width: 1024px) {
+  .Pop-style {
+    height: 100%;
   }
 }
 

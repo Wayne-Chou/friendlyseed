@@ -1,0 +1,247 @@
+// 遊戲結果樣式
+.game-results {
+  max-width: 1440px;
+  width: 100%;
+  margin: 0 auto;
+  .game-title {
+    text-align: center;
+    color: #fff;
+    font-family: "Noto Sans TC";
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 0.32px;
+    margin-bottom: 40px;
+  }
+  .table-boxs {
+    display: flex;
+    gap: 40px;
+    .table-box {
+      width: 50%;
+      height: 100%;
+      padding: 24px;
+      background: #fff;
+      table {
+        width: 100%;
+        height: 100%;
+        border-collapse: collapse;
+        font-size: 18px;
+        box-shadow: 0 2px 3px rgba(0, 0, 0, 0.1);
+        background-color: #fff;
+        border: 3px solid #000;
+        th,
+        td {
+          padding: 12px 15px;
+          border: 1px solid #000;
+        }
+
+        .name-column {
+          width: 170px;
+        }
+        .name-cell {
+          padding: 0;
+          position: relative;
+          &::before {
+            content: "";
+            display: inline-block;
+            width: 110%;
+            height: 1px;
+            background: #000;
+            position: absolute;
+            transform: rotate(24deg);
+            top: 38px;
+            left: -9px;
+          }
+          .name-top {
+            color: #000;
+            font-family: "Noto Sans TC";
+            font-size: 18px;
+            font-style: normal;
+            font-weight: 700;
+            line-height: normal;
+            letter-spacing: 0.18px;
+            position: absolute;
+            top: 6px;
+            right: 16px;
+          }
+          .name-bottom {
+            color: #000;
+            font-family: "Noto Sans TC";
+            font-size: 18px;
+            font-style: normal;
+            font-weight: 700;
+            line-height: normal;
+            letter-spacing: 0.18px;
+            position: absolute;
+            bottom: 5px;
+            left: 5px;
+          }
+        }
+        .table-center {
+          text-align: center;
+          .energy {
+            padding: 6.91px;
+            border-radius: 13.821px;
+            background: #f9be00;
+            color: #fff;
+            font-family: "Noto Sans TC";
+            font-size: 18px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: normal;
+            letter-spacing: 0.18px;
+            margin-bottom: 7px;
+          }
+          .electrical {
+            padding: 6.91px;
+            border-radius: 13.821px;
+            background: #7f5e3d;
+            color: #fff;
+            font-family: "Noto Sans TC";
+            font-size: 18px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: normal;
+            letter-spacing: 0.18px;
+          }
+          .low-life {
+            padding: 6.91px;
+            border-radius: 13.821px;
+            background: #b094c4;
+            color: #fff;
+            font-family: "Noto Sans TC";
+            font-size: 18px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: normal;
+            letter-spacing: 0.18px;
+            margin-bottom: 7px;
+          }
+          .low-transportation {
+            padding: 6.91px;
+            border-radius: 13.821px;
+            background: #008d40;
+            color: #fff;
+            font-family: "Noto Sans TC";
+            font-size: 18px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: normal;
+            letter-spacing: 0.18px;
+          }
+          .carbon-reductio-title {
+            color: #000;
+            font-family: "Noto Sans TC";
+            font-size: 18px;
+            font-style: normal;
+            font-weight: 700;
+            line-height: normal;
+            letter-spacing: 0.18px;
+          }
+        }
+        .table-style {
+          color: #00a0e9;
+          font-family: "Noto Sans TC";
+          font-size: 30px;
+          font-style: normal;
+          font-weight: 700;
+          line-height: normal;
+          letter-spacing: 1.5px;
+        }
+        .vertical-align {
+          vertical-align: middle;
+        }
+        .round-notes {
+          color: #000;
+          font-family: "Noto Sans TC";
+          font-size: 18px;
+          font-style: normal;
+          font-weight: 700;
+          line-height: normal;
+          letter-spacing: 0.18px;
+        }
+        .total-points {
+          color: #000;
+          font-family: "Noto Sans TC";
+          font-size: 26px;
+          font-style: normal;
+          font-weight: 700;
+          line-height: normal;
+          letter-spacing: 0.208px;
+        }
+        .total-point-box {
+          background: #eee;
+        }
+        .table-title {
+          color: #fff100;
+          font-family: "Noto Sans TC";
+          font-size: 26px;
+          font-style: normal;
+          font-weight: 700;
+          line-height: normal;
+          letter-spacing: 0.208px;
+          text-shadow: 2px 2px 0 #00517a, -2px -2px 0 #00517a,
+            -2px 2px 0 #00517a, 2px -2px 0 #00517a, 2px 0 0 #00517a,
+            -2px 0 0 #00517a, 0 2px 0 #00517a, 0 -2px 0 #00517a;
+        }
+        .client-title {
+          border-radius: 25px;
+          background: #00a0e9;
+          color: #fff;
+          font-family: "Noto Sans TC";
+          font-size: 20px;
+          font-style: normal;
+          font-weight: 700;
+          line-height: normal;
+          letter-spacing: 0.16px;
+        }
+        .padding-style {
+          padding: 38.54px 0;
+        }
+      }
+    }
+  }
+}
+
+// 卡片結果
+.game-results-card {
+  max-width: 1440px;
+  width: 100%;
+  margin: 0 auto;
+  .game-results-title {
+    text-align: center;
+    color: #fff;
+    font-family: "Noto Sans TC";
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 2px;
+    margin: 90px 0;
+  }
+  .Select-action {
+    .card-wrapper {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      .cards {
+        background: #fff;
+      }
+      .card-score {
+        text-align: center;
+        margin-top: 10px;
+        color: #068;
+        font-family: "Noto Sans TC";
+        font-size: 26px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: normal;
+        letter-spacing: 0.208px;
+        text-shadow: 2px 2px 0 #fff100, -2px -2px 0 #fff100, -2px 2px 0 #fff100,
+          2px -2px 0 #fff100, 2px 0 0 #fff100, -2px 0 0 #fff100, 0 2px 0 #fff100,
+          0 -2px 0 #fff100;
+      }
+    }
+  }
+}

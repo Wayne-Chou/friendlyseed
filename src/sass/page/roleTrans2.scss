@@ -13,34 +13,44 @@
     text-shadow: 2px 2px 0 #00577b, -2px -2px 0 #00577b, -2px 2px 0 #00577b,
       2px -2px 0 #00577b, 2px 0 0 #00577b, -2px 0 0 #00577b, 0 2px 0 #00577b,
       0 -2px 0 #00577b;
+    // 李媽媽標題
+    &.mamaLi-title {
+      color: #fff100;
+      text-shadow: 2px 2px 0 #e73562, -2px -2px 0 #e73562, -2px 2px 0 #e73562,
+        2px -2px 0 #e73562, 2px 0 0 #e73562, -2px 0 0 #e73562, 0 2px 0 #e73562,
+        0 -2px 0 #e73562;
+    }
   }
 
   .work-rest-action-img {
     position: absolute;
   }
-  .work-img1 {
+  // 劉小帥作息位置
+  .work-img1,
+  .work-img2,
+  .work-img3,
+  .work-img4,
+  .work-img5,
+  .work-img6 {
     position: absolute;
+  }
+  .work-img1 {
     left: 20%;
   }
   .work-img2 {
-    position: absolute;
     left: 55%;
   }
   .work-img3 {
-    position: absolute;
     right: 0;
   }
   .work-img4 {
-    position: absolute;
     top: 30%;
   }
   .work-img5 {
-    position: absolute;
     top: 50%;
     left: 30%;
   }
   .work-img6 {
-    position: absolute;
     top: 60%;
     left: 57%;
   }
@@ -49,14 +59,101 @@
     right: 8%;
     top: 90%;
   }
-}
-
-::-webkit-scrollbar {
-  width: 0;
-}
-
-::-webkit-scrollbar-track {
-  background-color: transparent;
+  // 劉小帥箭頭位置
+  .Liuarr1,
+  .Liuarr2,
+  .Liuarr3,
+  .Liuarr4 {
+    position: absolute;
+  }
+  .Liuarr1 {
+    left: 50%;
+    top: 23%;
+  }
+  .Liuarr2 {
+    left: 70%;
+    top: 50%;
+  }
+  .Liuarr3 {
+    top: 80%;
+    left: 50%;
+  }
+  .Liuarr4 {
+    top: 40%;
+    left: 40%;
+  }
+  // 李媽媽作息位置
+  .mamaLi-work-img1,
+  .mamaLi-work-img2,
+  .mamaLi-work-img3,
+  .mamaLi-work-img4,
+  .mamaLi-work-img5,
+  .mamaLi-work-img6,
+  .mamaLi-work-img7,
+  .mamaLi-work-img8,
+  .mamaLi-action-img {
+    position: absolute;
+  }
+  .mamaLi-work-img1 {
+    left: 13%;
+  }
+  .mamaLi-work-img2 {
+    left: 39%;
+  }
+  .mamaLi-work-img3 {
+    left: 80%;
+  }
+  .mamaLi-work-img4 {
+    top: 60%;
+    left: -2%;
+  }
+  .mamaLi-work-img5 {
+    left: 65%;
+  }
+  .mamaLi-work-img6 {
+    left: 25%;
+    top: 45%;
+  }
+  .mamaLi-work-img7 {
+    left: 45%;
+    top: 60%;
+  }
+  .mamaLi-work-img8 {
+    left: 67%;
+    top: 64%;
+  }
+  .mamaLi-arr1,
+  .mamaLi-arr2,
+  .mamaLi-arr3,
+  .mamaLi-arr4,
+  .mamaLi-arr5,
+  .mamaLi-arr6 {
+    position: absolute;
+  }
+  .mamaLi-arr1 {
+    left: 34%;
+    top: 23%;
+  }
+  .mamaLi-arr2 {
+    left: 61%;
+    top: 25%;
+  }
+  .mamaLi-arr3 {
+    left: 75%;
+    top: 55%;
+  }
+  .mamaLi-arr4 {
+    left: 61%;
+    top: 77%;
+  }
+  .mamaLi-arr5 {
+    top: 72%;
+    left: 38%;
+  }
+  .mamaLi-arr6 {
+    top: 34%;
+    left: 26%;
+  }
 }
 
 @media (max-width: 1800px) {

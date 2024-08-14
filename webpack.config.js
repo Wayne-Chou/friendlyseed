@@ -11,6 +11,8 @@ module.exports = {
     //頁面檔名:"對應檔名路徑"
     main: "./src/sass/style.scss",
     mains: "./src/js/mains.js",
+    gameResult:'./src/js/game-result.js',
+    game:'./src/js/game.js'
   },
   output: {
     path: path.resolve(__dirname, "pro"),
@@ -132,19 +134,31 @@ module.exports = {
       template: path.resolve(__dirname, "./src/roleTrans4.html"),
       minify: false,
       filename: "roleTrans4.html",
-      chunks: ["mains", "main"],
+      chunks: ["mains", "main","game"],
     }),
     new HtmlWebpackPlugin({
       template: path.resolve(__dirname, "./src/Liu-work-rest.html"),
       minify: false,
       filename: "Liu-work-rest.html",
-      chunks: ["mains", "main"],
+      chunks: ["mains", "main",],
     }),
     new HtmlWebpackPlugin({
-      template: path.resolve(__dirname, "./src/personal-results.html"),
+      template: path.resolve(__dirname, "./src/game-results.html"),
       minify: false,
-      filename: "personal-results.html",
-      chunks: ["mains", "main"],
+      filename: "game-results.html",
+      chunks: ["mains", "main","gameResult"],
+    }),
+    new HtmlWebpackPlugin({
+      template: path.resolve(__dirname, "./src/mamaLi.html"),
+      minify: false,
+      filename: "mamaLi.html",
+      chunks: ["mains", "main",],
+    }),
+     new HtmlWebpackPlugin({
+      template: path.resolve(__dirname, "./src/mamaLi2.html"),
+      minify: false,
+      filename: "mamaLi2.html",
+      chunks: ["mains", "main",],
     }),
 
     new HtmlWebpackPartialsPlugin({
@@ -162,7 +176,9 @@ module.exports = {
         "roleTrans3.html",
         "roleTrans4.html",
         "Liu-work-rest.html",
-        "personal-results.html",
+        "game-results.html",
+        "mamaLi.html",
+        "mamaLi2.html",
       ], //需引用的頁面記得新增在這裡
     }),
     new HtmlWebpackPartialsPlugin({
@@ -180,7 +196,9 @@ module.exports = {
         "roleTrans3.html",
         "roleTrans4.html",
         "Liu-work-rest.html",
-        "personal-results.html",
+        "game-results.html",
+        "mamaLi.html",
+        "mamaLi2.html",
       ],
     }),
     new HtmlWebpackPartialsPlugin({
@@ -198,7 +216,9 @@ module.exports = {
         "roleTrans3.html",
         "roleTrans4.html",
         "Liu-work-rest.html",
-        "personal-results.html",
+        "game-results.html",
+        "mamaLi.html",
+        "mamaLi2.html",
       ],
     }),
   ],

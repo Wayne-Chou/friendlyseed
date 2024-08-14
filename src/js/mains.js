@@ -2,6 +2,8 @@ import good from "../img/good博士.webp";
 import accessibility from "../img/無障礙.webp";
 import homepicture from "../img/首頁圖.webp";
 import indexBac from "../img/首頁背景.webp";
+import personalBtn from "../img/首頁個人按鈕.webp";
+import groupBtn from "../img/首頁分組按鈕.webp";
 import gameill1 from "../img/game-ill1.webp";
 import gameill2 from "../img/game-ill2.webp";
 import gameill3 from "../img/game-ill3.webp";
@@ -28,6 +30,10 @@ import Liu7 from "../img/劉小帥平日圖3.webp";
 import Liu8 from "../img/劉小帥平日圖4.webp";
 import Liu9 from "../img/劉小帥假日圖.webp";
 import Liu10 from "../img/劉小帥減碳圖.webp";
+import LiuArr1 from "../img/劉箭頭1.webp";
+import LiuArr2 from "../img/劉箭頭2.webp";
+import LiuArr3 from "../img/劉箭頭3.webp";
+import LiuArr4 from "../img/劉箭頭4.webp";
 import LiuFloorPlan from "../img/劉小帥平面圖.webp";
 import LiuFloorPlan1 from "../img/劉小帥平面圖1.webp";
 import LiuFloorPlan2 from "../img/劉小帥平面圖2.webp";
@@ -56,6 +62,27 @@ import Liucard16 from "../img/劉卡片買二手衣.webp";
 import Liucard17 from "../img/劉卡片電視電腦不同時開.webp";
 import Liucard18 from "../img/劉卡片電腦休眠.webp";
 import Liucard19 from "../img/劉卡片燈管全部換LED.webp";
+import MamaLiName from "../img/李媽媽名子.webp";
+import MamaLi from "../img/李媽媽.webp";
+import MamaLiText1 from "../img/李媽媽文字1.webp";
+import MamaLiText2 from "../img/李媽媽文字2.webp";
+import MamaLiAction from "../img/李行動力圖.webp";
+import MamaLi1 from "../img/李平日圖1.webp";
+import MamaLi2 from "../img/李平日圖2.webp";
+import MamaLi3 from "../img/李平日圖3.webp";
+import MamaLi4 from "../img/李平日圖4.webp";
+import MamaLi5 from "../img/李平日圖5.webp";
+import MamaLi6 from "../img/李平日圖6.webp";
+import MamaLi7 from "../img/李假日圖.webp";
+import MamaLi8 from "../img/李減碳圖.webp";
+import MamaLArr1 from "../img/李箭頭1.webp";
+import MamaLArr2 from "../img/李箭頭2.webp";
+import MamaLArr3 from "../img/李箭頭3.webp";
+import MamaLArr4 from "../img/李箭頭4.webp";
+import MamaLArr5 from "../img/李箭頭5.webp";
+import MamaLArr6 from "../img/李箭頭6.webp";
+
+
 
 // 漢堡選單開關
 let hamburgerIcon = document.querySelector(".hamburger-icon");
@@ -79,182 +106,3 @@ closeIcons.forEach((closeIcon) => {
   });
 });
 
-//彈窗開關
-// 冷氣彈窗
-let airConditionerPop = document.querySelector(".air-conditioner-Pop");
-// 關閉按鈕
-// 電腦彈窗
-let desktop = document.querySelector(".desktop");
-// 冰箱彈窗
-let refrigerator = document.querySelector(".refrigerator");
-// 電視彈窗
-let television = document.querySelector(".television");
-// 電熱水器
-let waterHeater = document.querySelector(".water-heater");
-// 照明
-let illumination = document.querySelector(".illumination");
-// 運輸工具
-let transportation = document.querySelector(".transportation");
-let PopCloseIcon = document.querySelectorAll(".Pop-close-icon");
-let floorPlan1 = document.querySelector(".floor-plan1");
-let floorPlan2 = document.querySelector(".floor-plan2");
-let floorPlan3 = document.querySelector(".floor-plan3");
-let floorPlan4 = document.querySelector(".floor-plan4");
-let floorPlan5 = document.querySelector(".floor-plan5");
-let floorPlanSmoke = document.querySelector(".floor-plan-smoke");
-let floorPlanCar = document.querySelector(".floor-plan-car");
-let greenLife = document.querySelector(".green-life");
-let floorPlanPerson = document.querySelector(".floor-plan-person");
-let checkAction = document.querySelector(".check-action");
-let cardAction = document.querySelector(".card-action");
-floorPlan1.addEventListener("click", () => {
-  airConditionerPop.style.display = "block";
-});
-floorPlan2.addEventListener("click", () => {
-  desktop.style.display = "block";
-});
-floorPlan3.addEventListener("click", () => {
-  refrigerator.style.display = "block";
-});
-
-floorPlan4.addEventListener("click", () => {
-  waterHeater.style.display = "block";
-});
-
-floorPlan5.addEventListener("click", () => {
-  television.style.display = "block";
-});
-
-floorPlanSmoke.addEventListener("click", () => {
-  illumination.style.display = "block";
-});
-
-floorPlanCar.addEventListener("click", () => {
-  transportation.style.display = "block";
-});
-
-floorPlanPerson.addEventListener("click", () => {
-  greenLife.style.display = "block";
-});
-
-checkAction.addEventListener("click", () => {
-  cardAction.style.display = "block";
-});
-
-// 彈窗關閉
-PopCloseIcon.forEach((close) => {
-  close.addEventListener("click", () => {
-    airConditionerPop.style.display = "none";
-    desktop.style.display = "none";
-    refrigerator.style.display = "none";
-    television.style.display = "none";
-    waterHeater.style.display = "none";
-    illumination.style.display = "none";
-    transportation.style.display = "none";
-    greenLife.style.display = "none";
-    cardAction.style.display = "none";
-  });
-});
-
-// 卡牌計算
-document.addEventListener("DOMContentLoaded", () => {
-  // 一開始為
-  let total = 40;
-
-  // 所有class
-  const totalDisplays = document.querySelectorAll(".total");
-
-  // 所有的卡片
-  const cards = document.querySelectorAll(".card");
-
-  // 訊息框
-  //  const messageElement = document.getElementById('message');
-
-  const messageElements = document.querySelectorAll(".message");
-  // 已被選擇卡片位置
-  const selectActions = document.querySelectorAll(".Select-action");
-  // 更新卡片
-  const updateCardState = () => {
-    cards.forEach((card) => {
-      const value = parseInt(card.getAttribute("data-value"), 10);
-      if (total < value && !card.classList.contains("active")) {
-        card.classList.add("disabled");
-      } else {
-        card.classList.remove("disabled");
-      }
-    });
-  };
-
-  //
-  updateCardState();
-
-  // 跑所有卡片
-  cards.forEach((card) => {
-    // 卡片計算
-    card.addEventListener("click", () => {
-      const value = parseInt(card.getAttribute("data-value"), 10);
-
-      // 總數為0有active的卡片停止動作
-      if (total === 0 && !card.classList.contains("active")) {
-        return;
-      }
-
-      // 有active就移除並加卡片值加回去
-      if (card.classList.contains("active")) {
-        card.classList.remove("active");
-        total += value;
-
-        // 移除選取的卡片內容
-        const selectedCard = selectAction.querySelector(
-          `img[src="${card.src}"]`
-        );
-        if (selectedCard) {
-          selectAction.removeChild(selectedCard);
-        }
-      } else {
-        // 如果總數為0，不添加新的卡片
-        if (total === 0) {
-          return;
-        }
-
-        // 如果剩餘的total無法扣除
-        if (total < value) {
-          return;
-        }
-
-        // 添加active總數被減
-        card.classList.add("active");
-        total -= value;
-
-        // 創立圖片位置並添加card這個class並添加到Select-action
-
-        selectActions.forEach((selectAction) => {
-          const selectedCard = document.createElement("img");
-          selectedCard.src = card.src;
-          selectedCard.className = "card";
-          selectAction.appendChild(selectedCard);
-        });
-      }
-
-      // 如果總數小於或等於0，總數顯示為0
-      if (total <= 0) {
-        total = 0;
-        messageElements.forEach((messageElement) => {
-          messageElement.classList.remove("hidden");
-        });
-      } else {
-        messageElements.forEach((messageElement) => {
-          messageElement.classList.add("hidden");
-        });
-      }
-
-      // 更新總數資訊
-      totalDisplays.forEach((display) => {
-        display.textContent = total;
-      });
-
-      // 更新卡片狀態
-      updateCardState();
-    });
-  });
-});

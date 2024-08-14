@@ -1,16 +1,18 @@
 .action-img-box {
   display: flex;
   justify-content: center;
-  width: 1800px;
+  max-width: 1800px;
+  width: 100%;
   .action-img {
     margin-top: 50px;
   }
   .role1-box {
-    max-width: 1070px;
+    max-width: 975px;
     width: 100%;
     margin: 0 30px;
     .role-pes {
       display: flex;
+      justify-content: center;
       gap: 10px;
       .role-text1 {
         align-self: center;

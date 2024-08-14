@@ -21,9 +21,10 @@
                     <div class="name-top">回合</div>
                     <div class="name-bottom">效益轉換</div>
                   </td>
-                  <td class="table-center vertical-align ">
+                  <td class="table-center vertical-align">
                     <div class="client-title">
-                      委託人<br> 劉小帥
+                      委託人<br />
+                      劉小帥
                     </div>
                   </td>
                 </tr>
@@ -32,21 +33,34 @@
                     <div class="energy">提高能源效益</div>
                     <div class="electrical">電器使用習慣</div>
                   </td>
-                  <td class="table-center table-style vertical-align">A</td>
+                  <td
+                    id="yellowBrownScore"
+                    class="table-center table-style vertical-align"
+                  ></td>
                 </tr>
                 <tr>
                   <td class="table-center">
                     <div class="low-life">低碳生活選擇</div>
                     <div class="low-transportation">低碳交通選擇</div>
                   </td>
-                  <td class="table-center table-style vertical-align">B</td>
+                  <td
+                    id="greenPurpleScore"
+                    class="table-center table-style vertical-align"
+                  ></td>
                 </tr>
                 <tr>
-                  <td class="table-center vertical-align round-notes"                  ">回合小計</td>
-                  <td class="table-center table-style vertical-align">F</td>
+                  <td class="table-center vertical-align round-notes">
+                    回合小計
+                  </td>
+                  <td
+                    id="combinedScore"
+                    class="table-center table-style vertical-align"
+                  ></td>
                 </tr>
                 <tr class="total-point-box">
-                  <td class="table-center vertical-align total-points"                  ">總積分</td>
+                  <td class="table-center vertical-align total-points">
+                    總積分
+                  </td>
                   <td class="table-center table-style vertical-align">F</td>
                 </tr>
               </tbody>
@@ -66,38 +80,49 @@
                     <div class="name-top">回合</div>
                     <div class="name-bottom">效益轉換</div>
                   </td>
-                  <td class="table-center vertical-align ">
+                  <td class="table-center vertical-align">
                     <div class="client-title">
-                      委託人<br> 劉小帥
+                      委託人<br />
+                      劉小帥
                     </div>
                   </td>
                 </tr>
                 <tr>
                   <td class="table-center vertical-align">
-                    <div class="carbon-reductio-title ">減碳量 (kg) / 年</div>
+                    <div class="carbon-reductio-title">減碳量 (kg) / 年</div>
                   </td>
-                  <td class="table-center table-style vertical-align padding-style ">A</td>
+                  <td
+                    id="carbonReduction"
+                    class="table-center table-style vertical-align padding-style"
+                  ></td>
                 </tr>
                 <tr>
                   <td class="table-center vertical-align">
                     <div class="carbon-reductio-title">省電量 (度) / 年</div>
                   </td>
-                  <td class="table-center table-style vertical-align padding-style">B</td>
+                  <td
+                    id="electricitySavings"
+                    class="table-center table-style vertical-align padding-style"
+                  ></td>
                 </tr>
                 <tr>
                   <td class="table-center vertical-align">
                     <div class="carbon-reductio-title">省電費 (元) / 年</div>
                   </td>
-                  <td class="table-center table-style vertical-align padding-style">B</td>
+                  <td
+                    id="costSavings"
+                    class="table-center table-style vertical-align padding-style"
+                  ></td>
                 </tr>
-                
-                
               </tbody>
             </table>
           </div>
         </div>
       </div>
-      <div class="Select-action"></div>
+      <div class="game-results-card">
+        <div class="game-results-title">卡牌結果</div>
+        <div class="Select-action"></div>
+      </div>
     </div>
     <footer></footer>
   </body>

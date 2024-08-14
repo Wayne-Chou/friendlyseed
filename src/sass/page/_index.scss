@@ -1,5 +1,115 @@
+::-webkit-scrollbar {
+  width: 0;
+}
+
+::-webkit-scrollbar-track {
+  background-color: transparent;
+}
+
+// 首頁header樣式
+.index-header {
+  position: absolute;
+  right: 10%;
+  top: 4%;
+  .hamburger-icon {
+    background: #ffffff;
+    border-radius: 80px;
+    width: 58px;
+    height: 58px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    .fa-bars {
+      font-size: 35px;
+      color: #ec6d74;
+    }
+  }
+  .header-nav {
+    position: fixed;
+    height: 100vh;
+    top: 0;
+    right: 0;
+    background: #ffee57;
+    display: none;
+    z-index: 5;
+    .items {
+      padding: 100px 0;
+      .item {
+        padding: 20px;
+        border-bottom: 3px solid #00a4c5;
+        display: block;
+        text-decoration: none;
+        color: #00a4c5;
+        font-family: "Noto Sans TC";
+        font-size: 30px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: normal;
+        letter-spacing: 1.5px;
+        display: flex;
+        align-items: center;
+        gap: 25px;
+        &:hover {
+          color: #00517a;
+          &::before {
+            background: #00517a;
+          }
+        }
+        &::before {
+          content: "";
+          width: 28px;
+          height: 28px;
+          display: inline-block;
+          background: #00a4c5;
+          border-radius: 50%;
+        }
+      }
+    }
+    .fa-x {
+      position: absolute;
+      right: 0;
+      top: 0;
+      font-size: 35px;
+      margin: 35px 35px;
+      cursor: pointer;
+    }
+  }
+  .game-illustrate {
+    background: #ffffff;
+    padding: 30px;
+    position: fixed;
+    height: 100vh;
+    top: 0;
+    right: 0;
+    display: none;
+    z-index: 10;
+    overflow-y: scroll;
+    &::-webkit-scrollbar {
+      display: none;
+    }
+    .game-ill-item {
+      max-width: 1090px;
+      width: 100%;
+      img {
+        width: 100%;
+      }
+    }
+    .fa-x {
+      position: absolute;
+      right: 0;
+      top: 0;
+      font-size: 35px;
+      margin: 35px 35px;
+      cursor: pointer;
+    }
+  }
+}
+
+// 首頁內容
+
 .index-bac {
-  background-image: url("../img/首頁背景.webp");
+  background: #18b7cd;
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
@@ -11,79 +121,48 @@
   flex: 1;
 }
 .content {
-  max-width: 1097px;
-  width: 100%;
-  margin: 0 auto;
+  position: relative;
   .content-img {
     width: 100%;
     img {
       width: 100%;
     }
   }
-  p {
-    max-width: 960px;
-    width: 100%;
-    font-family: "Noto Sans TC";
-    font-size: 20px;
-    font-style: normal;
-    font-weight: 700;
-    line-height: normal;
-    letter-spacing: 0.16px;
-    color: #fff;
-    text-align: justify;
-    margin-bottom: 40px;
-  }
   .startBtn-box {
-    max-width: 600px;
-    width: 100%;
     display: flex;
-    margin: 0 auto;
     justify-content: center;
     gap: 40px;
-    .btnstyle {
-      border: 3px solid #fff;
-      background: #ffee57;
-      padding: 8px 70px;
-      color: #00a4c5;
-
-      font-family: "Noto Sans TC";
-      font-size: 30px;
-      font-style: normal;
-      font-weight: 700;
-      line-height: normal;
-      letter-spacing: 1.5px;
-      text-decoration: none;
-      display: inline-block;
-      width: 100%;
-      text-align: center;
-    }
-  }
-}
-
-@media (max-width: 1500px) {
-  .content {
-    padding: 0 20px;
-  }
-}
-
-@media (max-width: 680px) {
-  .startBtn-box {
-    flex-wrap: wrap;
-    div {
-      width: 100%;
-      button {
+    position: absolute;
+    bottom: 0;
+    right: 20%;
+    .personal {
+      a {
         width: 100%;
+        display: inline-block;
+        img {
+          width: 100%;
+        }
+      }
+    }
+    .group {
+      a {
+        width: 100%;
+        display: inline-block;
+        img {
+          width: 100%;
+        }
       }
     }
   }
 }
 
+// 首頁頁角
 .footer {
   display: flex;
   justify-content: space-between;
   padding: 120px 0px 30px;
   gap: 60px;
-  max-width: 1450px;
+  max-width: 1280px;
   margin: 0 auto;
   width: 100%;
   .footer-img {

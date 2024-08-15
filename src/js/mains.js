@@ -67,6 +67,7 @@ import MamaLi from "../img/李媽媽.webp";
 import MamaLiText1 from "../img/李媽媽文字1.webp";
 import MamaLiText2 from "../img/李媽媽文字2.webp";
 import MamaLiAction from "../img/李行動力圖.webp";
+import MamaLiAction1 from "../img/李行動力圖-1.webp";
 import MamaLi1 from "../img/李平日圖1.webp";
 import MamaLi2 from "../img/李平日圖2.webp";
 import MamaLi3 from "../img/李平日圖3.webp";
@@ -81,8 +82,17 @@ import MamaLArr3 from "../img/李箭頭3.webp";
 import MamaLArr4 from "../img/李箭頭4.webp";
 import MamaLArr5 from "../img/李箭頭5.webp";
 import MamaLArr6 from "../img/李箭頭6.webp";
-
-
+import MamaLiFloorPlan from "../img/李媽媽平面圖.webp";
+import MamaLiFloorPlan1 from "../img/李媽媽平面圖1.webp";
+import MamaLiFloorPlan2 from "../img/李媽媽平面圖2.webp";
+import MamaLiFloorPlan3 from "../img/李媽媽平面圖3.webp";
+import MamaLiFloorPlan4 from "../img/李媽媽平面圖4.webp";
+import MamaLiFloorPlan5 from "../img/李媽媽平面圖5.webp";
+import MamaLiFloorPlan6 from "../img/李媽媽平面圖6.webp";
+import MamaLiFloorPlan7 from "../img/李媽媽平面圖7.webp";
+import MamaLiFloorPlan8 from "../img/李媽媽平面圖8.webp";
+import MamaLiFloorPlan9 from "../img/李媽媽平面圖9.webp";
+import MamaLiFloorPlan10 from "../img/李媽媽平面圖10.webp";
 
 // 漢堡選單開關
 let hamburgerIcon = document.querySelector(".hamburger-icon");
@@ -105,4 +115,3 @@ closeIcons.forEach((closeIcon) => {
     gameillustrate.style.display = "none";
   });
 });
-

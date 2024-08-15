@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head> <meta charset="UTF-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>good博士</title>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@10.3.1/swiper-bundle.min.js"></script>
+<link href="https://cdn.jsdelivr.net/npm/swiper@10.3.1/swiper-bundle.min.css" rel="stylesheet">
+
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+<link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-wEmeIV1mKuiNpC+IOBjI7aAzPcEZeedi5yW5f2yOq55WWLwNGmvvx4Um1vskeMj0"
+    crossorigin="anonymous"
+/>
+<script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-p34f1UUtsS3wqzfto5wAAmdvj+osOnFyQFpp4Ua3gs/ZVWx6oOypYoCJhGGScy+8"
+    crossorigin="anonymous"
+></script><script defer src="assets/js/main.js"></script><script defer src="assets/js/mains.js"></script><script defer src="assets/js/gameResult.js"></script><link href="assets/css/main.css" rel="stylesheet"></head>
+  <body class="login-reg-bac">
+    <header><div class="header">
+  <div class="hader-img">
+    <a href="index.html"><img src="assets/img/good博士.webp" alt="" /></a>
+  </div>
+  <div class="hamburger-icon">
+    <i class="fa-solid fa-bars"></i>
+  </div>
+  <div class="header-nav">
+    <ul class="items">
+      <a class="item" href="index.html">首頁</a>
+      <a class="item illustrate-btn" href="#">遊戲說明</a>
+      <a class="item" href="">顧家博士大考驗</a>
+      <a class="item" href=""
+        >【個人挑戰】<br />
+        首席研究小組PK賽</a
+      >
+      <a class="item" href=""
+        >【分組挑戰】<br />
+        首席研究小組PK賽</a
+      >
+      <a class="item" href="">不可不知淨靈排放二三事</a>
+      <a class="item" href="">究極攻略</a>
+      <a class="item" href="">網站回饋</a>
+    </ul>
+
+    <i class="fa-solid fa-x"></i>
+  </div>
+  <div class="game-illustrate">
+    <div class="game-ill-item">
+      <img src="assets/img/game-ill1.webp" alt="" />
+    </div>
+    <div class="game-ill-item">
+      <img src="assets/img/game-ill2.webp" alt="" />
+    </div>
+    <div class="game-ill-item">
+      <img src="assets/img/game-ill3.webp" alt="" />
+    </div>
+    <div class="game-ill-item">
+      <img src="assets/img/game-ill4.webp" alt="" />
+    </div>
+    <div class="game-ill-item">
+      <img src="assets/img/game-ill5.webp" alt="" />
+    </div>
+    <i class="fa-solid fa-x"></i>
+  </div>
+</div>
+</header>
+    <div class="containerBox">
+      <div class="game-results">
+        <div class="game-title">第一回合</div>
+        <div class="table-boxs">
+          <div class="table-box">
+            <table>
+              <thead>
+                <tr>
+                  <th class="name-column"></th>
+                  <th class="table-center table-title">小組減碳積分表</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="name-cell">
+                    <div class="name-top">回合</div>
+                    <div class="name-bottom">效益轉換</div>
+                  </td>
+                  <td class="table-center vertical-align">
+                    <div class="client-title">
+                      委託人<br />
+                      劉小帥
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="table-center">
+                    <div class="energy">提高能源效益</div>
+                    <div class="electrical">電器使用習慣</div>
+                  </td>
+                  <td
+                    id="yellowBrownScore"
+                    class="table-center table-style vertical-align"
+                  ></td>
+                </tr>
+                <tr>
+                  <td class="table-center">
+                    <div class="low-life">低碳生活選擇</div>
+                    <div class="low-transportation">低碳交通選擇</div>
+                  </td>
+                  <td
+                    id="greenPurpleScore"
+                    class="table-center table-style vertical-align"
+                  ></td>
+                </tr>
+                <tr>
+                  <td class="table-center vertical-align round-notes">
+                    回合小計
+                  </td>
+                  <td
+                    id="combinedScore"
+                    class="table-center table-style vertical-align"
+                  ></td>
+                </tr>
+                <tr class="total-point-box">
+                  <td class="table-center vertical-align total-points">
+                    總積分
+                  </td>
+                  <td class="table-center table-style vertical-align">F</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="table-box">
+            <table>
+              <thead>
+                <tr>
+                  <th class="name-column"></th>
+                  <th class="table-center table-title">小組減碳積分表</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="name-cell">
+                    <div class="name-top">回合</div>
+                    <div class="name-bottom">效益轉換</div>
+                  </td>
+                  <td class="table-center vertical-align">
+                    <div class="client-title">
+                      委託人<br />
+                      劉小帥
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="table-center vertical-align">
+                    <div class="carbon-reductio-title">減碳量 (kg) / 年</div>
+                  </td>
+                  <td
+                    id="carbonReduction"
+                    class="table-center table-style vertical-align padding-style"
+                  ></td>
+                </tr>
+                <tr>
+                  <td class="table-center vertical-align">
+                    <div class="carbon-reductio-title">省電量 (度) / 年</div>
+                  </td>
+                  <td
+                    id="electricitySavings"
+                    class="table-center table-style vertical-align padding-style"
+                  ></td>
+                </tr>
+                <tr>
+                  <td class="table-center vertical-align">
+                    <div class="carbon-reductio-title">省電費 (元) / 年</div>
+                  </td>
+                  <td
+                    id="costSavings"
+                    class="table-center table-style vertical-align padding-style"
+                  ></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+      <div class="game-results-card">
+        <div class="game-results-title">卡牌結果</div>
+        <div class="Select-action"></div>
+      </div>
+    </div>
+    <footer><div class="footer-section">
+  Copyright © 2024 國家環境研究院 All rights reserved. | Designed by
+  <a href="https://www.lohaslife.cc/" target="_blank">LOHAS IT</a>
+</div>
+</footer>
+  </body>
+</html>

@@ -38,265 +38,269 @@ let checkAction = document.querySelector(".check-action");
 // 以選取的卡片
 let cardAction = document.querySelector(".card-action");
 // 房間冷氣彈窗
- floorPlan1.addEventListener("click", () => {
-   
-    airConditionerPop.style.display = "block";
-   
-  });
+floorPlan1.addEventListener("click", () => {
+  airConditionerPop.style.display = "block";
+});
 // 桌上型彈窗
 floorPlan2.addEventListener("click", () => {
-   
-    desktop.style.display = "block";
-   
-  });
+  desktop.style.display = "block";
+});
 //   小冰箱彈窗
 floorPlan3.addEventListener("click", () => {
-   
-    refrigerator.style.display = "block";
-   
-  });
+  refrigerator.style.display = "block";
+});
 // 電熱水氣彈窗
 floorPlan4.addEventListener("click", () => {
-   
-    waterHeater.style.display = "block";
-   
-  });
+  waterHeater.style.display = "block";
+});
 
 // 42吋電視彈窗
 floorPlan5.addEventListener("click", () => {
-   
-    television.style.display = "block";
-   
-  });
+  television.style.display = "block";
+});
 
 //   抽菸彈窗
-  floorPlanSmoke.addEventListener("click", () => {
-   
-   illumination.style.display = "block";
-   
-  });
+floorPlanSmoke.addEventListener("click", () => {
+  illumination.style.display = "block";
+});
 
 // 交通汽車彈窗
-  floorPlanCar.addEventListener("click", () => {
-   
-   transportation.style.display = "block";
-   
-  });
+floorPlanCar.addEventListener("click", () => {
+  transportation.style.display = "block";
+});
 
 //   綠生活人彈窗
-  floorPlanPerson.addEventListener("click", () => {
-   
-   greenLife.style.display = "block";
-   
-  });
+floorPlanPerson.addEventListener("click", () => {
+  greenLife.style.display = "block";
+});
 //   以選取卡牌彈窗
 checkAction.addEventListener("click", () => {
-   
-   cardAction.style.display = "block";
-   
-  });
+  cardAction.style.display = "block";
+});
 
 // 彈窗關閉
-PopCloseIcon.forEach(close=>{
+PopCloseIcon.forEach((close) => {
   close.addEventListener("click", () => {
-   
     airConditionerPop.style.display = "none";
-    desktop.style.display="none";
-   refrigerator.style.display="none";
-   television.style.display="none";
-   waterHeater.style.display="none";
-   illumination.style.display="none";
-   transportation.style.display="none";
-   greenLife.style.display="none";
-   cardAction.style.display="none";
+    desktop.style.display = "none";
+    refrigerator.style.display = "none";
+    television.style.display = "none";
+    waterHeater.style.display = "none";
+    illumination.style.display = "none";
+    transportation.style.display = "none";
+    greenLife.style.display = "none";
+    cardAction.style.display = "none";
   });
-})
-
-
-
-
+});
 
 // 卡牌計算
-document.addEventListener('DOMContentLoaded', () => {
-    // 一開始為
-    let total = 40;
-    // 所有總數class
-    const totalDisplays = document.querySelectorAll(".total");
-    //  所有的卡片
-    const cards = document.querySelectorAll('.cards');
-    
-    // 已被選取卡牌位置
-    const selectActions = document.querySelectorAll('.Select-action');
+document.addEventListener("DOMContentLoaded", () => {
+  // 一開始為
+  let total = 40;
+  // 所有總數class
+  const totalDisplays = document.querySelectorAll(".total");
+  //  所有的卡片
+  const cards = document.querySelectorAll(".cards");
 
-   
+  // 已被選取卡牌位置
+  const selectActions = document.querySelectorAll(".Select-action");
 
-    
-
-    const updateSessionStorage = () => {
+  // 更新到SessionStorage
+  const updateSessionStorage = () => {
     const selectedCards = [];
-    selectActions.forEach(selectAction => {
-        const imgs = selectAction.querySelectorAll('img.cards');
-        
-        imgs.forEach(img => {
-            // 创建一个对象来存储卡片的所有相关信息
-            const cardData = {
-                src: img.src,
-                value: img.getAttribute('data-value'),
-                score: img.getAttribute('data-score'),
-                color: img.getAttribute('data-color')  
-            };
-            
-            // 将这个对象推送到 selectedCards 数组中
-            selectedCards.push(cardData);
-        });
-    });
-    
-    // 将包含所有卡片信息的数组存储到 SessionStorage 中
-    sessionStorage.setItem('selectedCards', JSON.stringify(selectedCards));
-};
+    selectActions.forEach((selectAction) => {
+      const imgs = selectAction.querySelectorAll("img.cards");
 
-
-
-    // 跑所有卡牌
-    const updateCardState = () => {
-        cards.forEach(card => {
-            // 卡片計算
-            const value = parseInt(card.getAttribute('data-value'), 10);
-            // 總數小於卡牌數字且裡面沒有active這個class的卡片添加disabled樣式,沒有則反之
-            if (total < value && !card.classList.contains('active')) {
-                card.classList.add('disabled');
-            } else {
-                card.classList.remove('disabled');
-            }
-        });
-    };
-
-    const calculateReductions = () => {
-         
-        // 總減碳量
-        let totalCarbonReduction = 0;
-        // 總省電量
-        let totalElectricitySavings = 0;
-         // 總省電費
-        let totalCostSavings = 0;
-        // 計算黃色跟棕色分數
-        let yellowBrownScore = 0;
-        // 計算紫色跟綠色分數
-        let greenPurpleScore = 0;
-       
-        // 跑所有卡片
-        cards.forEach(card => {
-            // 計算卡牌
-            if (card.classList.contains('active')) {
-              
-                const score = parseInt(card.getAttribute('data-score'), 10);
-                const color = card.getAttribute('data-color');
-                
-                // 總減碳量=卡片分數*25
-                totalCarbonReduction += score * 25;
-                // 總省電量卡片分數*50
-                totalElectricitySavings += score * 50;
-                // 總省電費卡片分數*50*3
-                totalCostSavings += score * 50 * 3;
-
-                // 計算黃色跟棕色的分數
-                if (color === 'yellow' || color === 'brown') {
-                    yellowBrownScore += score;
-                }
-
-                // 計算綠色跟紫色的分數
-                if (color === 'green' || color === 'purple') {
-                    greenPurpleScore += score;
-                }
-                
-            }
-        });
-        // 所有顏色加起來的總分
-         const combinedScore = yellowBrownScore + greenPurpleScore;
-        // 將各個值顯示到前台
-        // 減碳量
-    document.getElementById('carbonReduction').textContent = totalCarbonReduction;
-    // 省電輛
-    document.getElementById('electricitySavings').textContent = totalElectricitySavings;
-    // 省電費
-    document.getElementById('costSavings').textContent = totalCostSavings;
-    // 黃色跟棕色分數
-    document.getElementById('yellowBrownScore').textContent = yellowBrownScore;
-    // 紫色根綠色分數
-    document.getElementById('greenPurpleScore').textContent = greenPurpleScore;
-    // 所有顏色分數
-    document.getElementById('combinedScore').textContent = combinedScore;
-
-         const results = {
-        totalCarbonReduction,
-        totalElectricitySavings,
-        totalCostSavings,
-        yellowBrownScore,
-        greenPurpleScore,
-        combinedScore
+      imgs.forEach((img) => {
+        // 儲存卡片資料
+        const cardData = {
+          src: img.src,
+          value: img.getAttribute("data-value"),
+          score: img.getAttribute("data-score"),
+          color: img.getAttribute("data-color"),
         };
-        sessionStorage.setItem('calculationResults', JSON.stringify(results));
-    };
 
-    
-    // 跑所有卡片
-    cards.forEach(card => {
-        // 計算卡片
-        card.addEventListener('click', () => {
-            const value = parseInt(card.getAttribute('data-value'), 10);
-            // 如果總數為0且其他沒有active的卡片停止做任何事
-            if (total === 0 && !card.classList.contains('active')) {
-                return;
-            }
-            // 如果卡片有active,要移除總數要加回卡片上面的值
-            if (card.classList.contains('active')) {
-                card.classList.remove('active');
-                total += value;
-                // 選取要移除的卡片
-                selectActions.forEach(selectAction => {
-                    const selectedCard = selectAction.querySelector(`img[src="${card.src}"]`);
-                    if (selectedCard) {
-                        selectAction.removeChild(selectedCard);
-                    }
-                });
-                // 總數=0或是總數小於卡片不停止動作
-            } else {
-                if (total === 0 || total < value) {
-                    return;
-                }
-                // 添加active並且總數扣除卡片值
-                card.classList.add('active');
-                total -= value;
-                // 建立img
-                const selectedCard = document.createElement('img');
-                // 建立卡片
-                selectedCard.src = card.src;
-                // 添加card這個class
-                selectedCard.className = 'cards';
-                // 設定data-value
-                selectedCard.setAttribute('data-value', card.getAttribute('data-value'));
-                 // 設定data-score
-                selectedCard.setAttribute('data-score', card.getAttribute('data-score'));
-                // 設定data-color
-                 selectedCard.setAttribute('data-color', card.getAttribute('data-color'));
-                // 將剛剛的卡片放到selectActions
-                selectActions.forEach(selectAction => {
-                    selectAction.appendChild(selectedCard.cloneNode(true));
-                });
-            }
-       
-            
-            // 最後更新總數資訊
-            totalDisplays.forEach(display => {
-                display.textContent = total; 
-            });
-            
-            updateCardState();
-            updateSessionStorage();
-            calculateReductions(); 
-             
-        });
+        //將卡片資料儲存到selectedCards
+        selectedCards.push(cardData);
+      });
     });
 
+    // 將卡片資料儲存到sessionStorage
+    sessionStorage.setItem("selectedCards", JSON.stringify(selectedCards));
+  };
+
+  // 更新所有卡牌
+  const updateCardState = () => {
+    // 檢查是否有綠色卡片
+    let greenCardSelected = false;
+
+    // 跑所有卡片
+    cards.forEach((card) => {
+      // 檢查卡片顏色
+      const color = card.getAttribute("data-color");
+      // 如果卡片被選取並且顏色是綠色
+      if (card.classList.contains("active") && color === "green") {
+        // 表示綠色卡片被選取
+        greenCardSelected = true;
+      }
+    });
+
+    // 計算卡片值
+    cards.forEach((card) => {
+      // 取得卡片值
+      const value = parseInt(card.getAttribute("data-value"), 10);
+      // 取得卡片顏色
+      const color = card.getAttribute("data-color");
+      // 判斷是否添加disabled
+      if (
+        // 總分小於卡片值且卡片沒有被選取
+        // 如果已經選取了1張綠色卡片，並且另外1張綠色卡片還沒辦選到
+        (total < value && !card.classList.contains("active")) ||
+        (greenCardSelected &&
+          color === "green" &&
+          !card.classList.contains("active"))
+        // 哪個條件成立就加上disabled
+      ) {
+        card.classList.add("disabled");
+        // 沒有則移除
+      } else {
+        card.classList.remove("disabled");
+      }
+    });
+  };
+
+  // 計算減碳分數
+  const calculateReductions = () => {
+    // 總減碳量
+    let totalCarbonReduction = 0;
+    // 總省電量
+    let totalElectricitySavings = 0;
+    // 總省電費
+    let totalCostSavings = 0;
+    // 計算黃色跟棕色分數
+    let yellowBrownScore = 0;
+    // 計算紫色跟綠色分數
+    let greenPurpleScore = 0;
+
+    // 跑所有卡片
+    cards.forEach((card) => {
+      // 計算卡牌
+      if (card.classList.contains("active")) {
+        const score = parseInt(card.getAttribute("data-score"), 10);
+        const color = card.getAttribute("data-color");
+
+        // 總減碳量=卡片分數*25
+        totalCarbonReduction += score * 25;
+        // 總省電量卡片分數*50
+        totalElectricitySavings += score * 50;
+        // 總省電費卡片分數*50*3
+        totalCostSavings += score * 50 * 3;
+
+        // 計算黃色跟棕色的分數
+        if (color === "yellow" || color === "brown") {
+          yellowBrownScore += score;
+        }
+
+        // 計算綠色跟紫色的分數
+        if (color === "green" || color === "purple") {
+          greenPurpleScore += score;
+        }
+      }
+    });
+    // 所有顏色加起來的總分
+    const combinedScore = yellowBrownScore + greenPurpleScore;
+    // 將各個值顯示到前台
+    // 減碳量
+    document.getElementById("carbonReduction").textContent =
+      totalCarbonReduction;
+    // 省電量
+    document.getElementById("electricitySavings").textContent =
+      totalElectricitySavings;
+    // 省電費
+    document.getElementById("costSavings").textContent = totalCostSavings;
+    // 黃色跟棕色分數
+    document.getElementById("yellowBrownScore").textContent = yellowBrownScore;
+    // 紫色根綠色分數
+    document.getElementById("greenPurpleScore").textContent = greenPurpleScore;
+    // 所有顏色分數
+    document.getElementById("combinedScore").textContent = combinedScore;
+
+    const results = {
+      totalCarbonReduction,
+      totalElectricitySavings,
+      totalCostSavings,
+      yellowBrownScore,
+      greenPurpleScore,
+      combinedScore,
+    };
+    sessionStorage.setItem("calculationResults", JSON.stringify(results));
+  };
+
+  // 跑所有卡片
+  cards.forEach((card) => {
+    // 計算卡片
+    card.addEventListener("click", () => {
+      const value = parseInt(card.getAttribute("data-value"), 10);
+      // 如果總數為0且其他沒有active的卡片停止做任何事
+      if (total === 0 && !card.classList.contains("active")) {
+        return;
+      }
+      // 如果卡片有active,要移除總數要加回卡片上面的值
+      if (card.classList.contains("active")) {
+        card.classList.remove("active");
+        total += value;
+        // 選取要移除的卡片
+        selectActions.forEach((selectAction) => {
+          const selectedCard = selectAction.querySelector(
+            `img[src="${card.src}"]`
+          );
+          if (selectedCard) {
+            selectAction.removeChild(selectedCard);
+          }
+        });
+        // 總數=0或是總數小於卡片不停止動作
+      } else {
+        if (total === 0 || total < value) {
+          return;
+        }
+        // 添加active並且總數扣除卡片值
+        card.classList.add("active");
+        total -= value;
+        // 建立img
+        const selectedCard = document.createElement("img");
+        // 建立卡片
+        selectedCard.src = card.src;
+        // 添加card這個class
+        selectedCard.className = "cards";
+        // 設定data-value
+        selectedCard.setAttribute(
+          "data-value",
+          card.getAttribute("data-value")
+        );
+        // 設定data-score
+        selectedCard.setAttribute(
+          "data-score",
+          card.getAttribute("data-score")
+        );
+        // 設定data-color
+        selectedCard.setAttribute(
+          "data-color",
+          card.getAttribute("data-color")
+        );
+        // 將剛剛的卡片放到selectActions
+        selectActions.forEach((selectAction) => {
+          selectAction.appendChild(selectedCard.cloneNode(true));
+        });
+      }
+
+      // 最後更新總數資訊
+      totalDisplays.forEach((display) => {
+        display.textContent = total;
+      });
+
+      updateCardState();
+      updateSessionStorage();
+      calculateReductions();
+    });
+  });
 });
- 

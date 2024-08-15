@@ -1,7 +1,9 @@
+// 劉小帥平面圖
 .floor-plan-box {
   margin: 0 auto;
   max-width: 1800px;
   width: 100%;
+
   .floor-plan {
     display: flex;
     justify-content: space-around;
@@ -32,13 +34,28 @@
         .text-2 {
           display: flex;
           span {
-            color: #ffee57;
+            color: #068;
             font-family: "Noto Sans TC";
             font-size: 48px;
             font-style: normal;
             font-weight: 700;
             line-height: normal;
             letter-spacing: 1.5px;
+            text-shadow: 2px 2px 0 #ffee57, -2px -2px 0 #ffee57,
+              -2px 2px 0 #ffee57, 2px -2px 0 #ffee57, 2px 0 0 #ffee57,
+              -2px 0 0 #ffee57, 0 2px 0 #ffee57, 0 -2px 0 #ffee57;
+          }
+        }
+      }
+
+      .mamaLi-text {
+        background: #ef3f6b;
+        .mamaLi-text2 {
+          span {
+            color: #ef4e74;
+            text-shadow: 2px 2px 0 #ffee57, -2px -2px 0 #ffee57,
+              -2px 2px 0 #ffee57, 2px -2px 0 #ffee57, 2px 0 0 #ffee57,
+              -2px 0 0 #ffee57, 0 2px 0 #ffee57, 0 -2px 0 #ffee57;
           }
         }
       }
@@ -73,6 +90,49 @@
       .floor-plan5 {
         bottom: 10%;
         right: -10%;
+      }
+    }
+  }
+  // 李媽媽平面圖
+  .mamaLi-floor-plan {
+    display: flex;
+    justify-content: space-evenly;
+    .floor-plan-content {
+      .mamaLi-floor1,
+      .mamaLi-floor2,
+      .mamaLi-floor3,
+      .mamaLi-floor4,
+      .mamaLi-floor5,
+      .mamaLi-floor6,
+      .mamaLi-floor7 {
+        position: absolute;
+      }
+      .mamaLi-floor1 {
+        top: 33%;
+        left: -13%;
+      }
+      .mamaLi-floor2 {
+        top: -6%;
+        left: 1%;
+      }
+      .mamaLi-floor3 {
+        top: -3%;
+        left: 32%;
+      }
+      .mamaLi-floor4 {
+        right: -15%;
+        top: -2%;
+        left: auto;
+      }
+      .mamaLi-floor5 {
+        right: -22%;
+        bottom: 34%;
+      }
+      .mamaLi-floor6 {
+        right: -22%;
+      }
+      .mamaLi-floor7 {
+        left: -13%;
       }
     }
   }

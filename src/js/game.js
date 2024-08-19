@@ -94,6 +94,7 @@ PopCloseIcon.forEach((close) => {
 });
 
 // 卡牌計算
+
 document.addEventListener("DOMContentLoaded", () => {
   // 一開始為
   let total = 40;
@@ -101,39 +102,31 @@ document.addEventListener("DOMContentLoaded", () => {
   const totalDisplays = document.querySelectorAll(".total");
   //  所有的卡片
   const cards = document.querySelectorAll(".cards");
-
   // 已被選取卡牌位置
-  const selectActions = document.querySelectorAll(".Select-action");
-
+  const selectActions = document.querySelector(".Select-action");
   // 更新到SessionStorage
   const updateSessionStorage = () => {
     const selectedCards = [];
-    selectActions.forEach((selectAction) => {
-      const imgs = selectAction.querySelectorAll("img.cards");
+    const imgs = selectActions.querySelectorAll("img.cards");
 
-      imgs.forEach((img) => {
-        // 儲存卡片資料
-        const cardData = {
-          src: img.src,
-          value: img.getAttribute("data-value"),
-          score: img.getAttribute("data-score"),
-          color: img.getAttribute("data-color"),
-        };
-
-        //將卡片資料儲存到selectedCards
-        selectedCards.push(cardData);
-      });
+    imgs.forEach((img) => {
+      // 儲存卡片資料
+      const cardData = {
+        src: img.src,
+        value: img.getAttribute("data-value"),
+        score: img.getAttribute("data-score"),
+        color: img.getAttribute("data-color"),
+      };
+      //將卡片資料儲存到selectedCards
+      selectedCards.push(cardData);
     });
-
     // 將卡片資料儲存到sessionStorage
     sessionStorage.setItem("selectedCards", JSON.stringify(selectedCards));
   };
-
   // 更新所有卡牌
   const updateCardState = () => {
     // 檢查是否有綠色卡片
     let greenCardSelected = false;
-
     // 跑所有卡片
     cards.forEach((card) => {
       // 檢查卡片顏色
@@ -144,7 +137,6 @@ document.addEventListener("DOMContentLoaded", () => {
         greenCardSelected = true;
       }
     });
-
     // 計算卡片值
     cards.forEach((card) => {
       // 取得卡片值
@@ -168,7 +160,6 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     });
   };
-
   // 計算減碳分數
   const calculateReductions = () => {
     // 總減碳量
@@ -181,32 +172,32 @@ document.addEventListener("DOMContentLoaded", () => {
     let yellowBrownScore = 0;
     // 計算紫色跟綠色分數
     let greenPurpleScore = 0;
-
     // 跑所有卡片
     cards.forEach((card) => {
-      // 計算卡牌
       if (card.classList.contains("active")) {
         const score = parseInt(card.getAttribute("data-score"), 10);
         const color = card.getAttribute("data-color");
-
         // 總減碳量=卡片分數*25
         totalCarbonReduction += score * 25;
-        // 總省電量卡片分數*50
-        totalElectricitySavings += score * 50;
-        // 總省電費卡片分數*50*3
-        totalCostSavings += score * 50 * 3;
+        // 卡片如果不是綠色或是紫色就會計算總省電量跟總省電費
+        if (color !== "green" && color !== "purple") {
+          // 總省電量=卡片分數*50
+          totalElectricitySavings += score * 50;
+          // 總省電費=卡片分數*50*3
+          totalCostSavings += score * 50 * 3;
+        }
 
         // 計算黃色跟棕色的分數
         if (color === "yellow" || color === "brown") {
           yellowBrownScore += score;
         }
-
         // 計算綠色跟紫色的分數
         if (color === "green" || color === "purple") {
           greenPurpleScore += score;
         }
       }
     });
+
     // 所有顏色加起來的總分
     const combinedScore = yellowBrownScore + greenPurpleScore;
     // 將各個值顯示到前台
@@ -220,11 +211,12 @@ document.addEventListener("DOMContentLoaded", () => {
     document.getElementById("costSavings").textContent = totalCostSavings;
     // 黃色跟棕色分數
     document.getElementById("yellowBrownScore").textContent = yellowBrownScore;
-    // 紫色根綠色分數
+    // 紫色跟綠色分數
     document.getElementById("greenPurpleScore").textContent = greenPurpleScore;
     // 所有顏色分數
     document.getElementById("combinedScore").textContent = combinedScore;
 
+    // 將所有值存起來
     const results = {
       totalCarbonReduction,
       totalElectricitySavings,
@@ -241,6 +233,7 @@ document.addEventListener("DOMContentLoaded", () => {
     // 計算卡片
     card.addEventListener("click", () => {
       const value = parseInt(card.getAttribute("data-value"), 10);
+      const color = card.getAttribute("data-color");
       // 如果總數為0且其他沒有active的卡片停止做任何事
       if (total === 0 && !card.classList.contains("active")) {
         return;
@@ -250,14 +243,12 @@ document.addEventListener("DOMContentLoaded", () => {
         card.classList.remove("active");
         total += value;
         // 選取要移除的卡片
-        selectActions.forEach((selectAction) => {
-          const selectedCard = selectAction.querySelector(
-            `img[src="${card.src}"]`
-          );
-          if (selectedCard) {
-            selectAction.removeChild(selectedCard);
-          }
-        });
+        const selectedCard = selectActions.querySelector(
+          `img[src="${card.src}"]`
+        );
+        if (selectedCard) {
+          selectActions.removeChild(selectedCard);
+        }
         // 總數=0或是總數小於卡片不停止動作
       } else {
         if (total === 0 || total < value) {
@@ -287,12 +278,24 @@ document.addEventListener("DOMContentLoaded", () => {
           "data-color",
           card.getAttribute("data-color")
         );
-        // 將剛剛的卡片放到selectActions
-        selectActions.forEach((selectAction) => {
-          selectAction.appendChild(selectedCard.cloneNode(true));
-        });
-      }
 
+        let inserted = false;
+        const existingCards = selectActions.querySelectorAll("img.cards");
+
+        // 在相同颜色的卡片后面插入新卡片
+        existingCards.forEach((existingCard) => {
+          const existingColor = existingCard.getAttribute("data-color");
+          if (existingColor === color) {
+            selectActions.insertBefore(selectedCard, existingCard.nextSibling);
+            inserted = true;
+          }
+        });
+
+        // 如果没有找到相同颜色的卡片，则插入到最后
+        if (!inserted) {
+          selectActions.appendChild(selectedCard);
+        }
+      }
       // 最後更新總數資訊
       totalDisplays.forEach((display) => {
         display.textContent = total;

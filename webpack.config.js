@@ -172,6 +172,12 @@ module.exports = {
       filename: "mamaLi4.html",
       chunks: ["mains", "main"],
     }),
+    new HtmlWebpackPlugin({
+      template: path.resolve(__dirname, "./src/mamaLi-work-rest.html"),
+      minify: false,
+      filename: "mamaLi-work-rest.html",
+      chunks: ["mains", "main"],
+    }),
 
     new HtmlWebpackPartialsPlugin({
       path: path.join(__dirname, "./src/layout/header.html"),
@@ -193,6 +199,7 @@ module.exports = {
         "mamaLi2.html",
         "mamaLi3.html",
         "mamaLi4.html",
+        "mamaLi-work-rest.html",
       ], //需引用的頁面記得新增在這裡
     }),
     new HtmlWebpackPartialsPlugin({
@@ -215,6 +222,7 @@ module.exports = {
         "mamaLi2.html",
         "mamaLi3.html",
         "mamaLi4.html",
+        "mamaLi-work-rest.html",
       ],
     }),
     new HtmlWebpackPartialsPlugin({
@@ -237,6 +245,7 @@ module.exports = {
         "mamaLi2.html",
         "mamaLi3.html",
         "mamaLi4.html",
+        "mamaLi-work-rest.html",
       ],
     }),
   ],

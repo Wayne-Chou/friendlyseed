@@ -14,6 +14,7 @@
       max-width: 200px;
       width: 100%;
       margin: 0 auto;
+      text-align: center;
       a {
         display: inline-block;
 
@@ -131,7 +132,7 @@
       overflow-x: scroll;
       &.active-style {
         &::after {
-          bottom: 65px;
+          bottom: 108px;
           left: 43%;
           transform: translateX(0%);
         }

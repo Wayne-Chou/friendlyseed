@@ -1,0 +1,51 @@
+.game-success-page {
+  max-width: 1300px;
+  width: 100%;
+  margin: 0 auto;
+  .game-success-title {
+    text-align: center;
+    font-family: "Noto Sans TC";
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 0.32px;
+    color: #00a4c5;
+    text-shadow: 2px 2px 0 #fff, -2px -2px 0 #fff, -2px 2px 0 #fff,
+      2px -2px 0 #fff, 2px 0 0 #fff, -2px 0 0 #fff, 0 2px 0 #fff, 0 -2px 0 #fff;
+  }
+  .game-success-des {
+    text-align: center;
+    font-family: "Noto Sans TC";
+    font-size: 138.627px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 1.109px;
+    color: #00a4c5;
+    text-shadow: 2px 2px 0 #fff, -2px -2px 0 #fff, -2px 2px 0 #fff,
+      2px -2px 0 #fff, 2px 0 0 #fff, -2px 0 0 #fff, 0 2px 0 #fff, 0 -2px 0 #fff;
+  }
+  .game-success-btn {
+    max-width: 735px;
+    width: 100%;
+    margin: 80px auto 0;
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    a {
+      text-decoration: none;
+      display: inline-block;
+      padding: 10px 110px;
+      border: 5px solid #fff;
+      background: #f9be00;
+      color: #fff;
+      font-family: "Noto Sans TC";
+      font-size: 26px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: normal;
+      letter-spacing: 0.208px;
+    }
+  }
+}

@@ -1,0 +1,33 @@
+// 遊戲進行中樣式
+.Game-in-progress {
+  max-width: 850px;
+  width: 100%;
+  margin: 0 auto;
+  .Game-in-progress-img {
+    text-align: center;
+  }
+  .Game-in-progress-text {
+    text-align: center;
+    font-family: "Noto Sans TC";
+    font-size: 138.627px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 1.109px;
+    margin-top: 30px;
+    color: #00a4c5;
+    text-shadow: 2px 2px 0 #fff, -2px -2px 0 #fff, -2px 2px 0 #fff,
+      2px -2px 0 #fff, 2px 0 0 #fff, -2px 0 0 #fff, 0 2px 0 #fff, 0 -2px 0 #fff;
+  }
+}
+// 老鷹位置
+.eagle {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  max-width: 400px;
+  width: 100%;
+  img {
+    width: 100%;
+  }
+}

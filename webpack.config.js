@@ -172,10 +172,23 @@ module.exports = {
       filename: "mamaLi4.html",
       chunks: ["mains", "main"],
     }),
+    // 李媽媽作息頁
     new HtmlWebpackPlugin({
       template: path.resolve(__dirname, "./src/mamaLi-work-rest.html"),
       minify: false,
       filename: "mamaLi-work-rest.html",
+      chunks: ["mains", "main"],
+    }),
+    new HtmlWebpackPlugin({
+      template: path.resolve(__dirname, "./src/Game-in-progress.html"),
+      minify: false,
+      filename: "Game-in-progress.html",
+      chunks: ["mains", "main"],
+    }),
+    new HtmlWebpackPlugin({
+      template: path.resolve(__dirname, "./src/game-success-page.html"),
+      minify: false,
+      filename: "game-success-page.html",
       chunks: ["mains", "main"],
     }),
 
@@ -200,6 +213,8 @@ module.exports = {
         "mamaLi3.html",
         "mamaLi4.html",
         "mamaLi-work-rest.html",
+        "Game-in-progress.html",
+        "game-success-page.html",
       ], //需引用的頁面記得新增在這裡
     }),
     new HtmlWebpackPartialsPlugin({
@@ -223,6 +238,8 @@ module.exports = {
         "mamaLi3.html",
         "mamaLi4.html",
         "mamaLi-work-rest.html",
+        "Game-in-progress.html",
+        "game-success-page.html",
       ],
     }),
     new HtmlWebpackPartialsPlugin({
@@ -246,6 +263,8 @@ module.exports = {
         "mamaLi3.html",
         "mamaLi4.html",
         "mamaLi-work-rest.html",
+        "Game-in-progress.html",
+        "game-success-page.html",
       ],
     }),
   ],

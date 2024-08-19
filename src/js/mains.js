@@ -93,6 +93,8 @@ import MamaLiFloorPlan7 from "../img/李媽媽平面圖7.webp";
 import MamaLiFloorPlan8 from "../img/李媽媽平面圖8.webp";
 import MamaLiFloorPlan9 from "../img/李媽媽平面圖9.webp";
 import MamaLiFloorPlan10 from "../img/李媽媽平面圖10.webp";
+import GameInProgress from "../img/遊戲進行中圖.webp";
+import eagle from "../img/老鷹圖.webp";
 
 // 漢堡選單開關
 let hamburgerIcon = document.querySelector(".hamburger-icon");

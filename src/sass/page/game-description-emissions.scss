@@ -1,0 +1,64 @@
+// 遊戲說明及淨靈二三事共用css
+
+.section-container {
+  max-width: 1400px;
+  width: 100%;
+  margin: 0 auto;
+  position: relative;
+  .content-title {
+    text-align: center;
+    color: #fff;
+    font-family: "Noto Sans TC";
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 0.32px;
+  }
+  .content-wrapper {
+    max-height: 788px;
+    overflow-y: scroll;
+    .image-wrapper {
+      width: 100%;
+      img {
+        width: 100%;
+      }
+    }
+  }
+  .button-group {
+    // display: flex;
+    // justify-content: center;
+    // gap: 20px;
+    position: absolute;
+    right: 0;
+    bottom: 20%;
+    max-width: 234px;
+    width: 100%;
+    a {
+      display: block;
+      text-decoration: none;
+      color: #fff;
+      font-family: "Noto Sans TC";
+      font-size: 26px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: normal;
+      letter-spacing: 0.208px;
+      border: 5px solid #fff;
+      text-align: center;
+      background: #f9be00;
+      margin-bottom: 20px;
+      padding: 10px 20px;
+    }
+  }
+}
+@media (max-width: 1024px) {
+  .section-container {
+    .content-title {
+      font-size: 32px;
+    }
+    .content-wrapper {
+      margin: 0 20px;
+    }
+  }
+}

@@ -1,0 +1,168 @@
+// 登入樣式
+.log-style-bac {
+  background: rgba(255, 255, 255, 0.4);
+  padding: 14px 0;
+  .log-style-box {
+    margin: 0 auto;
+    width: 100%;
+    max-width: 1600px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    .groups {
+      display: flex;
+      gap: 5px;
+      align-items: center;
+      .group {
+        padding: 3px 10px;
+        border-radius: 20px;
+        background: #fff;
+        color: #00517a;
+
+        font-family: "Noto Sans TC";
+        font-size: 15px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        letter-spacing: 0.12px;
+      }
+    }
+    .name {
+      color: #00517a;
+      font-family: "Noto Sans TC";
+      font-size: 15px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: normal;
+      letter-spacing: 0.12px;
+    }
+  }
+}
+
+// 劉小帥登入樣式
+.login-Liu-box {
+  max-width: 1440px;
+  width: 100%;
+  margin: 0 auto;
+  .login-Liu-title {
+    text-align: center;
+    color: #fff;
+    font-family: "Noto Sans TC";
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 0.32px;
+    margin-bottom: 90px;
+  }
+  .login-Liu-name {
+    max-width: 113px;
+    width: 100%;
+    margin: 0 auto 40px;
+    background: #b094c4;
+    padding: 10px;
+    color: #00a4c5;
+    text-align: center;
+    font-family: "Noto Sans TC";
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 0.32px;
+    text-shadow: 2px 2px 0 #fff, -2px -2px 0 #fff, -2px 2px 0 #fff,
+      2px -2px 0 #fff, 2px 0 0 #fff, -2px 0 0 #fff, 0 2px 0 #fff, 0 -2px 0 #fff;
+  }
+  .login-Liu-img {
+    text-align: center;
+  }
+  .login-Liu-btn {
+    max-width: 220px;
+    width: 100%;
+    margin: 40px auto 0;
+    text-align: center;
+    a {
+      display: inline-block;
+      padding: 10px 70px;
+      background: #f39800;
+      text-decoration: none;
+      border-radius: 80px;
+      color: #fff;
+      font-family: "Noto Sans TC";
+      font-size: 18px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: normal;
+      letter-spacing: 0.18px;
+    }
+  }
+}
+
+// 組別設定樣式
+.group-setting-box {
+  max-width: 1440px;
+  width: 100%;
+  margin: 0 auto;
+  .group-setting-title {
+    text-align: center;
+    color: #fff;
+    font-family: "Noto Sans TC";
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 2px;
+    margin-bottom: 90px;
+  }
+  .group-setting-select-box {
+    max-width: 655px;
+    width: 100%;
+    margin: 0 auto;
+    background: #fff;
+    padding: 40px 100px;
+    border-radius: 10px;
+    label {
+      color: #333;
+
+      font-family: "Noto Sans TC";
+      font-size: 20px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: normal;
+      letter-spacing: 0.16px;
+      position: relative;
+      display: block;
+      margin-bottom: 40px;
+      &::after {
+        content: "*";
+        display: inline-block;
+        width: 5px;
+        height: 5px;
+        color: #ff2828;
+        margin: 0;
+        position: absolute;
+        top: 0;
+      }
+    }
+    select {
+      width: 100%;
+      height: 48px;
+      margin-bottom: 40px;
+      option:disabled {
+        background-color: #e0e0e0;
+        color: #999;
+      }
+    }
+    .group-btn-box {
+      text-align: center;
+      button {
+        border: 1px solid transparent;
+        border-radius: 80px;
+        padding: 10px;
+        background: #f39800;
+        color: #ffffff;
+        max-width: 200px;
+        width: 100%;
+      }
+    }
+  }
+}

@@ -1,3 +1,7 @@
+// 李媽媽跟劉小帥手指樣式
+.cursor-pointer {
+  cursor: pointer;
+}
 // 劉小帥平面圖
 .floor-plan-box {
   margin: 0 auto;
@@ -13,6 +17,7 @@
       flex-direction: column;
       align-items: center;
       gap: 20px;
+
       .floor-plan-action-text {
         height: 207px;
         width: 215px;

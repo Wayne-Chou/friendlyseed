@@ -179,18 +179,84 @@ module.exports = {
       filename: "mamaLi-work-rest.html",
       chunks: ["mains", "main"],
     }),
+    // 遊戲進行中頁面
     new HtmlWebpackPlugin({
       template: path.resolve(__dirname, "./src/Game-in-progress.html"),
       minify: false,
       filename: "Game-in-progress.html",
       chunks: ["mains", "main"],
     }),
+    // 遊戲完成頁
     new HtmlWebpackPlugin({
       template: path.resolve(__dirname, "./src/game-success-page.html"),
       minify: false,
       filename: "game-success-page.html",
       chunks: ["mains", "main"],
     }),
+    // 登入後頁面
+    new HtmlWebpackPlugin({
+      template: path.resolve(__dirname, "./src/login-page.html"),
+      minify: false,
+      filename: "login-page.html",
+      chunks: ["mains", "main"],
+    }),
+    // 劉小帥QRcode頁面
+    new HtmlWebpackPlugin({
+      template: path.resolve(__dirname, "./src/login-Liu.html"),
+      minify: false,
+      filename: "login-Liu.html",
+      chunks: ["mains", "main"],
+    }),
+    // 組別設定頁面
+    new HtmlWebpackPlugin({
+      template: path.resolve(__dirname, "./src/group-settings.html"),
+      minify: false,
+      filename: "group-settings.html",
+      chunks: ["mains", "main"],
+    }),
+    // 登入選擇角色頁
+    new HtmlWebpackPlugin({
+      template: path.resolve(__dirname, "./src/login-choose-role.html"),
+      minify: false,
+      filename: "login-choose-role.html",
+      chunks: ["mains", "main"],
+    }),
+    // 登入動畫頁
+    new HtmlWebpackPlugin({
+      template: path.resolve(__dirname, "./src/loginTransitionsPage.html"),
+      minify: false,
+      filename: "loginTransitionsPage.html",
+      chunks: ["mains", "main"],
+    }),
+    // 登入流小帥頁面
+    new HtmlWebpackPlugin({
+      template: path.resolve(__dirname, "./src/login-roleTrans1.html"),
+      minify: false,
+      filename: "login-roleTrans1.html",
+      chunks: ["mains", "main"],
+    }),
+    // 遊戲說明頁
+    new HtmlWebpackPlugin({
+      template: path.resolve(__dirname, "./src/game-description.html"),
+      minify: false,
+      filename: "game-description.html",
+      chunks: ["mains", "main"],
+    }),
+    // 淨靈二三事
+    new HtmlWebpackPlugin({
+      template: path.resolve(__dirname, "./src/things-about-emissions.html"),
+      minify: false,
+      filename: "things-about-emissions.html",
+      chunks: ["mains", "main"],
+    }),
+    // 究極攻略
+    new HtmlWebpackPlugin({
+      template: path.resolve(__dirname, "./src/ultimate-strategy.html"),
+      minify: false,
+      filename: "ultimate-strategy.html",
+      chunks: ["mains", "main"],
+    }),
+
 
     new HtmlWebpackPartialsPlugin({
       path: path.join(__dirname, "./src/layout/header.html"),
@@ -215,6 +281,15 @@ module.exports = {
         "mamaLi-work-rest.html",
         "Game-in-progress.html",
         "game-success-page.html",
+        "login-page.html",
+        "login-Liu.html",
+        "group-settings.html",
+        "login-choose-role.html",
+        "loginTransitionsPage.html",
+        "login-roleTrans1.html",
+        "game-description.html",
+        "things-about-emissions.html",
+        "ultimate-strategy.html",
       ], //需引用的頁面記得新增在這裡
     }),
     new HtmlWebpackPartialsPlugin({
@@ -240,6 +315,15 @@ module.exports = {
         "mamaLi-work-rest.html",
         "Game-in-progress.html",
         "game-success-page.html",
+        "login-page.html",
+        "login-Liu.html",
+        "group-settings.html",
+        "login-choose-role.html",
+        "loginTransitionsPage.html",
+        "login-roleTrans1.html",
+        "game-description.html",
+        "things-about-emissions.html",
+        "ultimate-strategy.html",
       ],
     }),
     new HtmlWebpackPartialsPlugin({
@@ -265,6 +349,15 @@ module.exports = {
         "mamaLi-work-rest.html",
         "Game-in-progress.html",
         "game-success-page.html",
+        "login-page.html",
+        "login-Liu.html",
+        "group-settings.html",
+        "login-choose-role.html",
+        "loginTransitionsPage.html",
+        "login-roleTrans1.html",
+        "game-description.html",
+        "things-about-emissions.html",
+        "ultimate-strategy.html",
       ],
     }),
   ],

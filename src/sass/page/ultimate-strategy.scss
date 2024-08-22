@@ -1,0 +1,57 @@
+.down-box {
+  max-width: 1600px;
+  width: 100%;
+  margin: 0 auto;
+  .down-title {
+    text-align: center;
+    color: #fff;
+    font-family: "Noto Sans TC";
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 0.32px;
+    margin-bottom: 20px;
+  }
+  .down-content {
+    padding: 40px 60px;
+    background: #fff;
+    .down-list {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 30px 17.43px 21px 20px;
+      border-bottom: 1px solid #000;
+      .down-file-name {
+        color: #000;
+        text-align: justify;
+        font-family: "Noto Sans TC";
+        font-size: 20px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: normal;
+        letter-spacing: 0.16px;
+      }
+      .down-file {
+        color: #000;
+        text-align: justify;
+        font-family: "Noto Sans TC";
+        font-size: 20px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: normal;
+        letter-spacing: 0.16px;
+      }
+      .down-name {
+        color: #00a0e9;
+        text-align: justify;
+        font-family: "Noto Sans TC";
+        font-size: 26px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: normal;
+        letter-spacing: 0.208px;
+      }
+    }
+  }
+}

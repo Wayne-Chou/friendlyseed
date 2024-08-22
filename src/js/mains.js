@@ -95,6 +95,43 @@ import MamaLiFloorPlan9 from "../img/李媽媽平面圖9.webp";
 import MamaLiFloorPlan10 from "../img/李媽媽平面圖10.webp";
 import GameInProgress from "../img/遊戲進行中圖.webp";
 import eagle from "../img/老鷹圖.webp";
+import QRcode from "../img/QRcode.webp";
+import gameDes1 from "../img/遊戲說明1.webp";
+import gameDes2 from "../img/遊戲說明2.webp";
+import gameDes3 from "../img/遊戲說明3.webp";
+import gameDes4 from "../img/遊戲說明4.webp";
+import gameDes5 from "../img/遊戲說明5.webp";
+import gameDes6 from "../img/遊戲說明6.webp";
+import gameDes7 from "../img/遊戲說明7.webp";
+import gameDes8 from "../img/遊戲說明8.webp";
+import gameDes9 from "../img/遊戲說明9.webp";
+import gameDes10 from "../img/遊戲說明10.webp";
+import gameDes11 from "../img/遊戲說明11.webp";
+import gameDes12 from "../img/遊戲說明12.webp";
+import gameDes13 from "../img/遊戲說明13.webp";
+import gameDes14 from "../img/遊戲說明14.webp";
+import gameDes15 from "../img/遊戲說明15.webp";
+import gameDes16 from "../img/遊戲說明16.webp";
+import gameDes17 from "../img/遊戲說明17.webp";
+import gameDes18 from "../img/遊戲說明18.webp";
+import thingEmissions1 from "../img/淨靈1.webp";
+import thingEmissions2 from "../img/淨靈2.webp";
+import thingEmissions3 from "../img/淨靈3.webp";
+import thingEmissions4 from "../img/淨靈4.webp";
+import thingEmissions5 from "../img/淨靈5.webp";
+import thingEmissions6 from "../img/淨靈6.webp";
+import thingEmissions7 from "../img/淨靈7.webp";
+import thingEmissions8 from "../img/淨靈8.webp";
+import thingEmissions9 from "../img/淨靈9.webp";
+import thingEmissions10 from "../img/淨靈10.webp";
+import thingEmissions11 from "../img/淨靈11.webp";
+import thingEmissions12 from "../img/淨靈12.webp";
+import thingEmissions13 from "../img/淨靈13.webp";
+import thingEmissions14 from "../img/淨靈14.webp";
+import thingEmissions15 from "../img/淨靈15.webp";
+import thingEmissions16 from "../img/淨靈16.webp";
+import thingEmissions17 from "../img/淨靈17.webp";
+import downimg from "../img/下載圖.webp";
 
 // 漢堡選單開關
 let hamburgerIcon = document.querySelector(".hamburger-icon");
@@ -117,3 +154,27 @@ closeIcons.forEach((closeIcon) => {
     gameillustrate.style.display = "none";
   });
 });
+
+
+// // 獲得選框
+// const selectElement = document.getElementById('group-select');
+// // 放已選取框的值
+//   const selectedValues = [];
+// // 監聽已被點選事件
+//   selectElement.addEventListener('change', function() {
+//     // 取得目前的值
+//     const selectedValue = this.value;
+//     // 將目前的值放到陣列中
+//     selectedValues.push(selectedValue);
+
+//     // 跑所有的選框
+//     for (let option of this.options) {
+//       // 如果裡面有值就將他改為disabled
+//       if (selectedValues.includes(option.value)) {
+//         option.disabled = true;
+//       }
+//     }
+//   });
+
+
+

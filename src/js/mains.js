@@ -154,27 +154,3 @@ closeIcons.forEach((closeIcon) => {
     gameillustrate.style.display = "none";
   });
 });
-
-
-// // 獲得選框
-// const selectElement = document.getElementById('group-select');
-// // 放已選取框的值
-//   const selectedValues = [];
-// // 監聽已被點選事件
-//   selectElement.addEventListener('change', function() {
-//     // 取得目前的值
-//     const selectedValue = this.value;
-//     // 將目前的值放到陣列中
-//     selectedValues.push(selectedValue);
-
-//     // 跑所有的選框
-//     for (let option of this.options) {
-//       // 如果裡面有值就將他改為disabled
-//       if (selectedValues.includes(option.value)) {
-//         option.disabled = true;
-//       }
-//     }
-//   });
-
-
-

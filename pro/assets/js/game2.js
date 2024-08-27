@@ -1,0 +1,1 @@
+(()=>{var e=document.querySelector(".check-action"),c=document.querySelector(".card-action");document.querySelectorAll(".Pop-close-icon").forEach((function(e){e.addEventListener("click",(function(){c.style.display="none"}))})),e.addEventListener("click",(function(){c.style.display="block"}))})();

@@ -1,0 +1,63 @@
+.team-box {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  .team-title {
+    text-align: center;
+    color: #fff;
+    font-family: "Noto Sans TC";
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 2px;
+    margin-bottom: 40px;
+  }
+  .team-score-box {
+    padding: 36px 100px;
+    background: #fff;
+    max-width: 1200px;
+    width: 100%;
+  }
+  .team-round-score {
+    display: flex;
+    justify-content: center;
+    background: #f6f6f6;
+    margin-bottom: 13px;
+    .team-item {
+      flex: 1;
+      color: #00a0e9;
+
+      font-family: "Noto Sans TC";
+      font-size: 30px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: normal;
+      letter-spacing: 1.5px;
+      text-align: center;
+      padding: 20px 32px;
+    }
+  }
+  .team-groups {
+    display: flex;
+    justify-content: center;
+    background: #f9be00;
+    margin-bottom: 13px;
+    .team-group {
+      flex: 1;
+      text-align: center;
+      color: #fff;
+      font-family: "Noto Sans TC";
+      font-size: 24px;
+      font-style: normal;
+      font-weight: 700;
+      letter-spacing: 0.192px;
+      line-height: 150%;
+      padding: 75px 50px;
+      border-right: 1px solid #3f3f3f;
+      &:last-child {
+        border: none;
+      }
+    }
+  }
+}

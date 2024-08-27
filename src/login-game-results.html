@@ -1,0 +1,1251 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <!-- 登入遊戲結果頁
+   
+   1.下方的label依序等待組別將卡牌送出後依序顯示
+      label後方的content結構要一模一樣以及class要一樣 
+  2.組別的順序須由小到大顯示,假設總共7組2、4、5、7先送出了,顯示需要是2、4、5、7,
+  最後會顯示1、2、3、4、5、6、7
+ 
+   -->
+  <head> </head>
+  <body class="login-reg-bac">
+    <div class="log-style-bac">
+      <div class="log-style-box">
+        <div class="groups">
+          <div class="group">組1</div>
+          <div class="group">組2</div>
+          <div class="group">組3</div>
+          <div class="group">組4</div>
+          <div class="group">組5</div>
+          <div class="group">組6</div>
+          <div class="group">組7</div>
+          <div class="group">組8</div>
+          <div class="group">組9</div>
+          <div class="group">組10</div>
+        </div>
+        <div class="name">hi wang老師</div>
+      </div>
+    </div>
+    <header></header>
+    <div class="containerBox">
+      <div class="game-title">第一回合</div>
+      <!-- input -->
+      <input
+        type="radio"
+        name="panel-radio"
+        id="radio1"
+        class="panel-control"
+        checked
+      />
+      <input
+        type="radio"
+        name="panel-radio"
+        id="radio2"
+        class="panel-control"
+      />
+      <input
+        type="radio"
+        name="panel-radio"
+        id="radio3"
+        class="panel-control"
+      />
+      <input
+        type="radio"
+        name="panel-radio"
+        id="radio4"
+        class="panel-control"
+      />
+      <input
+        type="radio"
+        name="panel-radio"
+        id="radio5"
+        class="panel-control"
+      />
+      <input
+        type="radio"
+        name="panel-radio"
+        id="radio6"
+        class="panel-control"
+      />
+      <input
+        type="radio"
+        name="panel-radio"
+        id="radio7"
+        class="panel-control"
+      />
+      <input
+        type="radio"
+        name="panel-radio"
+        id="radio8"
+        class="panel-control"
+      />
+      <input
+        type="radio"
+        name="panel-radio"
+        id="radio9"
+        class="panel-control"
+      />
+      <input
+        type="radio"
+        name="panel-radio"
+        id="radio10"
+        class="panel-control"
+      />
+      <!-- label -->
+      <div class="tab-group">
+        <label for="radio1">組別一</label>
+        <label for="radio2">組別二</label>
+        <label for="radio3">組別三</label>
+        <label for="radio4">組別四</label>
+        <label for="radio5">組別五</label>
+        <label for="radio6">組別六</label>
+        <label for="radio7">組別七</label>
+        <label for="radio8">組別八</label>
+        <label for="radio9">組別九</label>
+        <label for="radio10">組別十</label>
+      </div>
+      <div class="content-group content1">
+        <div class="game-results">
+          <div class="table-boxs">
+            <div class="table-box">
+              <table>
+                <thead>
+                  <tr>
+                    <th class="name-column"></th>
+                    <th class="table-center table-title">小組減碳積分表</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="name-cell">
+                      <div class="name-top">回合</div>
+                      <div class="name-bottom">效益轉換</div>
+                    </td>
+                    <td class="table-center vertical-align">
+                      <div class="client-title">
+                        委託人<br />
+                        劉小帥
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="table-center">
+                      <div class="energy">提高能源效益</div>
+                      <div class="electrical">電器使用習慣</div>
+                    </td>
+                    <td
+                      id="yellowBrownScore"
+                      class="table-center table-style vertical-align"
+                    ></td>
+                  </tr>
+                  <tr>
+                    <td class="table-center">
+                      <div class="low-life">低碳生活選擇</div>
+                      <div class="low-transportation">低碳交通選擇</div>
+                    </td>
+                    <td
+                      id="greenPurpleScore"
+                      class="table-center table-style vertical-align"
+                    ></td>
+                  </tr>
+                  <tr>
+                    <td class="table-center vertical-align round-notes">
+                      回合小計
+                    </td>
+                    <td
+                      id="combinedScore"
+                      class="table-center table-style vertical-align"
+                    ></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="table-box">
+              <table>
+                <thead>
+                  <tr>
+                    <th class="name-column"></th>
+                    <th class="table-center table-title">小組減碳積分表</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="name-cell">
+                      <div class="name-top">回合</div>
+                      <div class="name-bottom">效益轉換</div>
+                    </td>
+                    <td class="table-center vertical-align">
+                      <div class="client-title">
+                        委託人<br />
+                        劉小帥
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="table-center vertical-align">
+                      <div class="carbon-reductio-title">減碳量 (kg) / 年</div>
+                    </td>
+                    <td
+                      id="carbonReduction"
+                      class="table-center table-style vertical-align padding-style"
+                    ></td>
+                  </tr>
+                  <tr>
+                    <td class="table-center vertical-align">
+                      <div class="carbon-reductio-title">省電量 (度) / 年</div>
+                    </td>
+                    <td
+                      id="electricitySavings"
+                      class="table-center table-style vertical-align padding-style"
+                    ></td>
+                  </tr>
+                  <tr>
+                    <td class="table-center vertical-align">
+                      <div class="carbon-reductio-title">省電費 (元) / 年</div>
+                    </td>
+                    <td
+                      id="costSavings"
+                      class="table-center table-style vertical-align padding-style"
+                    ></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+        <div class="game-results-card">
+          <div class="game-results-title">卡牌結果</div>
+          <div class="Select-action"></div>
+        </div>
+      </div>
+      <div class="content-group content2">
+        <div class="game-results">
+          <div class="table-boxs">
+            <div class="table-box">
+              <table>
+                <thead>
+                  <tr>
+                    <th class="name-column"></th>
+                    <th class="table-center table-title">小組減碳積分表</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="name-cell">
+                      <div class="name-top">回合</div>
+                      <div class="name-bottom">效益轉換</div>
+                    </td>
+                    <td class="table-center vertical-align">
+                      <div class="client-title">
+                        委託人<br />
+                        劉小帥
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="table-center">
+                      <div class="energy">提高能源效益</div>
+                      <div class="electrical">電器使用習慣</div>
+                    </td>
+                    <td
+                      id="yellowBrownScore"
+                      class="table-center table-style vertical-align"
+                    ></td>
+                  </tr>
+                  <tr>
+                    <td class="table-center">
+                      <div class="low-life">低碳生活選擇</div>
+                      <div class="low-transportation">低碳交通選擇</div>
+                    </td>
+                    <td
+                      id="greenPurpleScore"
+                      class="table-center table-style vertical-align"
+                    ></td>
+                  </tr>
+                  <tr>
+                    <td class="table-center vertical-align round-notes">
+                      回合小計
+                    </td>
+                    <td
+                      id="combinedScore"
+                      class="table-center table-style vertical-align"
+                    ></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="table-box">
+              <table>
+                <thead>
+                  <tr>
+                    <th class="name-column"></th>
+                    <th class="table-center table-title">小組減碳積分表</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="name-cell">
+                      <div class="name-top">回合</div>
+                      <div class="name-bottom">效益轉換</div>
+                    </td>
+                    <td class="table-center vertical-align">
+                      <div class="client-title">
+                        委託人<br />
+                        劉小帥
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="table-center vertical-align">
+                      <div class="carbon-reductio-title">減碳量 (kg) / 年</div>
+                    </td>
+                    <td
+                      id="carbonReduction"
+                      class="table-center table-style vertical-align padding-style"
+                    ></td>
+                  </tr>
+                  <tr>
+                    <td class="table-center vertical-align">
+                      <div class="carbon-reductio-title">省電量 (度) / 年</div>
+                    </td>
+                    <td
+                      id="electricitySavings"
+                      class="table-center table-style vertical-align padding-style"
+                    ></td>
+                  </tr>
+                  <tr>
+                    <td class="table-center vertical-align">
+                      <div class="carbon-reductio-title">省電費 (元) / 年</div>
+                    </td>
+                    <td
+                      id="costSavings"
+                      class="table-center table-style vertical-align padding-style"
+                    ></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+        <div class="game-results-card">
+          <div class="game-results-title">卡牌結果</div>
+          <div class="Select-action"></div>
+        </div>
+      </div>
+      <div class="content-group content3">
+        <div class="game-results">
+          <div class="table-boxs">
+            <div class="table-box">
+              <table>
+                <thead>
+                  <tr>
+                    <th class="name-column"></th>
+                    <th class="table-center table-title">小組減碳積分表</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="name-cell">
+                      <div class="name-top">回合</div>
+                      <div class="name-bottom">效益轉換</div>
+                    </td>
+                    <td class="table-center vertical-align">
+                      <div class="client-title">
+                        委託人<br />
+                        劉小帥
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="table-center">
+                      <div class="energy">提高能源效益</div>
+                      <div class="electrical">電器使用習慣</div>
+                    </td>
+                    <td
+                      id="yellowBrownScore"
+                      class="table-center table-style vertical-align"
+                    ></td>
+                  </tr>
+                  <tr>
+                    <td class="table-center">
+                      <div class="low-life">低碳生活選擇</div>
+                      <div class="low-transportation">低碳交通選擇</div>
+                    </td>
+                    <td
+                      id="greenPurpleScore"
+                      class="table-center table-style vertical-align"
+                    ></td>
+                  </tr>
+                  <tr>
+                    <td class="table-center vertical-align round-notes">
+                      回合小計
+                    </td>
+                    <td
+                      id="combinedScore"
+                      class="table-center table-style vertical-align"
+                    ></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="table-box">
+              <table>
+                <thead>
+                  <tr>
+                    <th class="name-column"></th>
+                    <th class="table-center table-title">小組減碳積分表</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="name-cell">
+                      <div class="name-top">回合</div>
+                      <div class="name-bottom">效益轉換</div>
+                    </td>
+                    <td class="table-center vertical-align">
+                      <div class="client-title">
+                        委託人<br />
+                        劉小帥
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="table-center vertical-align">
+                      <div class="carbon-reductio-title">減碳量 (kg) / 年</div>
+                    </td>
+                    <td
+                      id="carbonReduction"
+                      class="table-center table-style vertical-align padding-style"
+                    ></td>
+                  </tr>
+                  <tr>
+                    <td class="table-center vertical-align">
+                      <div class="carbon-reductio-title">省電量 (度) / 年</div>
+                    </td>
+                    <td
+                      id="electricitySavings"
+                      class="table-center table-style vertical-align padding-style"
+                    ></td>
+                  </tr>
+                  <tr>
+                    <td class="table-center vertical-align">
+                      <div class="carbon-reductio-title">省電費 (元) / 年</div>
+                    </td>
+                    <td
+                      id="costSavings"
+                      class="table-center table-style vertical-align padding-style"
+                    ></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+        <div class="game-results-card">
+          <div class="game-results-title">卡牌結果</div>
+          <div class="Select-action"></div>
+        </div>
+      </div>
+      <div class="content-group content4">
+        <div class="game-results">
+          <div class="table-boxs">
+            <div class="table-box">
+              <table>
+                <thead>
+                  <tr>
+                    <th class="name-column"></th>
+                    <th class="table-center table-title">小組減碳積分表</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="name-cell">
+                      <div class="name-top">回合</div>
+                      <div class="name-bottom">效益轉換</div>
+                    </td>
+                    <td class="table-center vertical-align">
+                      <div class="client-title">
+                        委託人<br />
+                        劉小帥
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="table-center">
+                      <div class="energy">提高能源效益</div>
+                      <div class="electrical">電器使用習慣</div>
+                    </td>
+                    <td
+                      id="yellowBrownScore"
+                      class="table-center table-style vertical-align"
+                    ></td>
+                  </tr>
+                  <tr>
+                    <td class="table-center">
+                      <div class="low-life">低碳生活選擇</div>
+                      <div class="low-transportation">低碳交通選擇</div>
+                    </td>
+                    <td
+                      id="greenPurpleScore"
+                      class="table-center table-style vertical-align"
+                    ></td>
+                  </tr>
+                  <tr>
+                    <td class="table-center vertical-align round-notes">
+                      回合小計
+                    </td>
+                    <td
+                      id="combinedScore"
+                      class="table-center table-style vertical-align"
+                    ></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="table-box">
+              <table>
+                <thead>
+                  <tr>
+                    <th class="name-column"></th>
+                    <th class="table-center table-title">小組減碳積分表</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="name-cell">
+                      <div class="name-top">回合</div>
+                      <div class="name-bottom">效益轉換</div>
+                    </td>
+                    <td class="table-center vertical-align">
+                      <div class="client-title">
+                        委託人<br />
+                        劉小帥
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="table-center vertical-align">
+                      <div class="carbon-reductio-title">減碳量 (kg) / 年</div>
+                    </td>
+                    <td
+                      id="carbonReduction"
+                      class="table-center table-style vertical-align padding-style"
+                    ></td>
+                  </tr>
+                  <tr>
+                    <td class="table-center vertical-align">
+                      <div class="carbon-reductio-title">省電量 (度) / 年</div>
+                    </td>
+                    <td
+                      id="electricitySavings"
+                      class="table-center table-style vertical-align padding-style"
+                    ></td>
+                  </tr>
+                  <tr>
+                    <td class="table-center vertical-align">
+                      <div class="carbon-reductio-title">省電費 (元) / 年</div>
+                    </td>
+                    <td
+                      id="costSavings"
+                      class="table-center table-style vertical-align padding-style"
+                    ></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+        <div class="game-results-card">
+          <div class="game-results-title">卡牌結果</div>
+          <div class="Select-action"></div>
+        </div>
+      </div>
+      <div class="content-group content5">
+        <div class="game-results">
+          <div class="table-boxs">
+            <div class="table-box">
+              <table>
+                <thead>
+                  <tr>
+                    <th class="name-column"></th>
+                    <th class="table-center table-title">小組減碳積分表</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="name-cell">
+                      <div class="name-top">回合</div>
+                      <div class="name-bottom">效益轉換</div>
+                    </td>
+                    <td class="table-center vertical-align">
+                      <div class="client-title">
+                        委託人<br />
+                        劉小帥
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="table-center">
+                      <div class="energy">提高能源效益</div>
+                      <div class="electrical">電器使用習慣</div>
+                    </td>
+                    <td
+                      id="yellowBrownScore"
+                      class="table-center table-style vertical-align"
+                    ></td>
+                  </tr>
+                  <tr>
+                    <td class="table-center">
+                      <div class="low-life">低碳生活選擇</div>
+                      <div class="low-transportation">低碳交通選擇</div>
+                    </td>
+                    <td
+                      id="greenPurpleScore"
+                      class="table-center table-style vertical-align"
+                    ></td>
+                  </tr>
+                  <tr>
+                    <td class="table-center vertical-align round-notes">
+                      回合小計
+                    </td>
+                    <td
+                      id="combinedScore"
+                      class="table-center table-style vertical-align"
+                    ></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="table-box">
+              <table>
+                <thead>
+                  <tr>
+                    <th class="name-column"></th>
+                    <th class="table-center table-title">小組減碳積分表</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="name-cell">
+                      <div class="name-top">回合</div>
+                      <div class="name-bottom">效益轉換</div>
+                    </td>
+                    <td class="table-center vertical-align">
+                      <div class="client-title">
+                        委託人<br />
+                        劉小帥
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="table-center vertical-align">
+                      <div class="carbon-reductio-title">減碳量 (kg) / 年</div>
+                    </td>
+                    <td
+                      id="carbonReduction"
+                      class="table-center table-style vertical-align padding-style"
+                    ></td>
+                  </tr>
+                  <tr>
+                    <td class="table-center vertical-align">
+                      <div class="carbon-reductio-title">省電量 (度) / 年</div>
+                    </td>
+                    <td
+                      id="electricitySavings"
+                      class="table-center table-style vertical-align padding-style"
+                    ></td>
+                  </tr>
+                  <tr>
+                    <td class="table-center vertical-align">
+                      <div class="carbon-reductio-title">省電費 (元) / 年</div>
+                    </td>
+                    <td
+                      id="costSavings"
+                      class="table-center table-style vertical-align padding-style"
+                    ></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+        <div class="game-results-card">
+          <div class="game-results-title">卡牌結果</div>
+          <div class="Select-action"></div>
+        </div>
+      </div>
+      <div class="content-group content6">
+        <div class="game-results">
+          <div class="table-boxs">
+            <div class="table-box">
+              <table>
+                <thead>
+                  <tr>
+                    <th class="name-column"></th>
+                    <th class="table-center table-title">小組減碳積分表</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="name-cell">
+                      <div class="name-top">回合</div>
+                      <div class="name-bottom">效益轉換</div>
+                    </td>
+                    <td class="table-center vertical-align">
+                      <div class="client-title">
+                        委託人<br />
+                        劉小帥
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="table-center">
+                      <div class="energy">提高能源效益</div>
+                      <div class="electrical">電器使用習慣</div>
+                    </td>
+                    <td
+                      id="yellowBrownScore"
+                      class="table-center table-style vertical-align"
+                    ></td>
+                  </tr>
+                  <tr>
+                    <td class="table-center">
+                      <div class="low-life">低碳生活選擇</div>
+                      <div class="low-transportation">低碳交通選擇</div>
+                    </td>
+                    <td
+                      id="greenPurpleScore"
+                      class="table-center table-style vertical-align"
+                    ></td>
+                  </tr>
+                  <tr>
+                    <td class="table-center vertical-align round-notes">
+                      回合小計
+                    </td>
+                    <td
+                      id="combinedScore"
+                      class="table-center table-style vertical-align"
+                    ></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="table-box">
+              <table>
+                <thead>
+                  <tr>
+                    <th class="name-column"></th>
+                    <th class="table-center table-title">小組減碳積分表</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="name-cell">
+                      <div class="name-top">回合</div>
+                      <div class="name-bottom">效益轉換</div>
+                    </td>
+                    <td class="table-center vertical-align">
+                      <div class="client-title">
+                        委託人<br />
+                        劉小帥
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="table-center vertical-align">
+                      <div class="carbon-reductio-title">減碳量 (kg) / 年</div>
+                    </td>
+                    <td
+                      id="carbonReduction"
+                      class="table-center table-style vertical-align padding-style"
+                    ></td>
+                  </tr>
+                  <tr>
+                    <td class="table-center vertical-align">
+                      <div class="carbon-reductio-title">省電量 (度) / 年</div>
+                    </td>
+                    <td
+                      id="electricitySavings"
+                      class="table-center table-style vertical-align padding-style"
+                    ></td>
+                  </tr>
+                  <tr>
+                    <td class="table-center vertical-align">
+                      <div class="carbon-reductio-title">省電費 (元) / 年</div>
+                    </td>
+                    <td
+                      id="costSavings"
+                      class="table-center table-style vertical-align padding-style"
+                    ></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+        <div class="game-results-card">
+          <div class="game-results-title">卡牌結果</div>
+          <div class="Select-action"></div>
+        </div>
+      </div>
+      <div class="content-group content7">
+        <div class="game-results">
+          <div class="table-boxs">
+            <div class="table-box">
+              <table>
+                <thead>
+                  <tr>
+                    <th class="name-column"></th>
+                    <th class="table-center table-title">小組減碳積分表</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="name-cell">
+                      <div class="name-top">回合</div>
+                      <div class="name-bottom">效益轉換</div>
+                    </td>
+                    <td class="table-center vertical-align">
+                      <div class="client-title">
+                        委託人<br />
+                        劉小帥
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="table-center">
+                      <div class="energy">提高能源效益</div>
+                      <div class="electrical">電器使用習慣</div>
+                    </td>
+                    <td
+                      id="yellowBrownScore"
+                      class="table-center table-style vertical-align"
+                    ></td>
+                  </tr>
+                  <tr>
+                    <td class="table-center">
+                      <div class="low-life">低碳生活選擇</div>
+                      <div class="low-transportation">低碳交通選擇</div>
+                    </td>
+                    <td
+                      id="greenPurpleScore"
+                      class="table-center table-style vertical-align"
+                    ></td>
+                  </tr>
+                  <tr>
+                    <td class="table-center vertical-align round-notes">
+                      回合小計
+                    </td>
+                    <td
+                      id="combinedScore"
+                      class="table-center table-style vertical-align"
+                    ></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="table-box">
+              <table>
+                <thead>
+                  <tr>
+                    <th class="name-column"></th>
+                    <th class="table-center table-title">小組減碳積分表</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="name-cell">
+                      <div class="name-top">回合</div>
+                      <div class="name-bottom">效益轉換</div>
+                    </td>
+                    <td class="table-center vertical-align">
+                      <div class="client-title">
+                        委託人<br />
+                        劉小帥
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="table-center vertical-align">
+                      <div class="carbon-reductio-title">減碳量 (kg) / 年</div>
+                    </td>
+                    <td
+                      id="carbonReduction"
+                      class="table-center table-style vertical-align padding-style"
+                    ></td>
+                  </tr>
+                  <tr>
+                    <td class="table-center vertical-align">
+                      <div class="carbon-reductio-title">省電量 (度) / 年</div>
+                    </td>
+                    <td
+                      id="electricitySavings"
+                      class="table-center table-style vertical-align padding-style"
+                    ></td>
+                  </tr>
+                  <tr>
+                    <td class="table-center vertical-align">
+                      <div class="carbon-reductio-title">省電費 (元) / 年</div>
+                    </td>
+                    <td
+                      id="costSavings"
+                      class="table-center table-style vertical-align padding-style"
+                    ></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+        <div class="game-results-card">
+          <div class="game-results-title">卡牌結果</div>
+          <div class="Select-action"></div>
+        </div>
+      </div>
+      <div class="content-group content8">
+        <div class="game-results">
+          <div class="table-boxs">
+            <div class="table-box">
+              <table>
+                <thead>
+                  <tr>
+                    <th class="name-column"></th>
+                    <th class="table-center table-title">小組減碳積分表</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="name-cell">
+                      <div class="name-top">回合</div>
+                      <div class="name-bottom">效益轉換</div>
+                    </td>
+                    <td class="table-center vertical-align">
+                      <div class="client-title">
+                        委託人<br />
+                        劉小帥
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="table-center">
+                      <div class="energy">提高能源效益</div>
+                      <div class="electrical">電器使用習慣</div>
+                    </td>
+                    <td
+                      id="yellowBrownScore"
+                      class="table-center table-style vertical-align"
+                    ></td>
+                  </tr>
+                  <tr>
+                    <td class="table-center">
+                      <div class="low-life">低碳生活選擇</div>
+                      <div class="low-transportation">低碳交通選擇</div>
+                    </td>
+                    <td
+                      id="greenPurpleScore"
+                      class="table-center table-style vertical-align"
+                    ></td>
+                  </tr>
+                  <tr>
+                    <td class="table-center vertical-align round-notes">
+                      回合小計
+                    </td>
+                    <td
+                      id="combinedScore"
+                      class="table-center table-style vertical-align"
+                    ></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="table-box">
+              <table>
+                <thead>
+                  <tr>
+                    <th class="name-column"></th>
+                    <th class="table-center table-title">小組減碳積分表</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="name-cell">
+                      <div class="name-top">回合</div>
+                      <div class="name-bottom">效益轉換</div>
+                    </td>
+                    <td class="table-center vertical-align">
+                      <div class="client-title">
+                        委託人<br />
+                        劉小帥
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="table-center vertical-align">
+                      <div class="carbon-reductio-title">減碳量 (kg) / 年</div>
+                    </td>
+                    <td
+                      id="carbonReduction"
+                      class="table-center table-style vertical-align padding-style"
+                    ></td>
+                  </tr>
+                  <tr>
+                    <td class="table-center vertical-align">
+                      <div class="carbon-reductio-title">省電量 (度) / 年</div>
+                    </td>
+                    <td
+                      id="electricitySavings"
+                      class="table-center table-style vertical-align padding-style"
+                    ></td>
+                  </tr>
+                  <tr>
+                    <td class="table-center vertical-align">
+                      <div class="carbon-reductio-title">省電費 (元) / 年</div>
+                    </td>
+                    <td
+                      id="costSavings"
+                      class="table-center table-style vertical-align padding-style"
+                    ></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+        <div class="game-results-card">
+          <div class="game-results-title">卡牌結果</div>
+          <div class="Select-action"></div>
+        </div>
+      </div>
+      <div class="content-group content9">
+        <div class="game-results">
+          <div class="table-boxs">
+            <div class="table-box">
+              <table>
+                <thead>
+                  <tr>
+                    <th class="name-column"></th>
+                    <th class="table-center table-title">小組減碳積分表</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="name-cell">
+                      <div class="name-top">回合</div>
+                      <div class="name-bottom">效益轉換</div>
+                    </td>
+                    <td class="table-center vertical-align">
+                      <div class="client-title">
+                        委託人<br />
+                        劉小帥
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="table-center">
+                      <div class="energy">提高能源效益</div>
+                      <div class="electrical">電器使用習慣</div>
+                    </td>
+                    <td
+                      id="yellowBrownScore"
+                      class="table-center table-style vertical-align"
+                    ></td>
+                  </tr>
+                  <tr>
+                    <td class="table-center">
+                      <div class="low-life">低碳生活選擇</div>
+                      <div class="low-transportation">低碳交通選擇</div>
+                    </td>
+                    <td
+                      id="greenPurpleScore"
+                      class="table-center table-style vertical-align"
+                    ></td>
+                  </tr>
+                  <tr>
+                    <td class="table-center vertical-align round-notes">
+                      回合小計
+                    </td>
+                    <td
+                      id="combinedScore"
+                      class="table-center table-style vertical-align"
+                    ></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="table-box">
+              <table>
+                <thead>
+                  <tr>
+                    <th class="name-column"></th>
+                    <th class="table-center table-title">小組減碳積分表</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="name-cell">
+                      <div class="name-top">回合</div>
+                      <div class="name-bottom">效益轉換</div>
+                    </td>
+                    <td class="table-center vertical-align">
+                      <div class="client-title">
+                        委託人<br />
+                        劉小帥
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="table-center vertical-align">
+                      <div class="carbon-reductio-title">減碳量 (kg) / 年</div>
+                    </td>
+                    <td
+                      id="carbonReduction"
+                      class="table-center table-style vertical-align padding-style"
+                    ></td>
+                  </tr>
+                  <tr>
+                    <td class="table-center vertical-align">
+                      <div class="carbon-reductio-title">省電量 (度) / 年</div>
+                    </td>
+                    <td
+                      id="electricitySavings"
+                      class="table-center table-style vertical-align padding-style"
+                    ></td>
+                  </tr>
+                  <tr>
+                    <td class="table-center vertical-align">
+                      <div class="carbon-reductio-title">省電費 (元) / 年</div>
+                    </td>
+                    <td
+                      id="costSavings"
+                      class="table-center table-style vertical-align padding-style"
+                    ></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+        <div class="game-results-card">
+          <div class="game-results-title">卡牌結果</div>
+          <div class="Select-action"></div>
+        </div>
+      </div>
+      <div class="content-group content10">
+        <div class="game-results">
+          <div class="table-boxs">
+            <div class="table-box">
+              <table>
+                <thead>
+                  <tr>
+                    <th class="name-column"></th>
+                    <th class="table-center table-title">小組減碳積分表</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="name-cell">
+                      <div class="name-top">回合</div>
+                      <div class="name-bottom">效益轉換</div>
+                    </td>
+                    <td class="table-center vertical-align">
+                      <div class="client-title">
+                        委託人<br />
+                        劉小帥
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="table-center">
+                      <div class="energy">提高能源效益</div>
+                      <div class="electrical">電器使用習慣</div>
+                    </td>
+                    <td
+                      id="yellowBrownScore"
+                      class="table-center table-style vertical-align"
+                    ></td>
+                  </tr>
+                  <tr>
+                    <td class="table-center">
+                      <div class="low-life">低碳生活選擇</div>
+                      <div class="low-transportation">低碳交通選擇</div>
+                    </td>
+                    <td
+                      id="greenPurpleScore"
+                      class="table-center table-style vertical-align"
+                    ></td>
+                  </tr>
+                  <tr>
+                    <td class="table-center vertical-align round-notes">
+                      回合小計
+                    </td>
+                    <td
+                      id="combinedScore"
+                      class="table-center table-style vertical-align"
+                    ></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="table-box">
+              <table>
+                <thead>
+                  <tr>
+                    <th class="name-column"></th>
+                    <th class="table-center table-title">小組減碳積分表</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="name-cell">
+                      <div class="name-top">回合</div>
+                      <div class="name-bottom">效益轉換</div>
+                    </td>
+                    <td class="table-center vertical-align">
+                      <div class="client-title">
+                        委託人<br />
+                        劉小帥
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="table-center vertical-align">
+                      <div class="carbon-reductio-title">減碳量 (kg) / 年</div>
+                    </td>
+                    <td
+                      id="carbonReduction"
+                      class="table-center table-style vertical-align padding-style"
+                    ></td>
+                  </tr>
+                  <tr>
+                    <td class="table-center vertical-align">
+                      <div class="carbon-reductio-title">省電量 (度) / 年</div>
+                    </td>
+                    <td
+                      id="electricitySavings"
+                      class="table-center table-style vertical-align padding-style"
+                    ></td>
+                  </tr>
+                  <tr>
+                    <td class="table-center vertical-align">
+                      <div class="carbon-reductio-title">省電費 (元) / 年</div>
+                    </td>
+                    <td
+                      id="costSavings"
+                      class="table-center table-style vertical-align padding-style"
+                    ></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+        <div class="game-results-card">
+          <div class="game-results-title">卡牌結果</div>
+          <div class="Select-action"></div>
+        </div>
+      </div>
+    </div>
+    <footer></footer>
+  </body>
+</html>

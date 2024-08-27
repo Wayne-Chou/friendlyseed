@@ -13,6 +13,7 @@ module.exports = {
     mains: "./src/js/mains.js",
     gameResult: "./src/js/game-result.js",
     game: "./src/js/game.js",
+    game2: "./src/js/game2.js",
   },
   output: {
     path: path.resolve(__dirname, "pro"),
@@ -170,7 +171,7 @@ module.exports = {
       template: path.resolve(__dirname, "./src/mamaLi4.html"),
       minify: false,
       filename: "mamaLi4.html",
-      chunks: ["mains", "main"],
+      chunks: ["mains", "main", "game2"],
     }),
     // 李媽媽作息頁
     new HtmlWebpackPlugin({
@@ -228,13 +229,35 @@ module.exports = {
       filename: "loginTransitionsPage.html",
       chunks: ["mains", "main"],
     }),
-    // 登入流小帥頁面
+    // 登入劉小帥頁面1
     new HtmlWebpackPlugin({
       template: path.resolve(__dirname, "./src/login-roleTrans1.html"),
       minify: false,
       filename: "login-roleTrans1.html",
       chunks: ["mains", "main"],
     }),
+    // 登入後劉小帥頁面2
+    new HtmlWebpackPlugin({
+      template: path.resolve(__dirname, "./src/login-roleTrans2.html"),
+      minify: false,
+      filename: "login-roleTrans2.html",
+      chunks: ["mains", "main"],
+    }),
+    // 登入後劉小帥頁面3
+    new HtmlWebpackPlugin({
+      template: path.resolve(__dirname, "./src/login-roleTrans3.html"),
+      minify: false,
+      filename: "login-roleTrans3.html",
+      chunks: ["mains", "main"],
+    }),
+    // 登入後劉小帥頁面4
+    new HtmlWebpackPlugin({
+      template: path.resolve(__dirname, "./src/login-roleTrans4.html"),
+      minify: false,
+      filename: "login-roleTrans4.html",
+      chunks: ["mains", "main", "game"],
+    }),
+
     // 遊戲說明頁
     new HtmlWebpackPlugin({
       template: path.resolve(__dirname, "./src/game-description.html"),
@@ -256,7 +279,20 @@ module.exports = {
       filename: "ultimate-strategy.html",
       chunks: ["mains", "main"],
     }),
-
+    // 登入遊戲結果頁
+    new HtmlWebpackPlugin({
+      template: path.resolve(__dirname, "./src/login-game-results.html"),
+      minify: false,
+      filename: "login-game-results.html",
+      chunks: ["mains", "main", "gameResult"],
+    }),
+    // 團隊積分頁
+    new HtmlWebpackPlugin({
+      template: path.resolve(__dirname, "./src/team-points-table.html"),
+      minify: false,
+      filename: "team-points-table.html",
+      chunks: ["mains", "main"],
+    }),
 
     new HtmlWebpackPartialsPlugin({
       path: path.join(__dirname, "./src/layout/header.html"),
@@ -290,6 +326,11 @@ module.exports = {
         "game-description.html",
         "things-about-emissions.html",
         "ultimate-strategy.html",
+        "login-roleTrans2.html",
+        "login-roleTrans3.html",
+        "login-roleTrans4.html",
+        "login-game-results.html",
+        "team-points-table.html",
       ], //需引用的頁面記得新增在這裡
     }),
     new HtmlWebpackPartialsPlugin({
@@ -324,6 +365,11 @@ module.exports = {
         "game-description.html",
         "things-about-emissions.html",
         "ultimate-strategy.html",
+        "login-roleTrans2.html",
+        "login-roleTrans3.html",
+        "login-roleTrans4.html",
+        "login-game-results.html",
+        "team-points-table.html",
       ],
     }),
     new HtmlWebpackPartialsPlugin({
@@ -358,6 +404,11 @@ module.exports = {
         "game-description.html",
         "things-about-emissions.html",
         "ultimate-strategy.html",
+        "login-roleTrans2.html",
+        "login-roleTrans3.html",
+        "login-roleTrans4.html",
+        "login-game-results.html",
+        "team-points-table.html",
       ],
     }),
   ],

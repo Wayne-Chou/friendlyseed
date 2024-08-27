@@ -16,5 +16,11 @@
   .choose-role-img-box {
     display: flex;
     justify-content: space-between;
+    .choose-role-img {
+      &.active {
+        opacity: 0.5;
+        pointer-events: none;
+      }
+    }
   }
 }

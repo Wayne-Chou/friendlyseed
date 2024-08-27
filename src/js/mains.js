@@ -132,6 +132,28 @@ import thingEmissions15 from "../img/淨靈15.webp";
 import thingEmissions16 from "../img/淨靈16.webp";
 import thingEmissions17 from "../img/淨靈17.webp";
 import downimg from "../img/下載圖.webp";
+import mamacard1 from "../img/李媽媽公車.webp";
+import mamacard2 from "../img/李媽媽捷運.webp";
+import mamacard3 from "../img/李媽媽電動車.webp";
+import mamacard4 from "../img/李媽媽自然光.webp";
+import mamacard5 from "../img/李媽媽LED燈泡.webp";
+import mamacard6 from "../img/李媽媽搭高鐵.webp";
+import mamacard7 from "../img/李媽媽出門帶水壺.webp";
+import mamacard8 from "../img/李媽媽買二手衣.webp";
+import mamacard9 from "../img/李媽媽每天走樓梯.webp";
+import mamacard10 from "../img/李媽媽設定電腦休眠.webp";
+import mamacard11 from "../img/李媽媽定時開冷氣.webp";
+import mamacard12 from "../img/李媽媽換更高冷氣.webp";
+import mamacard13 from "../img/李媽媽冷氣調高1度.webp";
+import mamacard14 from "../img/李媽媽2週清冷氣.webp";
+import mamacard15 from "../img/李媽媽更換10年冰箱.webp";
+import mamacard16 from "../img/李媽媽電視.webp";
+import mamacard17 from "../img/李媽媽客廳冷氣.webp";
+import mamacard18 from "../img/李媽媽冰箱不塞滿.webp";
+import mamacard19 from "../img/李媽媽烘衣.webp";
+import mamacard20 from "../img/李媽媽換更高的熱水器.webp";
+import mamacard21 from "../img/李媽媽環保餐.webp";
+import mamacard22 from "../img/李媽媽腳踏車.webp";
 
 // 漢堡選單開關
 let hamburgerIcon = document.querySelector(".hamburger-icon");

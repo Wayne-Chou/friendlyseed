@@ -117,6 +117,48 @@
       }
     }
   }
+  .mama-action-style {
+    text-align: center;
+    .mama-style {
+      border: 5px #fff;
+      display: inline-block;
+      background: #f9be00;
+      padding: 20px 40px;
+      color: #fff;
+      font-family: "Noto Sans TC";
+      font-size: 30px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: normal;
+      letter-spacing: 1.5px;
+      .mama-value {
+        color: #068;
+
+        font-family: "Noto Sans TC";
+        font-size: 40px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: normal;
+        letter-spacing: 2px;
+        text-shadow: 2px 2px 0 #ffee57, -2px -2px 0 #ffee57, -2px 2px 0 #ffee57,
+          2px -2px 0 #ffee57, 2px 0 0 #ffee57, -2px 0 0 #ffee57, 0 2px 0 #ffee57,
+          0 -2px 0 #ffee57;
+      }
+      .p {
+        color: #068;
+
+        font-family: "Noto Sans TC";
+        font-size: 40px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: normal;
+        letter-spacing: 2px;
+        text-shadow: 2px 2px 0 #ffee57, -2px -2px 0 #ffee57, -2px 2px 0 #ffee57,
+          2px -2px 0 #ffee57, 2px 0 0 #ffee57, -2px 0 0 #ffee57, 0 2px 0 #ffee57,
+          0 -2px 0 #ffee57;
+      }
+    }
+  }
 }
 
 @media (max-width: 1440px) {
@@ -169,7 +211,10 @@
 .illumination,
 .transportation,
 .green-life,
-.card-action {
+.card-action,
+.living-room,
+.clothes-dryer,
+.electric-water {
   display: none;
 }
 

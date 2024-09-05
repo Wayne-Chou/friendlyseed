@@ -99,6 +99,67 @@
     }
   }
 }
+// 李媽媽
+.login-mama-box {
+  max-width: 1440px;
+  width: 100%;
+  margin: 0 auto;
+  .login-mama-title {
+    text-align: center;
+    color: #fff;
+    font-family: "Noto Sans TC";
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 0.32px;
+    margin-bottom: 90px;
+  }
+  .login-mama-name {
+    max-width: 113px;
+    width: 100%;
+    margin: 0 auto 40px;
+    background: #ec6d6d;
+    padding: 10px;
+    color: #fff100;
+    text-align: center;
+    font-family: "Noto Sans TC";
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 0.32px;
+    text-shadow: 2px 2px 0 #e63462, -2px -2px 0 #e63462, -2px 2px 0 #e63462,
+      2px -2px 0 #e63462, 2px 0 0 #e63462, -2px 0 0 #e63462, 0 2px 0 #e63462,
+      0 -2px 0 #e63462;
+  }
+  .login-mama-img {
+    text-align: center;
+  }
+  .login-mama-btn {
+    max-width: 520px;
+    width: 100%;
+    margin: 40px auto 0;
+
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    a {
+      display: inline-block;
+      padding: 10px 70px;
+      background: #f39800;
+      text-decoration: none;
+      border-radius: 80px;
+      color: #fff;
+      font-family: "Noto Sans TC";
+      font-size: 18px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: normal;
+      letter-spacing: 0.18px;
+    }
+  }
+}
 
 // 組別設定樣式
 .group-setting-box {

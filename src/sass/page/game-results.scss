@@ -209,6 +209,9 @@
           font-weight: 700;
           line-height: normal;
           letter-spacing: 1.5px;
+          &.active {
+            color: #ec6d6d;
+          }
         }
         .vertical-align {
           vertical-align: middle;
@@ -256,21 +259,78 @@
           line-height: normal;
           letter-spacing: 0.16px;
           position: relative;
+          &.active {
+            background: #ec6d6d;
+            &::after {
+              content: "";
+              display: inline-block;
+              width: 100%;
+              height: 740%;
+              background: #ec6d6d;
+              position: absolute;
+              top: 0;
+              left: 0;
+              z-index: -10;
+              border-radius: 25px;
+              opacity: 0.5;
+            }
+          }
           &::after {
-            // content: "";
-            // display: inline-block;
-            // width: 100%;
-            // height: 740%;
-            // background: #aeddf0;
-            // position: absolute;
-            // top: 0;
-            // left: 0;
-            // z-index: -10;
-            // border-radius: 25px;
+            content: "";
+            display: inline-block;
+            width: 100%;
+            height: 740%;
+            background: #aeddf0;
+            position: absolute;
+            top: 0;
+            left: 0;
+            z-index: -10;
+            border-radius: 25px;
+            opacity: 0.5;
           }
         }
         .padding-style {
           padding: 38.54px 0;
+        }
+        .yellowBrownScore {
+          position: relative;
+          &.active {
+            &::after {
+              content: "";
+              background-image: url("../img/李媽媽加號圖.webp");
+            }
+          }
+          &::after {
+            content: "";
+            background-image: url("../img/劉小帥加號圖.webp");
+            display: inline-block;
+            width: 22px;
+            height: 22px;
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+          }
+        }
+        .greenPurpleScore {
+          position: relative;
+          &.active {
+            &::after {
+              content: "";
+              background-image: url("../img/李媽媽等於圖.webp");
+            }
+          }
+          &::after {
+            content: "";
+            background-image: url("../img/劉小帥等於圖.webp");
+            display: inline-block;
+            width: 22px;
+            height: 22px;
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+          }
         }
       }
     }

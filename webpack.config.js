@@ -143,10 +143,18 @@ module.exports = {
       filename: "Liu-work-rest.html",
       chunks: ["mains", "main"],
     }),
+    // 劉小帥結果頁
     new HtmlWebpackPlugin({
       template: path.resolve(__dirname, "./src/game-results.html"),
       minify: false,
       filename: "game-results.html",
+      chunks: ["mains", "main", "gameResult"],
+    }),
+    // 李媽媽結果頁
+    new HtmlWebpackPlugin({
+      template: path.resolve(__dirname, "./src/game-results2.html"),
+      minify: false,
+      filename: "game-results2.html",
       chunks: ["mains", "main", "gameResult"],
     }),
     new HtmlWebpackPlugin({
@@ -201,6 +209,13 @@ module.exports = {
       filename: "login-page.html",
       chunks: ["mains", "main"],
     }),
+    // 李媽媽QRcode頁面
+    new HtmlWebpackPlugin({
+      template: path.resolve(__dirname, "./src/login-mama.html"),
+      minify: false,
+      filename: "login-mama.html",
+      chunks: ["mains", "main"],
+    }),
     // 劉小帥QRcode頁面
     new HtmlWebpackPlugin({
       template: path.resolve(__dirname, "./src/login-Liu.html"),
@@ -228,6 +243,34 @@ module.exports = {
       minify: false,
       filename: "loginTransitionsPage.html",
       chunks: ["mains", "main"],
+    }),
+    // 登入李媽媽頁面1
+    new HtmlWebpackPlugin({
+      template: path.resolve(__dirname, "./src/login-mamaLi.html"),
+      minify: false,
+      filename: "login-mamaLi.html",
+      chunks: ["mains", "main"],
+    }),
+    // 登入李媽媽頁面2
+    new HtmlWebpackPlugin({
+      template: path.resolve(__dirname, "./src/login-mamaLi2.html"),
+      minify: false,
+      filename: "login-mamaLi2.html",
+      chunks: ["mains", "main"],
+    }),
+    // 登入李媽媽頁面3
+    new HtmlWebpackPlugin({
+      template: path.resolve(__dirname, "./src/login-mamaLi3.html"),
+      minify: false,
+      filename: "login-mamaLi3.html",
+      chunks: ["mains", "main"],
+    }),
+    // 登入李媽媽頁面4
+    new HtmlWebpackPlugin({
+      template: path.resolve(__dirname, "./src/login-mamaLi4.html"),
+      minify: false,
+      filename: "login-mamaLi4.html",
+      chunks: ["mains", "main", "game2"],
     }),
     // 登入劉小帥頁面1
     new HtmlWebpackPlugin({
@@ -286,6 +329,13 @@ module.exports = {
       filename: "login-game-results.html",
       chunks: ["mains", "main", "gameResult"],
     }),
+    // 登入遊戲結果李媽媽頁
+    new HtmlWebpackPlugin({
+      template: path.resolve(__dirname, "./src/login-game-results2.html"),
+      minify: false,
+      filename: "login-game-results2.html",
+      chunks: ["mains", "main", "gameResult"],
+    }),
     // 團隊積分頁
     new HtmlWebpackPlugin({
       template: path.resolve(__dirname, "./src/team-points-table.html"),
@@ -331,6 +381,13 @@ module.exports = {
         "login-roleTrans4.html",
         "login-game-results.html",
         "team-points-table.html",
+        "game-results2.html",
+        "login-mama.html",
+        "login-mamaLi.html",
+        "login-mamaLi2.html",
+        "login-mamaLi3.html",
+        "login-mamaLi4.html",
+        "login-game-results2.html",
       ], //需引用的頁面記得新增在這裡
     }),
     new HtmlWebpackPartialsPlugin({
@@ -370,6 +427,13 @@ module.exports = {
         "login-roleTrans4.html",
         "login-game-results.html",
         "team-points-table.html",
+        "game-results2.html",
+        "login-mama.html",
+        "login-mamaLi.html",
+        "login-mamaLi2.html",
+        "login-mamaLi3.html",
+        "login-mamaLi4.html",
+        "login-game-results2.html",
       ],
     }),
     new HtmlWebpackPartialsPlugin({
@@ -409,6 +473,13 @@ module.exports = {
         "login-roleTrans4.html",
         "login-game-results.html",
         "team-points-table.html",
+        "game-results2.html",
+        "login-mama.html",
+        "login-mamaLi.html",
+        "login-mamaLi2.html",
+        "login-mamaLi3.html",
+        "login-mamaLi4.html",
+        "login-game-results2.html",
       ],
     }),
   ],

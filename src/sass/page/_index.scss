@@ -1,105 +1,58 @@
+.overlay-landscape.active {
+  opacity: 0.85;
+  background-color: rgba(0, 0, 0, 1);
+  z-index: 9000;
+  display: block;
+  position: fixed;
+  width: 100%;
+  height: 100%;
+}
+
+.overlay-landscape-modal-phone {
+  position: fixed;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 30px;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  opacity: 0;
+  z-index: 9999;
+  pointer-events: none;
+}
+
+.overlay-landscape-modal-phone.active {
+  opacity: 1;
+}
+
+.modal-box {
+  height: 50%;
+}
+.modal-box .modal-header-content {
+  text-align: center;
+  font-size: 30px;
+  padding: 20px 0;
+  color: #fff;
+  background: #ae57a4;
+}
+.modal-box .modal-content {
+  background: #fff;
+  height: 100%;
+  pointer-events: none;
+}
+.modal-box .modal-content p {
+  font-size: 25px;
+}
+
 // 首頁header樣式
 .index-header {
   position: absolute;
   right: 10%;
   top: 4%;
-  .hamburger-icon {
-    background: #ffffff;
-    border-radius: 80px;
-    width: 58px;
-    height: 58px;
-    cursor: pointer;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    .fa-bars {
-      font-size: 35px;
-      color: #ec6d74;
-    }
-  }
-  .header-nav {
-    position: fixed;
-    height: 100vh;
-    top: 0;
-    right: 0;
-    background: #ffee57;
+  .hader-img {
     display: none;
-    z-index: 5;
-    overflow-y: scroll;
-    &::-webkit-scrollbar {
-      display: none;
-    }
-
-    .items {
-      padding: 100px 0;
-      .item {
-        padding: 20px;
-        border-bottom: 3px solid #00a4c5;
-        display: block;
-        text-decoration: none;
-        color: #00a4c5;
-        font-family: "Noto Sans TC";
-        font-size: 30px;
-        font-style: normal;
-        font-weight: 700;
-        line-height: normal;
-        letter-spacing: 1.5px;
-        display: flex;
-        align-items: center;
-        gap: 25px;
-        &:hover {
-          color: #00517a;
-          &::before {
-            background: #00517a;
-          }
-        }
-        &::before {
-          content: "";
-          width: 28px;
-          height: 28px;
-          display: inline-block;
-          background: #00a4c5;
-          border-radius: 50%;
-        }
-      }
-    }
-    .fa-x {
-      position: absolute;
-      right: 0;
-      top: 0;
-      font-size: 35px;
-      margin: 35px 35px;
-      cursor: pointer;
-    }
-  }
-  .game-illustrate {
-    background: #ffffff;
-    padding: 30px;
-    position: fixed;
-    height: 100vh;
-    top: 0;
-    right: 0;
-    display: none;
-    z-index: 10;
-    overflow-y: scroll;
-    &::-webkit-scrollbar {
-      display: none;
-    }
-    .game-ill-item {
-      max-width: 1090px;
-      width: 100%;
-      img {
-        width: 100%;
-      }
-    }
-    .fa-x {
-      position: absolute;
-      right: 0;
-      top: 0;
-      font-size: 35px;
-      margin: 35px 35px;
-      cursor: pointer;
-    }
   }
 }
 
@@ -132,6 +85,7 @@
     position: absolute;
     bottom: 0;
     right: 20%;
+
     .personal {
       a {
         width: 100%;

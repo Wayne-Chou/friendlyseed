@@ -62,6 +62,10 @@ import Liucard16 from "../img/劉卡片買二手衣.webp";
 import Liucard17 from "../img/劉卡片電視電腦不同時開.webp";
 import Liucard18 from "../img/劉卡片電腦休眠.webp";
 import Liucard19 from "../img/劉卡片燈管全部換LED.webp";
+import Liuaddimg from "../img/劉小帥加號圖.webp";
+import Liuequalimg from "../img/劉小帥等於圖.webp";
+import mamaaddimg from "../img/李媽媽加號圖.webp";
+import mamaqualimg from "../img/李媽媽等於圖.webp";
 import MamaLiName from "../img/李媽媽名子.webp";
 import MamaLi from "../img/李媽媽.webp";
 import MamaLiText1 from "../img/李媽媽文字1.webp";
@@ -174,5 +178,17 @@ closeIcons.forEach((closeIcon) => {
   closeIcon.addEventListener("click", () => {
     headerNav.style.display = "none";
     gameillustrate.style.display = "none";
+  });
+});
+$(document).ready(function () {
+  $(window).on("deviceorientation resize", function (event) {
+    if (window.matchMedia("(orientation: portrait)").matches) {
+      $(".overlay-landscape").addClass("active");
+      $(".overlay-landscape-modal-phone").addClass("active");
+    }
+    if (window.matchMedia("(orientation: landscape)").matches) {
+      $(".overlay-landscape").removeClass("active");
+      $(".overlay-landscape-modal-phone").removeClass("active");
+    }
   });
 });

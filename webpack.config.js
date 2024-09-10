@@ -272,6 +272,13 @@ module.exports = {
       filename: "login-mamaLi4.html",
       chunks: ["mains", "main", "game2"],
     }),
+    // 登入李媽媽作息頁
+    new HtmlWebpackPlugin({
+      template: path.resolve(__dirname, "./src/login-mamaLi-work-rest.html"),
+      minify: false,
+      filename: "login-mamaLi-work-rest.html",
+      chunks: ["mains", "main"],
+    }),
     // 登入劉小帥頁面1
     new HtmlWebpackPlugin({
       template: path.resolve(__dirname, "./src/login-roleTrans1.html"),
@@ -299,6 +306,13 @@ module.exports = {
       minify: false,
       filename: "login-roleTrans4.html",
       chunks: ["mains", "main", "game"],
+    }),
+    // 登入後劉小帥作息頁
+    new HtmlWebpackPlugin({
+      template: path.resolve(__dirname, "./src/login-Liu-work-rest.html"),
+      minify: false,
+      filename: "login-Liu-work-rest.html",
+      chunks: ["mains", "main"],
     }),
 
     // 遊戲說明頁
@@ -341,6 +355,13 @@ module.exports = {
       template: path.resolve(__dirname, "./src/team-points-table.html"),
       minify: false,
       filename: "team-points-table.html",
+      chunks: ["mains", "main"],
+    }),
+    // 會員中心頁
+    new HtmlWebpackPlugin({
+      template: path.resolve(__dirname, "./src/member-page.html"),
+      minify: false,
+      filename: "member-page.html",
       chunks: ["mains", "main"],
     }),
 
@@ -388,6 +409,9 @@ module.exports = {
         "login-mamaLi3.html",
         "login-mamaLi4.html",
         "login-game-results2.html",
+        "member-page.html",
+        "login-mamaLi-work-rest.html",
+        "login-Liu-work-rest.html",
       ], //需引用的頁面記得新增在這裡
     }),
     new HtmlWebpackPartialsPlugin({
@@ -434,6 +458,9 @@ module.exports = {
         "login-mamaLi3.html",
         "login-mamaLi4.html",
         "login-game-results2.html",
+        "member-page.html",
+        "login-mamaLi-work-rest.html",
+        "login-Liu-work-rest.html",
       ],
     }),
     new HtmlWebpackPartialsPlugin({
@@ -480,6 +507,9 @@ module.exports = {
         "login-mamaLi3.html",
         "login-mamaLi4.html",
         "login-game-results2.html",
+        "member-page.html",
+        "login-mamaLi-work-rest.html",
+        "login-Liu-work-rest.html",
       ],
     }),
   ],

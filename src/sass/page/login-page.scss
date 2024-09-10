@@ -1,7 +1,7 @@
 // 登入樣式
 .log-style-bac {
   background: rgba(255, 255, 255, 0.4);
-  padding: 14px 0;
+
   .log-style-box {
     margin: 0 auto;
     width: 100%;
@@ -35,6 +35,34 @@
       font-weight: 400;
       line-height: normal;
       letter-spacing: 0.12px;
+      position: relative;
+      padding: 14px 0;
+
+      &:hover {
+        .name-dropdown {
+          display: block;
+        }
+      }
+      .name-dropdown {
+        position: absolute;
+        background: rgba(255, 255, 255, 0.4);
+        padding: 10px 20px;
+        text-align: center;
+        top: 49px;
+        display: none;
+        a {
+          display: inline-block;
+          width: 100%;
+          text-decoration: none;
+          color: #00517a;
+          font-family: "Noto Sans TC";
+          font-size: 15px;
+          font-style: normal;
+          font-weight: 400;
+          line-height: normal;
+          letter-spacing: 0.12px;
+        }
+      }
     }
   }
 }

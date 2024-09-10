@@ -180,6 +180,8 @@ closeIcons.forEach((closeIcon) => {
     gameillustrate.style.display = "none";
   });
 });
+
+// 網頁遮罩
 $(document).ready(function () {
   $(window).on("deviceorientation resize", function (event) {
     if (window.matchMedia("(orientation: portrait)").matches) {

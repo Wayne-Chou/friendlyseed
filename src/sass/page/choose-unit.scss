@@ -1,38 +1,140 @@
-.choose-box {
-  max-width: 1450px;
-  width: 100%;
-  margin: 0 auto;
-  min-height: 800px;
-  .choose-title {
-    color: #00a4c5;
-    text-align: center;
-    font-family: "Noto Sans TC";
-    font-size: 40px;
-    font-style: normal;
-    font-weight: 700;
-    line-height: normal;
-    letter-spacing: 0.32px;
-    margin-bottom: 80px;
-    text-shadow: 2px 2px 0 #fff, -2px -2px 0 #fff, -2px 2px 0 #fff,
-      2px -2px 0 #fff, 2px 0 0 #fff, -2px 0 0 #fff, 0 2px 0 #fff, 0 -2px 0 #fff;
-  }
-  .choose-item {
-    display: flex;
-    justify-content: space-between;
-    a {
-      width: 100%;
-      img {
+.containerBox {
+  .choose-box {
+    max-width: 1450px;
+    width: 100%;
+    margin: 0 auto;
+    min-height: 800px;
+    opacity: 0;
+    animation: containerFadeIn 0.5s ease forwards;
+
+    .choose-title {
+      color: #00a4c5;
+      text-align: center;
+      font-family: "Noto Sans TC";
+      font-size: 40px;
+      font-weight: 700;
+      margin-bottom: 80px;
+      text-shadow: 2px 2px 0 #fff, -2px -2px 0 #fff;
+      opacity: 0;
+      transform: translateY(-100px);
+      animation: slideDown 1s ease forwards;
+      animation-delay: 0.5s;
+    }
+
+    .choose-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      a {
         width: 100%;
-        object-fit: cover;
+        opacity: 0;
+        transform: translateX(-100%);
+        animation: slideInFromLeft 1s ease forwards;
+
+        // 圖片順序
+        &:nth-child(1) {
+          animation-delay: 1s; // 第一張圖片延遲1秒出現
+        }
+        &:nth-child(3) {
+          animation-delay: 2s; // 第二張圖片延遲2秒出現
+        }
+        &:nth-child(5) {
+          animation-delay: 3s; // 第三張圖片延遲3秒出現
+        }
+        &:nth-child(7) {
+          animation-delay: 4s; // 第四張圖片延遲4秒出現
+        }
+      }
+
+      // 箭頭動畫
+      .arrow {
+        opacity: 0;
+        transform: translateX(-50px);
+        animation: slideInFromRight 1s ease forwards;
+
+        // 圖片順序
+        &:nth-of-type(1) {
+          animation-delay: 1.5s; // 第一個箭頭延遲1.5秒出現
+        }
+        &:nth-of-type(2) {
+          animation-delay: 2.5s; // 第二個箭頭延遲2.5秒出現
+        }
+        &:nth-of-type(3) {
+          animation-delay: 3.5s; // 第三個箭頭延遲3.5秒出現
+        }
+        &:nth-of-type(4) {
+          animation-delay: 4.5s; // 第四個箭頭延遲4.5秒出現
+        }
       }
     }
   }
+
+  // choose-text 最後淡入出現
+  .choose-text {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    max-width: 620px;
+    width: 100%;
+    opacity: 0;
+    animation: fadeIn 1s ease forwards;
+    animation-delay: 5s;
+  }
 }
 
-.choose-text {
-  position: absolute;
-  bottom: 0;
-  right: 0;
-  max-width: 620px;
-  width: 100%;
+// 動畫定義
+@keyframes containerFadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+// 標題從上往下動畫
+@keyframes slideDown {
+  0% {
+    opacity: 0;
+    transform: translateY(-100px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+// 圖片從左滑入動畫
+@keyframes slideInFromLeft {
+  0% {
+    opacity: 0;
+    transform: translateX(-100%);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+// 箭頭從右滑入動畫
+@keyframes slideInFromRight {
+  0% {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+// choose-text 淡入動畫
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
 }

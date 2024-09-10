@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <!-- 註冊頁面密碼需要都符合條件才能登入 -->
+  <head> </head>
+  <body class="login-reg-bac">
+    <div class="log-style-bac">
+      <div class="log-style-box">
+        <div class="groups">
+          <div class="group">組1</div>
+          <div class="group">組2</div>
+          <div class="group">組3</div>
+          <div class="group">組4</div>
+          <div class="group">組5</div>
+          <div class="group">組6</div>
+          <div class="group">組7</div>
+          <div class="group">組8</div>
+          <div class="group">組9</div>
+          <div class="group">組10</div>
+        </div>
+        <div class="name">
+          hi wang老師
+          <i class="fa-solid fa-angle-down"></i>
+          <div class="name-dropdown">
+            <a href="member-page.html">編輯資訊</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <header></header>
+    <div class="containerBox">
+      <div class="member-box">
+        <div class="member-content">
+          <div class="member-name">hi 王老師</div>
+          <div class="member-email">lohaslife.2017@gmail.com</div>
+          <div class="mem-btn"><button>登出</button></div>
+          <div class="member-des">帳戶資訊</div>
+        </div>
+        <div class="register member-information">
+          <div class="register-titlle">基本資料</div>
+          <div class="register-inputboxs">
+            <form class="register-form" action="">
+              <div class="form-inputbox">
+                <div class="inputbox">
+                  <label for="name">姓名</label>
+                  <input class="input" type="text" id="name" required />
+                </div>
+              </div>
+              <div class="form-inputbox">
+                <div class="inputbox">
+                  <label for="birthday">生日</label>
+                  <input class="input" type="text" id="birthday" required />
+                </div>
+                <div class="inputbox">
+                  <label for="">性別</label>
+                  <div class="radio-box">
+                    <input type="radio" id="boy" name="gender" required />
+                    <label class="radio" for="boy">男生</label>
+
+                    <input type="radio" id="girl" name="gender" required />
+                    <label class="radio" for="girl">女生</label>
+
+                    <input
+                      type="radio"
+                      id="diverse"
+                      name="gender"
+                      required
+                      checked
+                    />
+                    <label class="radio" for="diverse">多元</label>
+                  </div>
+                </div>
+              </div>
+              <div class="form-inputbox">
+                <div class="inputbox">
+                  <label for="serviceUnits">服務單位</label>
+                  <input class="input" type="text" id="serviceUnits" required />
+                </div>
+                <div class="inputbox">
+                  <label for="jobTitle">職稱</label>
+                  <input class="input" type="text" id="jobTitle" required />
+                </div>
+              </div>
+
+              <div class="form-inputbox">
+                <div class="inputbox">
+                  <label for="birthday">縣市</label>
+                  <input class="input" type="text" id="birthday" required />
+                </div>
+                <div class="inputbox">
+                  <label for="birthday">鄉政市區</label>
+                  <input class="input" type="text" id="birthday" required />
+                </div>
+              </div>
+
+              <div class="form-inputbox">
+                <div class="inputbox">
+                  <label for="account">帳號</label>
+                  <input class="input" type="text" id="account" required />
+                </div>
+                <div class="inputbox">
+                  <label for="password">設定密碼</label>
+                  <input class="input" type="text" id="password" required />
+                  <p class="pass-text">
+                    密碼長度至少8字元長度以上、密碼必須包含至少一個數字 (0-9) 、
+                    一個英文字母及一個特殊符號
+                  </p>
+                </div>
+              </div>
+
+              <div class="form-inputbox">
+                <div class="inputbox checkedPassword">
+                  <label for="checkPassword">再次輸入密碼</label>
+                  <input
+                    class="input"
+                    type="text"
+                    id="checkPassword"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="btn-box">
+                <button class="register-btn">儲存</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer></footer>
+  </body>
+</html>

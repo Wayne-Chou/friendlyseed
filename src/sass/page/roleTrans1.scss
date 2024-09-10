@@ -3,24 +3,45 @@
   justify-content: center;
   max-width: 1800px;
   width: 100%;
-  .action-img {
-    margin-top: 50px;
-  }
+  opacity: 0;
+  animation: fadeIn 1s ease forwards;
+
   .role1-box {
     max-width: 975px;
     width: 100%;
     margin: 0 30px;
+
+    .role-name-img,
+    .role-person {
+      opacity: 0;
+      animation: fadeIn 1s ease forwards;
+      animation-delay: 0.5s;
+    }
+
+    .role-person {
+      animation-delay: 1s;
+    }
+
     .role-pes {
       display: flex;
       justify-content: center;
       gap: 10px;
+
       .role-text1 {
-        align-self: center;
+        opacity: 0;
+        transform: translateX(-100%);
+        animation: slideInFromLeft 1s ease forwards;
+        animation-delay: 1.5s;
       }
+
       .role-text2 {
-        align-self: flex-end;
+        opacity: 0;
+        transform: translateX(100%);
+        animation: slideInFromRight 1s ease forwards;
+        animation-delay: 1.8s;
       }
     }
+
     .role1-btns {
       display: flex;
       justify-content: center;
@@ -28,6 +49,9 @@
       margin-top: 40px;
       max-width: 900px;
       width: 100%;
+      opacity: 0;
+      animation: fadeIn 1s ease forwards;
+      animation-delay: 3s;
       a {
         display: inline-block;
         padding: 10px 70px;
@@ -48,7 +72,60 @@
       }
     }
   }
+
+  .action-img {
+    margin-top: 50px;
+    opacity: 0;
+    transform: translateY(100px);
+    animation: slideUp 1s ease forwards;
+    animation-delay: 2s;
+  }
 }
+
+/* 動畫 */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(100px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInFromLeft {
+  0% {
+    opacity: 0;
+    transform: translateX(-100%);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInFromRight {
+  0% {
+    opacity: 0;
+    transform: translateX(100%);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+// 按鈕樣式
 .btn-style {
   display: flex;
   justify-content: center;

@@ -2,6 +2,7 @@
 .cursor-pointer {
   cursor: pointer;
 }
+
 // 劉小帥平面圖
 .floor-plan-box {
   margin: 0 auto;
@@ -11,13 +12,34 @@
   .floor-plan {
     display: flex;
     justify-content: space-around;
+    opacity: 0;
+    animation: fadeIn 1s ease forwards;
 
     .floor-plan-action {
       display: flex;
       flex-direction: column;
       align-items: center;
       gap: 20px;
-
+      .floor-action-animation {
+        animation: fadeIn 1s ease forwards;
+      }
+      .floor-smoke-animation,
+      .floor-car-animation,
+      .floor-person-animation {
+        opacity: 0;
+      }
+      .floor-smoke-animation {
+        animation: fadeInFromBottom 1s ease forwards;
+        animation-delay: 4s;
+      }
+      .floor-car-animation {
+        animation: fadeInFromBottom 1s ease forwards;
+        animation-delay: 4.5s;
+      }
+      .floor-person-animation {
+        animation: fadeInFromBottom 1s ease forwards;
+        animation-delay: 5s;
+      }
       .floor-plan-action-text {
         height: 207px;
         width: 215px;
@@ -70,6 +92,35 @@
       display: flex;
       justify-content: center;
       align-items: flex-end;
+      .design-drawing {
+        animation: fadeIn 1s ease forwards;
+      }
+      .floor-plan4-animation {
+        animation: fadeInFromBottom 1s ease forwards;
+        animation-delay: 1.5s;
+        opacity: 0;
+      }
+      .floor-plan1-animation {
+        animation: fadeInFromBottom 1s ease forwards;
+        animation-delay: 2s;
+        opacity: 0;
+      }
+      .floor-plan2-animation {
+        animation: fadeInFromBottom 1s ease forwards;
+        animation-delay: 2.5s;
+        opacity: 0;
+      }
+      .floor-plan3-animation {
+        animation: fadeInFromBottom 1s ease forwards;
+        animation-delay: 3s;
+        opacity: 0;
+      }
+      .floor-plan5-animation {
+        animation: fadeInFromBottom 1s ease forwards;
+        animation-delay: 3.5s;
+        opacity: 0;
+      }
+
       .floor-plan1,
       .floor-plan2,
       .floor-plan3,
@@ -78,31 +129,255 @@
         position: absolute;
       }
       .floor-plan1 {
-        top: 0;
+        top: -27px;
         left: 12%;
+        &::after {
+          content: "";
+          display: inline-block;
+          width: 250px;
+          height: 3px;
+          background: #ffee57;
+          transform: rotateZ(90deg);
+          position: absolute;
+          left: -13%;
+          top: 188%;
+          z-index: 10;
+        }
       }
       .floor-plan2 {
-        top: 0;
+        top: -27px;
+        &::after {
+          content: "";
+          display: inline-block;
+          width: 70px;
+          height: 3px;
+          background: #ffee57;
+          transform: rotateZ(-67deg);
+          position: absolute;
+          left: 0;
+          top: 110%;
+          z-index: 10;
+        }
       }
       .floor-plan3 {
         top: 0;
-        right: 11%;
+        right: 5%;
+        &::after {
+          content: "";
+          display: inline-block;
+          width: 225px;
+          height: 3px;
+          background: #ffee57;
+          transform: rotateZ(90deg);
+          position: absolute;
+          left: -13%;
+          top: 160%;
+          z-index: 10;
+        }
       }
       .floor-plan4 {
-        bottom: 15%;
-        left: -23%;
+        bottom: 20%;
+        left: -20%;
+        &::after {
+          content: "";
+          display: inline-block;
+          width: 100px;
+          height: 3px;
+          background: #ffee57;
+
+          position: absolute;
+          left: 100%;
+          top: 70%;
+          z-index: 10;
+        }
       }
       .floor-plan5 {
-        bottom: 10%;
-        right: -10%;
+        bottom: 4%;
+        right: -15%;
+        &::after {
+          content: "";
+          display: inline-block;
+          width: 225px;
+          height: 3px;
+          background: #ffee57;
+
+          position: absolute;
+          left: -100%;
+          top: 70%;
+          z-index: 10;
+        }
       }
     }
   }
   // 李媽媽平面圖
   .mamaLi-floor-plan {
     display: flex;
-    justify-content: space-evenly;
+    justify-content: space-around;
+    .mamaLi-action-animation,
+    .mamaLi-design-drawing {
+      opacity: 0;
+      animation: fadeIn 1s ease forwards;
+    }
+    .mamaLi-smoke-animation {
+      animation: fadeInFromBottom 1s ease forwards;
+      animation-delay: 5s;
+      opacity: 0;
+    }
+    .mamaLi-car-animation {
+      animation: fadeInFromBottom 1s ease forwards;
+      animation-delay: 5.5s;
+      opacity: 0;
+    }
+    .mamaLi-person-animation {
+      animation: fadeInFromBottom 1s ease forwards;
+      animation-delay: 6s;
+      opacity: 0;
+    }
     .floor-plan-content {
+      .mamaLi-floor1-animation,
+      .mamaLi-floor2-animation,
+      .mamaLi-floor3-animation,
+      .mamaLi-floor4-animation,
+      .mamaLi-floor5-animation,
+      .mamaLi-floor6-animation,
+      .mamaLi-floor7-animation {
+        position: absolute;
+      }
+      .mamaLi-floor1-animation {
+        animation: fadeInFromBottom 1s ease forwards;
+        animation-delay: 2s;
+        opacity: 0;
+        top: 31%;
+        left: -25%;
+        &::after {
+          content: "";
+          display: inline-block;
+          background-image: url("../img/李媽媽線5.webp");
+          background-size: cover;
+          background-repeat: no-repeat;
+          width: 490px;
+          height: 260px;
+          position: absolute;
+          left: 45%;
+          top: 96%;
+        }
+      }
+      .mamaLi-floor2-animation {
+        animation: fadeInFromBottom 1s ease forwards;
+        animation-delay: 2.5s;
+        opacity: 0;
+        top: -12%;
+        left: -9%;
+        &::after {
+          content: "";
+          display: inline-block;
+          background-image: url("../img/李媽媽線1.webp");
+          background-size: cover;
+          background-repeat: no-repeat;
+          width: 116px;
+          height: 96px;
+          position: absolute;
+          left: 45%;
+          top: 90%;
+        }
+      }
+      .mamaLi-floor3-animation {
+        animation: fadeInFromBottom 1s ease forwards;
+        animation-delay: 3s;
+        opacity: 0;
+        top: -9%;
+        left: 17%;
+        &::after {
+          content: "";
+          display: inline-block;
+          background-image: url("../img/李媽媽線2.webp");
+          background-size: cover;
+          background-repeat: no-repeat;
+          width: 2px;
+          height: 84px;
+          position: absolute;
+          left: 34%;
+          top: 96%;
+        }
+      }
+      .mamaLi-floor4-animation {
+        animation: fadeInFromBottom 1s ease forwards;
+        animation-delay: 3.5s;
+        opacity: 0;
+        right: -1%;
+        top: -9%;
+        &::after {
+          content: "";
+          display: inline-block;
+          background-image: url("../img/李媽媽線3.webp");
+          background-size: cover;
+          background-repeat: no-repeat;
+          width: 150px;
+          height: 84px;
+          position: absolute;
+          left: -21%;
+          top: 118%;
+        }
+      }
+      .mamaLi-floor5-animation {
+        animation: fadeInFromBottom 1s ease forwards;
+        animation-delay: 4s;
+        opacity: 0;
+        right: -13%;
+        bottom: 34%;
+        &::after {
+          content: "";
+          display: inline-block;
+          background-image: url("../img/李媽媽線4.webp");
+          background-size: cover;
+          background-repeat: no-repeat;
+          width: 2px;
+          height: 45px;
+          position: absolute;
+          left: -6%;
+          top: 40%;
+          transform: rotateZ(90deg);
+        }
+      }
+      .mamaLi-floor6-animation {
+        animation: fadeInFromBottom 1s ease forwards;
+        animation-delay: 4.5s;
+        opacity: 0;
+        right: -10%;
+        &::after {
+          content: "";
+          display: inline-block;
+          background-image: url("../img/李媽媽線4.webp");
+          background-size: cover;
+          background-repeat: no-repeat;
+          width: 2px;
+          height: 48px;
+          position: absolute;
+          left: -6%;
+          top: 60%;
+          transform: rotateZ(90deg);
+        }
+      }
+      .mamaLi-floor7-animation {
+        animation: fadeInFromBottom 1s ease forwards;
+        animation-delay: 1.5s;
+        opacity: 0;
+        left: -25%;
+        &::after {
+          content: "";
+          display: inline-block;
+          background-image: url("../img/李媽媽線6.webp");
+          background-size: cover;
+          background-repeat: no-repeat;
+          width: 2px;
+          height: 350px;
+          position: absolute;
+          left: 166%;
+          top: -64%;
+          transform: rotateZ(90deg);
+        }
+      }
+
       .mamaLi-floor1,
       .mamaLi-floor2,
       .mamaLi-floor3,
@@ -113,36 +388,46 @@
         position: absolute;
       }
       .mamaLi-floor1 {
-        top: 33%;
+        top: 30%;
         left: -13%;
       }
       .mamaLi-floor2 {
-        top: -6%;
-        left: 1%;
+        top: -8%;
+        left: 2%;
       }
       .mamaLi-floor3 {
-        top: -3%;
-        left: 32%;
+        top: -6%;
+        left: 28%;
       }
       .mamaLi-floor4 {
-        right: -15%;
-        top: -2%;
-        left: auto;
+        right: -14%;
+        top: -4%;
       }
       .mamaLi-floor5 {
         right: -22%;
         bottom: 34%;
       }
       .mamaLi-floor6 {
-        right: -22%;
+        right: -21%;
       }
       .mamaLi-floor7 {
-        left: -13%;
+        left: -14%;
       }
     }
   }
 }
 
+// 劉小帥按鈕
+.Liu-btn {
+  opacity: 0;
+  animation: fadeInFromBottom 1s ease forwards;
+  animation-delay: 7s;
+}
+.mama-btn {
+  animation: fadeInFromBottom 1s ease forwards;
+  animation-delay: 7.5s;
+  opacity: 0;
+}
 @media (max-width: 1800px) {
   .floor-plan-box {
     overflow-x: auto;

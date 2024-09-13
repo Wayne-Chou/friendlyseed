@@ -1,0 +1,48 @@
+// 手機平板橫式遮罩樣式
+.overlay-landscape.active {
+  opacity: 0.85;
+  background-color: rgba(0, 0, 0, 1);
+  z-index: 9000;
+  display: block;
+  position: fixed;
+  width: 100%;
+  height: 100%;
+}
+
+.overlay-landscape-modal-phone {
+  position: fixed;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 30px;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  opacity: 0;
+  z-index: 9999;
+  pointer-events: none;
+}
+
+.overlay-landscape-modal-phone.active {
+  opacity: 1;
+}
+
+.modal-box {
+  height: 50%;
+}
+.modal-box .modal-header-content {
+  text-align: center;
+  font-size: 30px;
+  padding: 20px 0;
+  color: #fff;
+  background: #ae57a4;
+}
+.modal-box .modal-content {
+  background: #fff;
+  height: 100%;
+  pointer-events: none;
+}
+.modal-box .modal-content p {
+  font-size: 25px;
+}

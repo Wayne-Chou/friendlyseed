@@ -56,6 +56,24 @@
 #radio10:checked ~ .content10 {
   display: block;
 }
+
+.tab-group [for="radio1"],
+.tab-group [for="radio2"],
+.tab-group [for="radio3"],
+.tab-group [for="radio4"],
+.tab-group [for="radio5"],
+.tab-group [for="radio6"],
+.tab-group [for="radio7"],
+.tab-group [for="radio8"],
+.tab-group [for="radio9"],
+.tab-group [for="radio10"] {
+  transition: all 0.3s;
+  &:hover {
+    border: 1px solid #f39800;
+    background: #fff;
+    color: #f39800;
+  }
+}
 // 遊戲結果樣式
 .game-title {
   text-align: center;
@@ -403,5 +421,54 @@
   .disabled {
     opacity: 0.5;
     pointer-events: none;
+  }
+}
+
+@media (orientation: landscape) and (max-width: 1566px) {
+  .game-results {
+    padding: 0 20px;
+  }
+  .game-results-card {
+    padding: 0 20px;
+    .Select-action {
+      .card-wrapper {
+        gap: 30px;
+        .card-item {
+          flex: 1 1 23%;
+          max-width: 361.5px;
+
+          img {
+            width: 100%;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (orientation: landscape) and (max-width: 1024px) {
+  .game-results {
+    .table-boxs {
+      padding: 0 20px;
+      flex-wrap: wrap;
+      .table-box {
+        width: 100%;
+      }
+    }
+  }
+  .game-results-card {
+    padding: 0 20px;
+    .Select-action {
+      .card-wrapper {
+        row-gap: 30px;
+        .card-item {
+          max-width: 280px;
+          flex: 1 1 20%;
+          img {
+            width: 100%;
+          }
+        }
+      }
+    }
   }
 }

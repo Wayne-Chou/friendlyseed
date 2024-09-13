@@ -27,23 +27,28 @@
       align-items: center;
 
       a {
+        display: inline-block;
+        min-width: 100px;
         width: 100%;
         opacity: 0;
         transform: translateX(-100%);
         animation: slideInFromLeft 1s ease forwards;
+        img {
+          width: 100%;
+        }
 
         // 圖片順序
         &:nth-child(1) {
-          animation-delay: 1s; // 第一張圖片延遲1秒出現
+          animation-delay: 1s;
         }
         &:nth-child(3) {
-          animation-delay: 2s; // 第二張圖片延遲2秒出現
+          animation-delay: 2s;
         }
         &:nth-child(5) {
-          animation-delay: 3s; // 第三張圖片延遲3秒出現
+          animation-delay: 3s;
         }
         &:nth-child(7) {
-          animation-delay: 4s; // 第四張圖片延遲4秒出現
+          animation-delay: 4s;
         }
       }
 
@@ -52,19 +57,23 @@
         opacity: 0;
         transform: translateX(-50px);
         animation: slideInFromRight 1s ease forwards;
+        min-width: 50px;
+        img {
+          width: 100%;
+        }
 
         // 圖片順序
         &:nth-of-type(1) {
-          animation-delay: 1.5s; // 第一個箭頭延遲1.5秒出現
+          animation-delay: 1.5s;
         }
         &:nth-of-type(2) {
-          animation-delay: 2.5s; // 第二個箭頭延遲2.5秒出現
+          animation-delay: 2.5s;
         }
         &:nth-of-type(3) {
-          animation-delay: 3.5s; // 第三個箭頭延遲3.5秒出現
+          animation-delay: 3.5s;
         }
         &:nth-of-type(4) {
-          animation-delay: 4.5s; // 第四個箭頭延遲4.5秒出現
+          animation-delay: 4.5s;
         }
       }
     }
@@ -83,58 +92,21 @@
   }
 }
 
-// 動畫定義
-@keyframes containerFadeIn {
-  0% {
-    opacity: 0;
+@media (orientation: landscape) and (max-width: 1024px) {
+  .containerBox .choose-box {
+    min-height: 450px;
   }
-  100% {
-    opacity: 1;
+  .containerBox .choose-text {
+    max-width: 200px;
+
+    img {
+      width: 100%;
+    }
   }
 }
 
-// 標題從上往下動畫
-@keyframes slideDown {
-  0% {
-    opacity: 0;
-    transform: translateY(-100px);
-  }
-  100% {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-// 圖片從左滑入動畫
-@keyframes slideInFromLeft {
-  0% {
-    opacity: 0;
-    transform: translateX(-100%);
-  }
-  100% {
-    opacity: 1;
-    transform: translateX(0);
-  }
-}
-
-// 箭頭從右滑入動畫
-@keyframes slideInFromRight {
-  0% {
-    opacity: 0;
-    transform: translateX(-50px);
-  }
-  100% {
-    opacity: 1;
-    transform: translateX(0);
-  }
-}
-
-// choose-text 淡入動畫
-@keyframes fadeIn {
-  0% {
-    opacity: 0;
-  }
-  100% {
-    opacity: 1;
+@media (orientation: landscape) and (max-width: 920px) {
+  .containerBox .choose-text {
+    bottom: 67px;
   }
 }

@@ -24,3 +24,19 @@
     }
   }
 }
+
+@media (orientation: landscape) and (max-width: 1024px) {
+  .choose-role-box {
+    .choose-role-img-box {
+      justify-content: center;
+      gap: 30px;
+      a {
+        display: inline-block;
+        max-width: 280px;
+        img {
+          width: 100%;
+        }
+      }
+    }
+  }
+}

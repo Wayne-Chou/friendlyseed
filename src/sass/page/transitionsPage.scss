@@ -8,11 +8,53 @@
   min-height: 800px;
 
   .transitions-img {
+    position: relative;
     max-width: 950px;
+    min-height: 500px;
     width: 100%;
+    margin: 0 auto;
+    opacity: 0;
 
-    img {
-      width: 100%;
+    animation: fadeInFromLeft 1s ease forwards, fadeOut 1s ease forwards;
+    animation-delay: 1s, 9s;
+    // 動畫跑完後隱藏
+    &.hide {
+      display: none;
+    }
+    .cutscene1,
+    .cutscene2,
+    .cutscene3,
+    .cutscene4 {
+      position: absolute;
+    }
+    .cutscene1 {
+      right: 0;
+      bottom: 0;
+      z-index: 5;
+      opacity: 0;
+      animation: fadeIn 1s ease forwards, SlideOutRight 1s ease forwards;
+      animation-delay: 2s, 9s;
+    }
+    .cutscene2 {
+      left: 25%;
+      z-index: 5;
+      opacity: 0;
+      animation: fadeIn 1s ease forwards, scaleBig 1s ease forwards;
+      animation-delay: 3s, 4s;
+    }
+    .cutscene3 {
+      left: 0;
+      bottom: -110px;
+      z-index: 5;
+      opacity: 0;
+      animation: fadeIn 1s ease forwards;
+      animation-delay: 5s;
+    }
+    .cutscene4 {
+      top: 25%;
+      left: 50%;
+      transform: translateY(-25%);
+      transform: translateX(-50%);
     }
   }
   .trans-btns {
@@ -32,6 +74,69 @@
       font-weight: 400;
       line-height: normal;
       letter-spacing: 0.18px;
+      opacity: 0;
+      animation: slideUp 1s ease forwards;
+      animation-delay: 14.5s;
+    }
+  }
+  .process-box {
+    .trans-title {
+      text-align: center;
+      color: #00a4c5;
+      text-align: center;
+      font-family: "Noto Sans TC";
+      font-size: 40px;
+      font-weight: 700;
+      margin-bottom: 80px;
+      text-shadow: 2px 2px 0 #fff, -2px -2px 0 #fff;
+      opacity: 0;
+      animation: slideUp 3s ease forwards;
+      animation-delay: 10s;
+    }
+    .trans-items {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      .trans-item {
+        min-width: 80px;
+        opacity: 0;
+        animation: slideInFromLeft 1s ease forwards;
+
+        &:nth-of-type(1) {
+          animation-delay: 11s;
+        }
+        &:nth-of-type(3) {
+          animation-delay: 12s;
+        }
+        &:nth-of-type(5) {
+          animation-delay: 13s;
+        }
+        &:nth-of-type(7) {
+          animation-delay: 14s;
+        }
+        img {
+          width: 100%;
+        }
+      }
+      .arrow {
+        min-width: 20px;
+        opacity: 0;
+        animation: slideInFromLeft 1s ease forwards;
+
+        &:nth-of-type(2) {
+          animation-delay: 11.5s;
+        }
+        &:nth-of-type(4) {
+          animation-delay: 12.5s;
+        }
+        &:nth-of-type(6) {
+          animation-delay: 13.5s;
+        }
+
+        img {
+          width: 100%;
+        }
+      }
     }
   }
 }

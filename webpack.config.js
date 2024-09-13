@@ -14,6 +14,7 @@ module.exports = {
     gameResult: "./src/js/game-result.js",
     game: "./src/js/game.js",
     game2: "./src/js/game2.js",
+    animation: "./src/js/animation.js",
   },
   output: {
     path: path.resolve(__dirname, "pro"),
@@ -105,7 +106,7 @@ module.exports = {
       template: path.resolve(__dirname, "./src/transitionsPage.html"),
       minify: false,
       filename: "transitionsPage.html",
-      chunks: ["mains", "main"],
+      chunks: ["mains", "main", "animation"],
     }),
     new HtmlWebpackPlugin({
       template: path.resolve(__dirname, "./src/choose-role.html"),
@@ -242,7 +243,7 @@ module.exports = {
       template: path.resolve(__dirname, "./src/loginTransitionsPage.html"),
       minify: false,
       filename: "loginTransitionsPage.html",
-      chunks: ["mains", "main"],
+      chunks: ["mains", "main", "animation"],
     }),
     // 登入李媽媽頁面1
     new HtmlWebpackPlugin({

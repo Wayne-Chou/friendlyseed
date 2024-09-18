@@ -46,6 +46,21 @@
 />
 <script defer src="assets/js/main.js"></script><script defer src="assets/js/mains.js"></script><script defer src="assets/js/gameResult.js"></script><link href="assets/css/main.css" rel="stylesheet"></head>
   <body class="login-reg-bac">
+    <!-- 網頁遮罩 -->
+    <div class="overlay-landscape-modal-phone" role="document">
+      <div class="modal-box">
+        <div class="modal-header-content">
+          <h4 class="modal-header-title">請旋轉您的螢幕</h4>
+        </div>
+        <div class="modal-content">
+          <p>
+            為確保功能正常，且讓您有最好的使用體驗，請將您的螢幕旋轉為橫向，謝謝！
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="overlay-landscape"></div>
+    <!-- 分隔線 -->
     <div class="log-style-bac">
       <div class="log-style-box">
         <div class="groups">
@@ -128,61 +143,70 @@
         name="panel-radio"
         id="radio1"
         class="panel-control"
-        checked
+        data-group="1"
       />
       <input
         type="radio"
         name="panel-radio"
         id="radio2"
         class="panel-control"
+        data-group="2"
       />
       <input
         type="radio"
         name="panel-radio"
         id="radio3"
         class="panel-control"
+        data-group="3"
       />
       <input
         type="radio"
         name="panel-radio"
         id="radio4"
         class="panel-control"
+        data-group="4"
       />
       <input
         type="radio"
         name="panel-radio"
         id="radio5"
         class="panel-control"
+        data-group="5"
       />
       <input
         type="radio"
         name="panel-radio"
         id="radio6"
         class="panel-control"
+        data-group="6"
       />
       <input
         type="radio"
         name="panel-radio"
         id="radio7"
         class="panel-control"
+        data-group="7"
       />
       <input
         type="radio"
         name="panel-radio"
         id="radio8"
         class="panel-control"
+        data-group="8"
       />
       <input
         type="radio"
         name="panel-radio"
         id="radio9"
         class="panel-control"
+        data-group="9"
       />
       <input
         type="radio"
         name="panel-radio"
         id="radio10"
         class="panel-control"
+        data-group="10"
       />
       <!-- label -->
       <div class="tab-group">
@@ -230,7 +254,9 @@
                     <td
                       id="yellowBrownScore"
                       class="table-center table-style vertical-align active yellowBrownScore"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                   <tr>
                     <td class="table-center">
@@ -240,7 +266,9 @@
                     <td
                       id="greenPurpleScore"
                       class="table-center table-style vertical-align active greenPurpleScore"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                   <tr>
                     <td class="table-center vertical-align round-notes">
@@ -249,7 +277,9 @@
                     <td
                       id="combinedScore"
                       class="table-center table-style vertical-align active"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                 </tbody>
               </table>
@@ -282,7 +312,9 @@
                     <td
                       id="carbonReduction"
                       class="table-center table-style vertical-align padding-style active"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                   <tr>
                     <td class="table-center vertical-align">
@@ -291,7 +323,9 @@
                     <td
                       id="electricitySavings"
                       class="table-center table-style vertical-align padding-style active"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                   <tr>
                     <td class="table-center vertical-align">
@@ -300,7 +334,9 @@
                     <td
                       id="costSavings"
                       class="table-center table-style vertical-align padding-style active"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                 </tbody>
               </table>
@@ -345,7 +381,9 @@
                     <td
                       id="yellowBrownScore"
                       class="table-center table-style vertical-align active yellowBrownScore"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                   <tr>
                     <td class="table-center">
@@ -355,7 +393,9 @@
                     <td
                       id="greenPurpleScore"
                       class="table-center table-style vertical-align active greenPurpleScore"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                   <tr>
                     <td class="table-center vertical-align round-notes">
@@ -364,7 +404,9 @@
                     <td
                       id="combinedScore"
                       class="table-center table-style vertical-align active"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                 </tbody>
               </table>
@@ -397,7 +439,9 @@
                     <td
                       id="carbonReduction"
                       class="table-center table-style vertical-align padding-style active"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                   <tr>
                     <td class="table-center vertical-align">
@@ -406,7 +450,9 @@
                     <td
                       id="electricitySavings"
                       class="table-center table-style vertical-align padding-style active"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                   <tr>
                     <td class="table-center vertical-align">
@@ -415,7 +461,9 @@
                     <td
                       id="costSavings"
                       class="table-center table-style vertical-align padding-style active"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                 </tbody>
               </table>
@@ -459,7 +507,9 @@
                     <td
                       id="yellowBrownScore"
                       class="table-center table-style vertical-align active yellowBrownScore"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                   <tr>
                     <td class="table-center">
@@ -469,7 +519,9 @@
                     <td
                       id="greenPurpleScore"
                       class="table-center table-style vertical-align active greenPurpleScore"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                   <tr>
                     <td class="table-center vertical-align round-notes">
@@ -478,7 +530,9 @@
                     <td
                       id="combinedScore"
                       class="table-center table-style vertical-align active"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                 </tbody>
               </table>
@@ -511,7 +565,9 @@
                     <td
                       id="carbonReduction"
                       class="table-center table-style vertical-align padding-style active"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                   <tr>
                     <td class="table-center vertical-align">
@@ -520,7 +576,9 @@
                     <td
                       id="electricitySavings"
                       class="table-center table-style vertical-align padding-style active"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                   <tr>
                     <td class="table-center vertical-align">
@@ -529,7 +587,9 @@
                     <td
                       id="costSavings"
                       class="table-center table-style vertical-align padding-style active"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                 </tbody>
               </table>
@@ -573,7 +633,9 @@
                     <td
                       id="yellowBrownScore"
                       class="table-center table-style vertical-align active yellowBrownScore"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                   <tr>
                     <td class="table-center">
@@ -583,7 +645,9 @@
                     <td
                       id="greenPurpleScore"
                       class="table-center table-style vertical-align active greenPurpleScore"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                   <tr>
                     <td class="table-center vertical-align round-notes">
@@ -592,7 +656,9 @@
                     <td
                       id="combinedScore"
                       class="table-center table-style vertical-align active"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                 </tbody>
               </table>
@@ -625,7 +691,9 @@
                     <td
                       id="carbonReduction"
                       class="table-center table-style vertical-align padding-style active"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                   <tr>
                     <td class="table-center vertical-align">
@@ -634,7 +702,9 @@
                     <td
                       id="electricitySavings"
                       class="table-center table-style vertical-align padding-style active"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                   <tr>
                     <td class="table-center vertical-align">
@@ -643,7 +713,9 @@
                     <td
                       id="costSavings"
                       class="table-center table-style vertical-align padding-style active"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                 </tbody>
               </table>
@@ -688,7 +760,9 @@
                     <td
                       id="yellowBrownScore"
                       class="table-center table-style vertical-align active yellowBrownScore"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                   <tr>
                     <td class="table-center">
@@ -698,7 +772,9 @@
                     <td
                       id="greenPurpleScore"
                       class="table-center table-style vertical-align active greenPurpleScore"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                   <tr>
                     <td class="table-center vertical-align round-notes">
@@ -707,7 +783,9 @@
                     <td
                       id="combinedScore"
                       class="table-center table-style vertical-align active"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                 </tbody>
               </table>
@@ -740,7 +818,9 @@
                     <td
                       id="carbonReduction"
                       class="table-center table-style vertical-align padding-style active"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                   <tr>
                     <td class="table-center vertical-align">
@@ -749,7 +829,9 @@
                     <td
                       id="electricitySavings"
                       class="table-center table-style vertical-align padding-style active"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                   <tr>
                     <td class="table-center vertical-align">
@@ -758,7 +840,9 @@
                     <td
                       id="costSavings"
                       class="table-center table-style vertical-align padding-style active"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                 </tbody>
               </table>
@@ -802,7 +886,9 @@
                     <td
                       id="yellowBrownScore"
                       class="table-center table-style vertical-align active yellowBrownScore"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                   <tr>
                     <td class="table-center">
@@ -812,7 +898,9 @@
                     <td
                       id="greenPurpleScore"
                       class="table-center table-style vertical-align active greenPurpleScore"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                   <tr>
                     <td class="table-center vertical-align round-notes">
@@ -821,7 +909,9 @@
                     <td
                       id="combinedScore"
                       class="table-center table-style vertical-align active"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                 </tbody>
               </table>
@@ -854,7 +944,9 @@
                     <td
                       id="carbonReduction"
                       class="table-center table-style vertical-align padding-style active"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                   <tr>
                     <td class="table-center vertical-align">
@@ -863,7 +955,9 @@
                     <td
                       id="electricitySavings"
                       class="table-center table-style vertical-align padding-style active"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                   <tr>
                     <td class="table-center vertical-align">
@@ -872,7 +966,9 @@
                     <td
                       id="costSavings"
                       class="table-center table-style vertical-align padding-style active"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                 </tbody>
               </table>
@@ -916,7 +1012,9 @@
                     <td
                       id="yellowBrownScore"
                       class="table-center table-style vertical-align active yellowBrownScore"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                   <tr>
                     <td class="table-center">
@@ -926,7 +1024,9 @@
                     <td
                       id="greenPurpleScore"
                       class="table-center table-style vertical-align active greenPurpleScore"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                   <tr>
                     <td class="table-center vertical-align round-notes">
@@ -935,7 +1035,9 @@
                     <td
                       id="combinedScore"
                       class="table-center table-style vertical-align active"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                 </tbody>
               </table>
@@ -968,7 +1070,9 @@
                     <td
                       id="carbonReduction"
                       class="table-center table-style vertical-align padding-style active"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                   <tr>
                     <td class="table-center vertical-align">
@@ -977,7 +1081,9 @@
                     <td
                       id="electricitySavings"
                       class="table-center table-style vertical-align padding-style active"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                   <tr>
                     <td class="table-center vertical-align">
@@ -986,7 +1092,9 @@
                     <td
                       id="costSavings"
                       class="table-center table-style vertical-align padding-style active"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                 </tbody>
               </table>
@@ -1031,7 +1139,9 @@
                     <td
                       id="yellowBrownScore"
                       class="table-center table-style vertical-align active yellowBrownScore"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                   <tr>
                     <td class="table-center">
@@ -1041,7 +1151,9 @@
                     <td
                       id="greenPurpleScore"
                       class="table-center table-style vertical-align active greenPurpleScore"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                   <tr>
                     <td class="table-center vertical-align round-notes">
@@ -1050,7 +1162,9 @@
                     <td
                       id="combinedScore"
                       class="table-center table-style vertical-align active"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                 </tbody>
               </table>
@@ -1083,7 +1197,9 @@
                     <td
                       id="carbonReduction"
                       class="table-center table-style vertical-align padding-style active"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                   <tr>
                     <td class="table-center vertical-align">
@@ -1092,7 +1208,9 @@
                     <td
                       id="electricitySavings"
                       class="table-center table-style vertical-align padding-style active"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                   <tr>
                     <td class="table-center vertical-align">
@@ -1101,7 +1219,9 @@
                     <td
                       id="costSavings"
                       class="table-center table-style vertical-align padding-style active"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                 </tbody>
               </table>
@@ -1146,7 +1266,9 @@
                     <td
                       id="yellowBrownScore"
                       class="table-center table-style vertical-align active yellowBrownScore"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                   <tr>
                     <td class="table-center">
@@ -1156,7 +1278,9 @@
                     <td
                       id="greenPurpleScore"
                       class="table-center table-style vertical-align active greenPurpleScore"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                   <tr>
                     <td class="table-center vertical-align round-notes">
@@ -1165,7 +1289,9 @@
                     <td
                       id="combinedScore"
                       class="table-center table-style vertical-align active"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                 </tbody>
               </table>
@@ -1198,7 +1324,9 @@
                     <td
                       id="carbonReduction"
                       class="table-center table-style vertical-align padding-style active"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                   <tr>
                     <td class="table-center vertical-align">
@@ -1207,7 +1335,9 @@
                     <td
                       id="electricitySavings"
                       class="table-center table-style vertical-align padding-style active"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                   <tr>
                     <td class="table-center vertical-align">
@@ -1216,7 +1346,9 @@
                     <td
                       id="costSavings"
                       class="table-center table-style vertical-align padding-style active"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                 </tbody>
               </table>
@@ -1261,7 +1393,9 @@
                     <td
                       id="yellowBrownScore"
                       class="table-center table-style vertical-align active yellowBrownScore"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                   <tr>
                     <td class="table-center">
@@ -1271,7 +1405,9 @@
                     <td
                       id="greenPurpleScore"
                       class="table-center table-style vertical-align active greenPurpleScore"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                   <tr>
                     <td class="table-center vertical-align round-notes">
@@ -1280,7 +1416,9 @@
                     <td
                       id="combinedScore"
                       class="table-center table-style vertical-align active"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                 </tbody>
               </table>
@@ -1313,7 +1451,9 @@
                     <td
                       id="carbonReduction"
                       class="table-center table-style vertical-align padding-style active"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                   <tr>
                     <td class="table-center vertical-align">
@@ -1322,7 +1462,9 @@
                     <td
                       id="electricitySavings"
                       class="table-center table-style vertical-align padding-style active"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                   <tr>
                     <td class="table-center vertical-align">
@@ -1331,7 +1473,9 @@
                     <td
                       id="costSavings"
                       class="table-center table-style vertical-align padding-style active"
-                    ></td>
+                    >
+                      0
+                    </td>
                   </tr>
                 </tbody>
               </table>

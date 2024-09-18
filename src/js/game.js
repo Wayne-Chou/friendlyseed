@@ -106,6 +106,48 @@ document.addEventListener("DOMContentLoaded", () => {
   // 已被選取卡牌位置
   const selectActions = document.querySelectorAll(".Select-action");
 
+  // 讀取SessionStorage中的已選取卡牌資料
+  const loadSelectedCardsFromSessionStorage = () => {
+    const storedCards =
+      JSON.parse(sessionStorage.getItem("selectedCards")) || [];
+
+    storedCards.forEach((storedCard) => {
+      const card = Array.from(cards).find(
+        (c) =>
+          c.src === storedCard.src &&
+          c.getAttribute("data-value") === storedCard.value
+      );
+
+      if (card) {
+        card.classList.add("active");
+        total -= parseInt(card.getAttribute("data-value"), 10);
+        addCardToSelection(card);
+      }
+    });
+
+    // 更新總數顯示
+    totalDisplays.forEach((display) => {
+      display.textContent = total;
+    });
+
+    // 更新卡牌狀態 (例如綠色卡片數量限制)
+    updateCardState();
+  };
+
+  // 將選取的卡片新增到選取區域
+  const addCardToSelection = (card) => {
+    const selectedCard = document.createElement("img");
+    selectedCard.src = card.src;
+    selectedCard.className = "cards";
+    selectedCard.setAttribute("data-value", card.getAttribute("data-value"));
+    selectedCard.setAttribute("data-score", card.getAttribute("data-score"));
+    selectedCard.setAttribute("data-color", card.getAttribute("data-color"));
+
+    selectActions.forEach((selectAction) => {
+      selectAction.appendChild(selectedCard.cloneNode(true));
+    });
+  };
+
   // 更新到SessionStorage
   const updateSessionStorage = () => {
     const selectedCards = [];
@@ -337,4 +379,5 @@ document.addEventListener("DOMContentLoaded", () => {
       calculateReductions();
     });
   });
+  loadSelectedCardsFromSessionStorage();
 });

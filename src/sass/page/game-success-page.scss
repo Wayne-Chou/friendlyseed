@@ -1,3 +1,6 @@
+.height-style {
+  min-height: 670px;
+}
 .game-success-page {
   max-width: 1300px;
   width: 100%;
@@ -46,6 +49,36 @@
       font-weight: 700;
       line-height: normal;
       letter-spacing: 0.208px;
+    }
+  }
+}
+
+@media (orientation: landscape) and (max-width: 1280px) {
+  .height-style {
+    min-height: 470px;
+  }
+  .game-success-page {
+    .game-success-des {
+      font-size: 90px;
+    }
+  }
+  .containerBox {
+    .eagle {
+      max-width: 200px;
+      width: 100%;
+    }
+  }
+}
+
+@media (orientation: landscape) and (max-width: 760px) {
+  .game-success-page {
+    .game-success-des {
+      font-size: 65px;
+    }
+    .game-success-btn {
+      a {
+        padding: 10px 40px;
+      }
     }
   }
 }

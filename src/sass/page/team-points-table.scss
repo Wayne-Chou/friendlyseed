@@ -61,3 +61,32 @@
     }
   }
 }
+
+@media (orientation: landscape) and (max-width: 1024px) {
+  .team-box {
+    padding: 0 20px;
+    .team-score-box {
+      padding: 20px;
+      .team-item {
+        padding: 30px;
+        font-size: 23px;
+      }
+    }
+    .team-groups {
+      .team-group {
+        padding: 30px;
+      }
+    }
+  }
+}
+
+@media (orientation: landscape) and (max-width: 700px) {
+  .team-box {
+    .team-score-box {
+      .team-item {
+        padding: 10px;
+        font-size: 18px;
+      }
+    }
+  }
+}

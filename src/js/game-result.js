@@ -60,27 +60,28 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 });
 // 分隔線
-window.addEventListener("DOMContentLoaded", function () {
-  const urlParams = new URLSearchParams(window.location.search);
-  const group = urlParams.get("group"); // 取得 'group' 的參數值
 
-  if (group) {
-    // 根據 group 參數值選中對應的 radio button
-    const radio = document.querySelector(`input[data-group="${group}"]`);
-    if (radio) {
-      radio.checked = true;
-    }
-  }
-});
+// window.addEventListener("DOMContentLoaded", function () {
+//   const urlParams = new URLSearchParams(window.location.search);
+//   const group = urlParams.get("group"); // 取得 'group' 的參數值
 
-// 監聽 radio buttons 的變化，並更新 URL
-document.querySelectorAll('input[name="panel-radio"]').forEach((radio) => {
-  radio.addEventListener("change", function () {
-    if (this.checked) {
-      const groupValue = this.getAttribute("data-group"); //取得data-group的值
-      const url = new URL(window.location); //取得當前網址
-      url.searchParams.set("group", groupValue); //更新data-group值
-      window.history.pushState({}, "", url); // 更新 URL 但不重載頁面
-    }
-  });
-});
+//   if (group) {
+//     // 根據 group 參數值選中對應的 radio button
+//     const radio = document.querySelector(`input[data-group="${group}"]`);
+//     if (radio) {
+//       radio.checked = true;
+//     }
+//   }
+// });
+
+// // 監聽 radio buttons 的變化，並更新 URL
+// document.querySelectorAll('input[name="panel-radio"]').forEach((radio) => {
+//   radio.addEventListener("change", function () {
+//     if (this.checked) {
+//       const groupValue = this.getAttribute("data-group"); //取得data-group的值
+//       const url = new URL(window.location); //取得當前網址
+//       url.searchParams.set("group", groupValue); //更新data-group值
+//       window.history.pushState({}, "", url); // 更新 URL 但不重載頁面
+//     }
+//   });
+// });

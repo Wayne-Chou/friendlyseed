@@ -15,6 +15,7 @@ module.exports = {
     game: "./src/js/game.js",
     game2: "./src/js/game2.js",
     animation: "./src/js/animation.js",
+    LoginGameResult: "./src/js/login-game-result.js",
   },
   output: {
     path: path.resolve(__dirname, "pro"),
@@ -342,14 +343,14 @@ module.exports = {
       template: path.resolve(__dirname, "./src/login-game-results.html"),
       minify: false,
       filename: "login-game-results.html",
-      chunks: ["mains", "main", "gameResult"],
+      chunks: ["mains", "main", "LoginGameResult"],
     }),
     // 登入遊戲結果李媽媽頁
     new HtmlWebpackPlugin({
       template: path.resolve(__dirname, "./src/login-game-results2.html"),
       minify: false,
       filename: "login-game-results2.html",
-      chunks: ["mains", "main", "gameResult"],
+      chunks: ["mains", "main", "LoginGameResult"],
     }),
     // 團隊積分頁
     new HtmlWebpackPlugin({

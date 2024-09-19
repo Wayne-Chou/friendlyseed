@@ -94,6 +94,17 @@
   .table-boxs {
     display: flex;
     gap: 40px;
+    position: relative;
+    &::after {
+      content: "";
+      display: inline-block;
+      width: 22.7px;
+      height: 130px;
+      background-image: url("../img/計分箭頭.webp");
+      background-repeat: no-repeat;
+      background-size: cover;
+      position: absolute;
+    }
     .table-box {
       width: 50%;
       height: 100%;

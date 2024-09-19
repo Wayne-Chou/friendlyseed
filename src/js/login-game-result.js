@@ -9,11 +9,11 @@ document.addEventListener("DOMContentLoaded", () => {
     radio.checked = true;
   }
 
-  // 從 SessionStorage 拿資料
+  // 從 SessionStorage 中拿資料
   const selectedCards = JSON.parse(sessionStorage.getItem("selectedCards"));
   const results = JSON.parse(sessionStorage.getItem("calculationResults"));
 
-  // 找到對應的 content 區域
+  // 找到對應的 content
   const selectedContentGroup = document.querySelector(
     `.content-group.content${group}`
   );
@@ -70,9 +70,6 @@ document.querySelectorAll('input[name="panel-radio"]').forEach((radio) => {
   radio.addEventListener("change", function () {
     if (this.checked) {
       const groupValue = this.getAttribute("data-group");
-      const url = new URL(window.location);
-      url.searchParams.set("group", groupValue);
-      window.history.pushState({}, "", url); // 更新 URL 無刷新
 
       // 從 SessionStorage 中拿資料
       const selectedCards = JSON.parse(sessionStorage.getItem("selectedCards"));

@@ -1,9 +1,7 @@
 document.addEventListener("DOMContentLoaded", () => {
-  // 根據參數顯示內容
   const urlParams = new URLSearchParams(window.location.search);
-  const group = urlParams.get("group") || "1"; // 預設 group 為 1
+  const group = urlParams.get("group") || "1";
 
-  // 根據 URL 參數顯示對應的值
   const radio = document.querySelector(`input[data-group="${group}"]`);
   if (radio) {
     radio.checked = true;

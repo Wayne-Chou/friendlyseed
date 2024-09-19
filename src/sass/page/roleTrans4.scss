@@ -174,8 +174,8 @@
       overflow-x: scroll;
       &.active-style {
         &::after {
-          bottom: 108px;
-          left: 43%;
+          bottom: 65px;
+          left: 45%;
           transform: translateX(0%);
         }
       }
@@ -186,19 +186,13 @@
         background-size: cover;
         display: inline-block;
         height: 11px;
-        width: 135px;
+        width: 125px;
         position: absolute;
-        bottom: 110px;
+        bottom: 125px;
         left: 50%;
         transform: translateX(-50%);
       }
     }
-  }
-}
-
-@media (max-width: 1024px) {
-  .Pop-style {
-    height: 100%;
   }
 }
 
@@ -261,5 +255,11 @@
     line-height: normal;
     letter-spacing: 0.208px;
     cursor: pointer;
+  }
+}
+@media (orientation: landscape) and (max-width: 1440px) {
+  .Pop-style {
+    height: 100%;
+    min-height: 820px;
   }
 }

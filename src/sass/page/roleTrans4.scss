@@ -195,6 +195,10 @@
     }
   }
 }
+//卡牌計算SessionStorage隱藏
+.reductions {
+  display: none;
+}
 
 // 各個彈窗隱藏
 .air-conditioner-Pop,
@@ -260,6 +264,71 @@
 @media (orientation: landscape) and (max-width: 1440px) {
   .Pop-style {
     height: 100%;
-    min-height: 820px;
+    max-height: 680px;
+    .Pop-content {
+      &.active-style {
+        &::after {
+          bottom: 162px;
+          left: 45%;
+          transform: translateX(0%);
+        }
+      }
+      &::after {
+        bottom: 158px;
+      }
+      .cards {
+        max-height: 380px;
+      }
+    }
+  }
+}
+
+@media (orientation: landscape) and (max-width: 932px) {
+  .Pop-style {
+    height: 100%;
+    max-height: 375px;
+    .Pop-content {
+      &.active-style {
+        &::after {
+          bottom: 79px;
+          left: 41%;
+          transform: translateX(0%);
+        }
+      }
+      &::after {
+        bottom: 79px;
+      }
+      .cards {
+        max-height: 160px;
+      }
+    }
+    .Liu-action-style {
+      .Liu-style {
+        font-size: 20px;
+        padding: 10px;
+        .p,
+        .Liu-value {
+          font-size: 20px;
+        }
+      }
+    }
+    .mama-action-style {
+      .mama-style {
+        font-size: 20px;
+        padding: 10px;
+        .p,
+        .mama-value {
+          font-size: 20px;
+        }
+      }
+    }
+  }
+  .choose-btn-style {
+    a {
+      padding: 10px 30px;
+    }
+    .check-action {
+      padding: 10px 30px;
+    }
   }
 }

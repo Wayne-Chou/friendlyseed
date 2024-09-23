@@ -59,3 +59,18 @@ document.addEventListener("DOMContentLoaded", () => {
       results.combinedScore;
   }
 });
+
+// 清除SessionStorage中的資料
+const clearSessionStorage = () => {
+  sessionStorage.removeItem("selectedCards");
+  sessionStorage.removeItem("calculationResults");
+};
+
+// 點選再玩一次、遊戲結束時清除
+document.getElementById("playAgainBtn").addEventListener("click", () => {
+  clearSessionStorage();
+});
+
+document.getElementById("endGameBtn").addEventListener("click", () => {
+  clearSessionStorage();
+});

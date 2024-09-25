@@ -172,6 +172,7 @@
   .Pop-style {
     .Pop-content {
       overflow-x: scroll;
+
       &.active-style {
         &::after {
           bottom: 65px;
@@ -291,12 +292,14 @@
       &.active-style {
         &::after {
           bottom: 79px;
-          left: 41%;
+          left: 45%;
           transform: translateX(0%);
         }
       }
       &::after {
         bottom: 79px;
+        height: 7px;
+        width: 83px;
       }
       .cards {
         max-height: 160px;
@@ -306,6 +309,7 @@
       .Liu-style {
         font-size: 20px;
         padding: 10px;
+        margin-top: 8px;
         .p,
         .Liu-value {
           font-size: 20px;
@@ -316,10 +320,16 @@
       .mama-style {
         font-size: 20px;
         padding: 10px;
+        margin-top: 8px;
         .p,
         .mama-value {
           font-size: 20px;
         }
+      }
+    }
+    &.card-action {
+      .send-out {
+        margin: 18px auto 0;
       }
     }
   }

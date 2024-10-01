@@ -39,6 +39,7 @@
         transform: translateX(100%);
         animation: slideInFromRight 1s ease forwards;
         animation-delay: 1.8s;
+        align-self: end;
       }
     }
 
@@ -107,5 +108,35 @@
 @media (orientation: landscape) and (max-width: 1024px) {
   .action-img-box {
     justify-content: normal;
+    .action-img {
+      img {
+        width: 100%;
+      }
+    }
+    .role1-box {
+      .role-name-img {
+        max-width: 200px;
+        img {
+          width: 100%;
+        }
+      }
+      .role-pes {
+        .role-text1 {
+          img {
+            width: 100%;
+          }
+        }
+        .role-text2 {
+          img {
+            width: 100%;
+          }
+        }
+        .role-person {
+          img {
+            width: 100%;
+          }
+        }
+      }
+    }
   }
 }

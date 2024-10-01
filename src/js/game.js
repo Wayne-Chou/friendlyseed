@@ -138,7 +138,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const addCardToSelection = (card) => {
     const selectedCard = document.createElement("img");
     selectedCard.src = card.src;
-    selectedCard.className = "cards";
+    selectedCard.className = "cards active";
     selectedCard.setAttribute("data-value", card.getAttribute("data-value"));
     selectedCard.setAttribute("data-score", card.getAttribute("data-score"));
     selectedCard.setAttribute("data-color", card.getAttribute("data-color"));
@@ -349,7 +349,7 @@ document.addEventListener("DOMContentLoaded", () => {
         // 建立img元素作為選取卡片
         const selectedCard = document.createElement("img");
         selectedCard.src = card.src;
-        selectedCard.className = "cards";
+        selectedCard.className = "cards active";
         selectedCard.setAttribute(
           "data-value",
           card.getAttribute("data-value")
@@ -377,6 +377,34 @@ document.addEventListener("DOMContentLoaded", () => {
       updateCardState();
       updateSessionStorage();
       calculateReductions();
+    });
+  });
+  selectActions.forEach((selectAction) => {
+    selectAction.addEventListener("click", (event) => {
+      const clickedCard = event.target.closest("img.cards");
+      if (clickedCard) {
+        const value = parseInt(clickedCard.getAttribute("data-value"), 10);
+        total += value;
+        clickedCard.remove();
+
+        const originalCard = Array.from(cards).find(
+          (c) =>
+            c.src === clickedCard.src &&
+            c.getAttribute("data-value") ===
+              clickedCard.getAttribute("data-value")
+        );
+        if (originalCard) {
+          originalCard.classList.remove("active");
+        }
+
+        totalDisplays.forEach((display) => {
+          display.textContent = total;
+        });
+
+        updateCardState();
+        updateSessionStorage();
+        calculateReductions();
+      }
     });
   });
   loadSelectedCardsFromSessionStorage();

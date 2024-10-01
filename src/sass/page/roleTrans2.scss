@@ -49,6 +49,9 @@
     left: 20%;
     animation: fadeInFromLeft 1s ease forwards;
     animation-delay: 1s;
+    img {
+      width: 100%;
+    }
   }
 
   .Liuarr1 {
@@ -62,6 +65,9 @@
     left: 55%;
     animation: fadeInFromLeft 1s ease forwards;
     animation-delay: 2s;
+    img {
+      width: 100%;
+    }
   }
 
   .Liuarr2 {
@@ -76,6 +82,9 @@
     top: 60%;
     animation: fadeInFromLeft 1s ease forwards;
     animation-delay: 3s;
+    img {
+      width: 100%;
+    }
   }
 
   .Liuarr3 {
@@ -90,6 +99,9 @@
     top: 50%;
     animation: fadeInFromLeft 1s ease forwards;
     animation-delay: 4s;
+    img {
+      width: 100%;
+    }
   }
 
   .Liuarr4 {
@@ -103,17 +115,26 @@
     right: 0;
     animation: fadeInFromLeft 1s ease forwards;
     animation-delay: 5s;
+    img {
+      width: 100%;
+    }
   }
 
   .work-img4 {
     top: 30%;
     animation: fadeInFromBottom 1s ease forwards;
     animation-delay: 5.5s;
+    img {
+      width: 100%;
+    }
   }
 
   .work-rest-action-img {
     animation: fadeInFromBottom 1s ease forwards;
     animation-delay: 6s;
+    img {
+      width: 100%;
+    }
   }
 
   .work-rest-btn {
@@ -146,45 +167,69 @@
     left: 13%;
     animation: fadeInFromLeft 1s ease forwards;
     animation-delay: 1s;
+    img {
+      width: 100%;
+    }
   }
   .mamaLi-work-img2 {
     left: 39%;
     animation: fadeInFromLeft 1s ease forwards;
     animation-delay: 2s;
+    img {
+      width: 100%;
+    }
   }
   .mamaLi-work-img3 {
     left: 80%;
     animation: fadeInFromLeft 1s ease forwards;
     animation-delay: 7s;
+    img {
+      width: 100%;
+    }
   }
   .mamaLi-work-img4 {
     top: 40%;
     left: -2%;
     animation: fadeInFromBottom 1s ease forwards;
     animation-delay: 7.5s;
+    img {
+      width: 100%;
+    }
   }
   .mamaLi-work-img5 {
     left: 65%;
     animation: fadeInFromLeft 1s ease forwards;
     animation-delay: 3s;
+    img {
+      width: 100%;
+    }
   }
   .mamaLi-work-img6 {
     left: 25%;
     top: 45%;
     animation: fadeInFromLeft 1s ease forwards;
     animation-delay: 6s;
+    img {
+      width: 100%;
+    }
   }
   .mamaLi-work-img7 {
     left: 45%;
     top: 60%;
     animation: fadeInFromLeft 1s ease forwards;
     animation-delay: 5s;
+    img {
+      width: 100%;
+    }
   }
   .mamaLi-work-img8 {
     left: 67%;
     top: 64%;
     animation: fadeInFromLeft 1s ease forwards;
     animation-delay: 4s;
+    img {
+      width: 100%;
+    }
   }
   .mamaLi-arr1,
   .mamaLi-arr2,
@@ -235,10 +280,329 @@
 
 @media (max-width: 1800px) {
   .work-rest-box {
+    // overflow-x: auto;
+    .work-rest {
+      width: 100%;
+      max-width: 1800px;
+      min-height: 900px;
+    }
+  }
+}
+// 劉小帥作息
+@media (orientation: landscape) and (max-width: 1600px) {
+  .work-rest-box {
+    .work-rest {
+      .work-rest-action-img {
+        left: 120px;
+      }
+      .work-img1 {
+        left: 25%;
+        width: 380px;
+      }
+      .Liuarr1 {
+        left: 48%;
+        top: 23%;
+      }
+      .work-img2 {
+        left: 55%;
+        width: 250px;
+      }
+      .work-img3 {
+        right: 136px;
+        width: 250px;
+      }
+      .work-img4 {
+        top: 34%;
+        width: 380px;
+        left: 50px;
+      }
+      .work-img5 {
+        left: 30%;
+        top: 50%;
+        width: 320px;
+      }
+      .work-img6 {
+        left: 57%;
+        top: 60%;
+        width: 320px;
+      }
+    }
+  }
+}
+// 劉小帥作息
+@media (orientation: landscape) and (max-width: 1440px) {
+  .work-rest-box {
+    .work-rest {
+      .work-rest-action-img {
+        left: 120px;
+      }
+      .work-img1 {
+        left: 25%;
+      }
+      .Liuarr1 {
+        left: 51%;
+        top: 27%;
+      }
+      .work-img2 {
+        left: 58%;
+      }
+      .work-img3 {
+        right: 35px;
+      }
+      .work-img4 {
+        top: 34%;
+
+        left: 50px;
+      }
+      .work-img5 {
+        left: 33%;
+        top: 50%;
+      }
+      .work-img6 {
+        left: 60%;
+        top: 60%;
+      }
+    }
+  }
+}
+// 劉小帥作息
+@media (orientation: landscape) and (max-width: 1280px) {
+  .work-rest-box {
+    .work-rest {
+      .work-rest-action-img {
+        left: 102px;
+      }
+      .work-img1 {
+        left: 25%;
+        width: 330px;
+      }
+      .Liuarr1 {
+        left: 51%;
+        top: 27%;
+      }
+      .Liuarr2 {
+        left: 80%;
+      }
+      .work-img2 {
+        left: 60%;
+        width: 200px;
+      }
+      .work-img3 {
+        right: 35px;
+        top: 16%;
+        width: 200px;
+      }
+      .work-img4 {
+        top: 34%;
+
+        left: 60px;
+        width: 300px;
+      }
+      .work-img5 {
+        left: 30%;
+        top: 57%;
+      }
+      .work-img6 {
+        left: 65%;
+        top: 60%;
+      }
+    }
+  }
+}
+// 劉小帥作息
+@media (orientation: landscape) and (max-width: 1024px) {
+  .work-rest-box {
     overflow-x: auto;
     .work-rest {
-      width: 1800px;
-      min-height: 900px;
+      width: 960px;
+      .work-rest-action-img {
+        left: 30px;
+      }
+      .work-img3 {
+        right: -24px;
+      }
+      .work-img4 {
+        left: -8px;
+      }
+      .work-img5 {
+        left: 25%;
+      }
+    }
+  }
+}
+// 李媽媽作息
+@media (orientation: landscape) and (max-width: 1600px) {
+  .work-rest-box {
+    .work-rest {
+      .mamaLi-action-img {
+        left: 60px;
+      }
+      .mamaLi-work-img1 {
+        width: 300px;
+        left: 16%;
+      }
+      .mamaLi-work-img2 {
+        left: 39%;
+        width: 300px;
+      }
+      .mamaLi-work-img3 {
+        width: 280px;
+      }
+      .mamaLi-work-img4 {
+        left: 3%;
+        top: 40%;
+        width: 300px;
+      }
+      .mamaLi-work-img5 {
+        left: 65%;
+        width: 180px;
+      }
+      .mamaLi-work-img6 {
+        width: 280px;
+      }
+      .mamaLi-work-img7 {
+        width: 180px;
+      }
+      .mamaLi-work-img8 {
+        width: 150px;
+      }
+    }
+  }
+}
+
+// 李媽媽作息
+@media (orientation: landscape) and (max-width: 1440px) {
+  .work-rest-box {
+    .work-rest {
+      .mamaLi-action-img {
+        left: 60px;
+      }
+      .mamaLi-work-img1 {
+        width: 250px;
+        left: 19%;
+      }
+      .mamaLi-work-img2 {
+        left: 43%;
+        width: 230px;
+      }
+      .mamaLi-work-img3 {
+        width: 240px;
+      }
+      .mamaLi-work-img4 {
+        left: 2%;
+        top: 36%;
+        width: 300px;
+      }
+      .mamaLi-work-img5 {
+        left: 65%;
+        width: 150px;
+      }
+      .mamaLi-work-img6 {
+        width: 280px;
+      }
+      .mamaLi-work-img7 {
+        width: 180px;
+      }
+      .mamaLi-work-img8 {
+        width: 150px;
+      }
+      .mamaLi-arr1 {
+        left: 36%;
+      }
+      .mamaLi-arr3 {
+        left: 69%;
+        top: 48%;
+      }
+    }
+  }
+}
+
+// 李媽媽作息
+@media (orientation: landscape) and (max-width: 1280px) {
+  .work-rest-box {
+    .work-rest {
+      .mamaLi-action-img {
+        left: 60px;
+      }
+      .mamaLi-work-img1 {
+        width: 250px;
+        left: 21%;
+      }
+      .mamaLi-work-img2 {
+        left: 45%;
+        width: 230px;
+      }
+      .mamaLi-work-img3 {
+        top: 40%;
+      }
+      .mamaLi-work-img4 {
+        left: 1%;
+        top: 30%;
+      }
+      .mamaLi-work-img5 {
+        left: 71%;
+      }
+      .mamaLi-work-img6 {
+        width: 230px;
+        left: 29%;
+      }
+      .mamaLi-arr1 {
+        left: 39%;
+      }
+      .mamaLi-arr2 {
+        left: 65%;
+      }
+      .mamaLi-arr6 {
+        left: 31%;
+      }
+    }
+  }
+}
+
+// 李媽媽作息
+@media (orientation: landscape) and (max-width: 1024px) {
+  .work-rest-box {
+    .work-rest {
+      .mamaLi-action-img {
+        left: -10px;
+      }
+      .mamaLi-work-img1 {
+        left: 18%;
+      }
+      .mamaLi-work-img2 {
+        left: 49%;
+      }
+      .mamaLi-work-img3 {
+        top: 57%;
+      }
+      .mamaLi-work-img4 {
+        left: -3%;
+        top: 30%;
+      }
+      .mamaLi-work-img5 {
+        left: 81%;
+      }
+      .mamaLi-work-img6 {
+        left: 29%;
+      }
+      .mamaLi-work-img8 {
+        left: 67%;
+        top: 49%;
+      }
+      .mamaLi-arr1 {
+        left: 40%;
+      }
+      .mamaLi-arr2 {
+        left: 74%;
+      }
+      .mamaLi-arr3 {
+        left: 80%;
+        top: 43%;
+      }
+      .mamaLi-arr4 {
+        left: 69%;
+        top: 77%;
+      }
     }
   }
 }

@@ -199,15 +199,21 @@ closeIcons.forEach((closeIcon) => {
 });
 
 // 網頁遮罩
+
 $(document).ready(function () {
-  $(window).on("deviceorientation resize", function (event) {
+  function checkOrientation() {
     if (window.matchMedia("(orientation: portrait)").matches) {
       $(".overlay-landscape").addClass("active");
       $(".overlay-landscape-modal-phone").addClass("active");
-    }
-    if (window.matchMedia("(orientation: landscape)").matches) {
+    } else if (window.matchMedia("(orientation: landscape)").matches) {
       $(".overlay-landscape").removeClass("active");
       $(".overlay-landscape-modal-phone").removeClass("active");
     }
+  }
+
+  checkOrientation();
+
+  $(window).on("resize", function () {
+    checkOrientation();
   });
 });

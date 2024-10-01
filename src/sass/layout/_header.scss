@@ -110,6 +110,22 @@
     }
   }
 }
+
+@media (orientation: landscape) and (max-width: 1024px) {
+  .header {
+    .header-nav {
+      .items {
+        .item {
+          font-size: 20px;
+          &::before {
+            width: 14px;
+            height: 14px;
+          }
+        }
+      }
+    }
+  }
+}
 @media (max-width: 460px) {
   .header {
     .header-nav {

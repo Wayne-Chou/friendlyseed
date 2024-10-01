@@ -69,11 +69,7 @@
       }
     }
   }
-  .Select-action {
-    .cards {
-      cursor: auto;
-    }
-  }
+
   .Liu-action-style {
     text-align: center;
     .Liu-style {
@@ -261,6 +257,11 @@
     letter-spacing: 0.208px;
     cursor: pointer;
   }
+}
+// 禁止點選樣式
+.disabled {
+  opacity: 0.5;
+  pointer-events: none;
 }
 @media (orientation: landscape) and (max-width: 1440px) {
   .Pop-style {

@@ -1,0 +1,29 @@
+.game-description-title {
+  color: #fff;
+  text-align: center;
+
+  font-family: "Noto Sans TC";
+  font-size: 30px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  letter-spacing: 0.32px;
+  margin-bottom: 10px;
+}
+
+.game-description-img {
+  max-width: 1200px;
+
+  width: 100%;
+  margin: 0 auto;
+  img {
+    width: 100%;
+    height: 100%;
+  }
+}
+
+@media (max-width: 1024px) {
+  .game-description-img {
+    padding: 0 20px;
+  }
+}

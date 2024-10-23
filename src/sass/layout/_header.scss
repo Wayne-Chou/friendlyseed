@@ -1,13 +1,23 @@
+// 首頁header樣式
+.index-header {
+  position: absolute;
+  right: 10%;
+  top: 4%;
+  .hader-img {
+    display: none;
+  }
+}
+
 .header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 34px 0 55px;
+  padding: 20px 0 0;
   margin: 0 auto;
   width: 100%;
   max-width: 1600px;
   .hader-img {
-    max-width: 250px;
+    max-width: 200px;
     img {
       width: 100%;
     }
@@ -28,26 +38,32 @@
   }
   .header-nav {
     position: fixed;
-    height: 100vh;
-    top: 0;
-    right: 0;
-    background: #ffee57;
+
+    top: 60px;
+    right: 60px;
+
     display: none;
     z-index: 55;
-    overflow-y: scroll;
-    &::-webkit-scrollbar {
-      display: none;
-    }
+
     .items {
-      padding: 100px 0;
+      padding: 50px;
+      border: 10px solid #f4ad07;
+      border-radius: 50px;
+      background: #fff;
+
+      overflow-y: scroll;
+      &::-webkit-scrollbar {
+        display: none;
+      }
+
       .item {
         padding: 15px;
-        border-bottom: 3px solid #00a4c5;
+        border-bottom: 3px solid #f4ad07;
         display: block;
         text-decoration: none;
         color: #00a4c5;
         font-family: "Noto Sans TC";
-        font-size: 30px;
+        font-size: 28px;
         font-style: normal;
         font-weight: 700;
         line-height: normal;
@@ -78,6 +94,7 @@
       font-size: 35px;
       margin: 35px 35px;
       cursor: pointer;
+      color: #f4ad07;
     }
   }
   .game-illustrate {
@@ -110,13 +127,41 @@
     }
   }
 }
+@media only screen and (min-width: 480px) and (max-width: 1920px) and (orientation: landscape) {
+  .header {
+    padding: 25px 50px 0;
+  }
+}
+
+@media only screen and (min-width: 1180px) and (max-width: 1920px) and (orientation: landscape) {
+  .header {
+    .header-nav {
+      .items {
+        padding: 28px 35px;
+        max-width: 440px;
+        width: 100%;
+
+        .item {
+          gap: 10px;
+          font-size: 25px;
+          &::before {
+            width: 20px;
+            height: 20px;
+          }
+        }
+      }
+    }
+  }
+}
 
 @media (orientation: landscape) and (max-width: 1024px) {
   .header {
     .header-nav {
       .items {
+        padding: 28px 35px;
         .item {
-          font-size: 20px;
+          font-size: 23px;
+          gap: 10px;
           &::before {
             width: 14px;
             height: 14px;
@@ -126,17 +171,24 @@
     }
   }
 }
-@media (max-width: 460px) {
+
+@media (orientation: landscape) and (max-width: 960px) {
+  .index-header {
+    top: 10px;
+    right: 10px;
+  }
   .header {
     .header-nav {
-      width: 100%;
+      top: 20px;
+      right: 20px;
       .items {
+        padding: 25px;
+        height: 350px;
         .item {
           font-size: 20px;
-          gap: 10px;
           &::before {
-            width: 20px;
-            height: 20px;
+            width: 14px;
+            height: 14px;
           }
         }
       }

@@ -1,13 +1,3 @@
-// 首頁header樣式
-.index-header {
-  position: absolute;
-  right: 10%;
-  top: 4%;
-  .hader-img {
-    display: none;
-  }
-}
-
 // 首頁內容
 
 .index-bac {
@@ -18,6 +8,10 @@
   overflow-x: hidden;
   display: flex;
   flex-direction: column;
+  &.active {
+    background: none;
+    margin-bottom: 113px;
+  }
 }
 .containerBox {
   flex: 1;
@@ -26,8 +20,11 @@
   position: relative;
   .content-img {
     width: 100%;
+
     img {
       width: 100%;
+      height: 100%;
+      vertical-align: middle;
     }
   }
   .startBtn-box {
@@ -35,12 +32,13 @@
     justify-content: center;
     gap: 40px;
     position: absolute;
-    bottom: 0;
-    right: 20%;
+    bottom: 23%;
+    right: 19%;
 
     .personal {
       a {
         width: 100%;
+        max-width: 230px;
         display: inline-block;
         img {
           width: 100%;
@@ -50,6 +48,7 @@
     .group {
       a {
         width: 100%;
+        max-width: 230px;
         display: inline-block;
         img {
           width: 100%;
@@ -60,53 +59,82 @@
 }
 
 // 首頁頁角
-.footer {
-  display: flex;
-  justify-content: space-between;
-  padding: 120px 0px 30px;
-  gap: 60px;
-  max-width: 1280px;
-  margin: 0 auto;
+.footer-bac {
+  background: rgba(24, 183, 205, 0.9);
+  position: fixed;
   width: 100%;
-  .footer-img {
-    max-width: 137px;
+  bottom: 0;
+  .footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 0px;
+    gap: 60px;
+    max-width: 1280px;
+    margin: 0 auto;
     width: 100%;
-    img {
+    .footer-img {
+      max-width: 137px;
       width: 100%;
+      img {
+        width: 100%;
+      }
     }
-  }
-  a {
-    display: inline-block;
-    margin: 0 20px 20px 0;
-    color: #fff;
-    padding: 5px 10px;
-    font-family: "Noto Sans TC";
-    font-size: 15px;
-    font-style: normal;
-    font-weight: 400;
-    line-height: normal;
-    letter-spacing: 0.12px;
-    text-decoration: none;
-    border-radius: 30px;
-    border: 1px solid #fff;
-  }
-  p {
-    white-space: nowrap;
-    margin-bottom: 4px;
-    color: #fff;
-    font-family: "Noto Sans TC";
-    font-size: 15px;
-    font-style: normal;
-    font-weight: 400;
-    line-height: normal;
-    letter-spacing: 0.12px;
+    .footer-links {
+      a {
+        display: inline-block;
+        margin: 0 20px 20px 0;
+        color: #fff;
+        padding: 5px 10px;
+        font-family: "Noto Sans TC";
+        font-size: 15px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        letter-spacing: 0.12px;
+        text-decoration: none;
+        border-radius: 30px;
+        border: 1px solid #fff;
+      }
+    }
+
+    p {
+      white-space: nowrap;
+      margin-bottom: 4px;
+      color: #fff;
+      font-family: "Noto Sans TC";
+      font-size: 15px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: normal;
+      letter-spacing: 0.12px;
+      a {
+        color: #fff;
+
+        font-family: "Noto Sans TC";
+        font-size: 15px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        letter-spacing: 0.12px;
+        text-decoration: none;
+      }
+    }
   }
 }
 
 @media (max-width: 1500px) {
-  .footer {
-    flex-wrap: wrap;
-    padding: 120px 20px 30px;
+  .footer-bac {
+    .footer {
+      flex-wrap: wrap;
+      padding: 30px;
+    }
+  }
+}
+@media (orientation: landscape) and (max-width: 760px) {
+  .index-bac {
+    &.active {
+      margin-bottom: 198px;
+    }
   }
 }
 @media (orientation: landscape) and (max-width: 1024px) {

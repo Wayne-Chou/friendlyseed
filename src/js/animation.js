@@ -8,6 +8,7 @@ document.addEventListener("DOMContentLoaded", () => {
   // 監聽汽車圖片
   cutscene1.addEventListener("animationend", (event) => {
     // 當汽車圖片跑完動畫時添加class
+
     if (event.animationName === "SlideOutRight") {
       transitionsImg.classList.add("hide");
     }

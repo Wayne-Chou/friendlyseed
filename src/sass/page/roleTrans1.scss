@@ -1,16 +1,29 @@
 .action-img-box {
   display: flex;
   justify-content: center;
-  max-width: 1800px;
+  max-width: 1280px;
   width: 100%;
+  margin: 0 auto;
   opacity: 0;
   animation: fadeIn 1s ease forwards;
-
+  margin-top: 40px;
   .role1-box {
     max-width: 975px;
     width: 100%;
     margin: 0 30px;
-
+    max-height: 600px;
+    .role-name-img {
+      height: 100px;
+      img {
+        height: 100%;
+      }
+    }
+    .role-person {
+      height: 425px;
+      img {
+        height: 100%;
+      }
+    }
     .role-name-img,
     .role-person {
       opacity: 0;
@@ -26,12 +39,17 @@
       display: flex;
       justify-content: center;
       gap: 10px;
-
+      max-width: 860px;
+      width: 100%;
       .role-text1 {
         opacity: 0;
         transform: translateX(-100%);
         animation: slideInFromLeft 1s ease forwards;
         animation-delay: 1.5s;
+        height: 280px;
+        img {
+          height: 100%;
+        }
       }
 
       .role-text2 {
@@ -40,6 +58,10 @@
         animation: slideInFromRight 1s ease forwards;
         animation-delay: 1.8s;
         align-self: end;
+        height: 280px;
+        img {
+          height: 100%;
+        }
       }
     }
 
@@ -48,7 +70,7 @@
       justify-content: center;
       gap: 40px;
       margin-top: 40px;
-      max-width: 900px;
+      max-width: 860px;
       width: 100%;
       opacity: 0;
       animation: fadeIn 1s ease forwards;
@@ -75,11 +97,14 @@
   }
 
   .action-img {
-    margin-top: 50px;
     opacity: 0;
     transform: translateY(100px);
     animation: slideUp 1s ease forwards;
     animation-delay: 2s;
+    max-width: 120px;
+    img {
+      width: 100%;
+    }
   }
 }
 
@@ -88,7 +113,7 @@
   display: flex;
   justify-content: center;
   gap: 40px;
-  margin-top: 40px;
+  margin-top: 20px;
   a {
     display: inline-block;
     padding: 10px 70px;
@@ -105,7 +130,7 @@
   }
 }
 
-@media (orientation: landscape) and (max-width: 1024px) {
+@media only screen and (min-width: 480px) and (max-width: 1024px) and (orientation: landscape) {
   .action-img-box {
     justify-content: normal;
     .action-img {
@@ -115,7 +140,7 @@
     }
     .role1-box {
       .role-name-img {
-        max-width: 200px;
+        max-width: 180px;
         img {
           width: 100%;
         }

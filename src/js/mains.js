@@ -175,7 +175,8 @@ import cutscene2 from "../img/過場動畫老鷹.webp";
 import cutscene3 from "../img/過場動畫文字.webp";
 import cutscene4 from "../img/過場動畫房子.webp";
 import scorearrow from "../img/計分箭頭.webp";
-
+import gamedescriptionliu from "../img/劉遊戲操作說明圖.webp";
+import gamedescriptionmama from "../img/李媽媽遊戲操作說明圖.webp";
 // 漢堡選單開關
 let hamburgerIcon = document.querySelector(".hamburger-icon");
 let headerNav = document.querySelector(".header-nav");

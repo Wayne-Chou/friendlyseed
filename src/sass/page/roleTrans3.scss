@@ -455,6 +455,12 @@
   opacity: 0;
 }
 
+@media (max-width: 1024px) {
+  .floor-plan-box {
+    overflow: hidden;
+  }
+}
+
 // 劉小帥平面圖
 @media only screen and (min-width: 1280px) and (max-width: 1920px) and (orientation: landscape) {
   .floor-plan-box {

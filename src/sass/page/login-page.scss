@@ -260,3 +260,41 @@
     }
   }
 }
+.containerBox {
+  .qrcode-text {
+    position: absolute;
+    bottom: 0;
+    right: 5%;
+    max-width: 550px;
+    width: 100%;
+    img {
+      width: 100%;
+    }
+  }
+}
+@media only screen and (min-width: 1280px) and (max-width: 1920px) and (orientation: landscape) {
+  .containerBox {
+    .qrcode-text {
+      max-width: 450px;
+      right: 0;
+    }
+  }
+}
+
+@media (orientation: landscape) and (max-width: 1280px) {
+  .containerBox {
+    .qrcode-text {
+      max-width: 300px;
+      right: 0;
+    }
+  }
+}
+
+@media (orientation: landscape) and (max-width: 960px) {
+  .containerBox {
+    .qrcode-text {
+      max-width: 200px;
+      right: 0;
+    }
+  }
+}

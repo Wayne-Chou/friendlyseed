@@ -205,15 +205,19 @@ closeIcons.forEach((closeIcon) => {
 $(document).ready(function () {
   function checkOrientation() {
     if (window.matchMedia("(orientation: portrait)").matches) {
-      $(".overlay-landscape").addClass("active");
-      $(".overlay-landscape-modal-phone").addClass("active");
+      $(".overlay-landscape").addClass("active").attr("aria-hidden", "false");
+      $(".overlay-landscape-modal-phone")
+        .addClass("active")
+        .attr("aria-hidden", "false");
     } else if (window.matchMedia("(orientation: landscape)").matches) {
-      $(".overlay-landscape").removeClass("active");
-      $(".overlay-landscape-modal-phone").removeClass("active");
+      $(".overlay-landscape").removeClass("active").attr("aria-hidden", "true");
+      $(".overlay-landscape-modal-phone")
+        .removeClass("active")
+        .attr("aria-hidden", "true");
     }
   }
 
-  checkOrientation();
+  setTimeout(checkOrientation, 300);
 
   $(window).on("resize", function () {
     checkOrientation();

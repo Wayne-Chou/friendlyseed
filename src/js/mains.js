@@ -217,7 +217,7 @@ $(document).ready(function () {
     }
   }
 
-  setTimeout(checkOrientation, 300);
+  setTimeout(checkOrientation, 500);
 
   $(window).on("resize", function () {
     checkOrientation();

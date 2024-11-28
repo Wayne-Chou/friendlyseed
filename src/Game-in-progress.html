@@ -5,6 +5,11 @@
  1.到這畫面時老師畫面跟學生同步並且老師的畫面Game-in-progress.html下方按鈕
   需要等到所有學生都結束後將disabled移除才能點選,並且點選後畫面會同步
   2.之後點選開始下回合老師選另外1位角色並且讓學生掃QRCODE 
+
+
+
+  下方多新增的qrcode,如果今天進來是劉小帥的qrcode就放劉小帥的,是李媽媽就放李媽媽
+  讓使用者跳出後能夠在掃一次回來
 -->
   <head> </head>
   <body class="login-reg-bac">
@@ -61,6 +66,9 @@
         <a class="disabled" href="team-points-table.html">查看總積分表</a>
         <a class="disabled" href="login-choose-role.html">開始下一回合</a>
         <a class="disabled" href="game-success-page.html">遊戲結束</a>
+      </div>
+      <div class="qrcode-img">
+        <img src="assets/img/QRcode.webp" alt="" />
       </div>
     </div>
     <footer></footer>

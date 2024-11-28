@@ -165,3 +165,99 @@
     transform: translateY(0);
   }
 }
+
+@keyframes personalBounce {
+  0% {
+    opacity: 0;
+    transform: translateX(-50%) translateY(50%);
+  }
+  10% {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0%);
+  }
+  30% {
+    transform: translateX(-50%) translateY(-10%);
+  }
+  50% {
+    transform: translateX(-50%) translateY(0%);
+  }
+  70% {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0%);
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(-50%) translateY(50%);
+  }
+}
+
+@keyframes groupBounce {
+  0%,
+  30% {
+    opacity: 0;
+    transform: translateX(-50%) translateY(50%);
+  }
+  40% {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0%);
+  }
+  60% {
+    transform: translateX(-50%) translateY(-10%);
+  }
+  80% {
+    transform: translateX(-50%) translateY(0%);
+  }
+  90% {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0%);
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(-50%) translateY(50%);
+  }
+}
+
+// 跳過動畫按鈕樣式
+.stop-animation-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+
+  cursor: pointer;
+  text-align: center;
+  margin: 25px 0;
+  div {
+    max-width: 150px;
+    width: 100%;
+    background: #fff;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 80px;
+    color: #f39800;
+    font-family: "Noto Sans TC";
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0.18px;
+    padding: 10px;
+    border: 1px solid transparent;
+    &:hover {
+      background: #eeeeee;
+      border: 1px solid #f39800;
+    }
+  }
+}
+
+// border動畫
+@keyframes border-appear {
+  0% {
+    border-color: transparent;
+  }
+  100% {
+    border-color: #ef858c;
+  }
+}

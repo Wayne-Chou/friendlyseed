@@ -18,6 +18,12 @@
 
     animation: fadeInFromLeft 1s ease forwards, fadeOut 1s ease forwards;
     animation-delay: 1s, 9s;
+    &.animation-stop {
+      animation: none !important;
+      opacity: 1;
+      transform: none;
+      display: none;
+    }
 
     // 動畫跑完後隱藏
     &.hide {
@@ -36,6 +42,11 @@
       opacity: 0;
       animation: fadeIn 1s ease forwards, SlideOutRight 1s ease forwards;
       animation-delay: 2s, 9s;
+      &.animation-stop {
+        animation: none !important;
+        opacity: 1;
+        transform: none;
+      }
     }
     .cutscene2 {
       left: 10%;
@@ -45,6 +56,11 @@
       animation: fadeIn 1s ease forwards, scaleBig 1s ease forwards;
       animation-delay: 3s, 4s;
       max-width: 300px;
+      &.animation-stop {
+        animation: none !important;
+        opacity: 1;
+        transform: none;
+      }
       img {
         width: 100%;
       }
@@ -58,6 +74,11 @@
       animation: fadeIn 1s ease forwards;
       animation-delay: 5s;
       max-width: 420px;
+      &.animation-stop {
+        animation: none !important;
+        opacity: 1;
+        transform: none;
+      }
       img {
         width: 100%;
       }
@@ -89,6 +110,11 @@
       opacity: 0;
       animation: slideUp 1s ease forwards;
       animation-delay: 14.5s;
+      &.animation-stop {
+        animation: none !important;
+        opacity: 1;
+        transform: none;
+      }
     }
   }
   .process-box {
@@ -104,6 +130,11 @@
       opacity: 0;
       animation: slideUp 3s ease forwards;
       animation-delay: 10s;
+      &.animation-stop {
+        animation: none !important;
+        opacity: 1;
+        transform: none;
+      }
     }
     .trans-items {
       display: flex;
@@ -113,7 +144,11 @@
         max-width: 210px;
         opacity: 0;
         animation: slideInFromLeft 1s ease forwards;
-
+        &.animation-stop {
+          animation: none !important;
+          opacity: 1;
+          transform: none;
+        }
         &:nth-of-type(1) {
           animation-delay: 11s;
         }
@@ -134,7 +169,11 @@
         min-width: 20px;
         opacity: 0;
         animation: slideInFromLeft 1s ease forwards;
-
+        &.animation-stop {
+          animation: none !important;
+          opacity: 1;
+          transform: none;
+        }
         &:nth-of-type(2) {
           animation-delay: 11.5s;
         }

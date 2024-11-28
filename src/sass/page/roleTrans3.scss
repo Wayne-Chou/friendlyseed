@@ -2,6 +2,19 @@
 .cursor-pointer {
   cursor: pointer;
 }
+// 說明標題樣式
+.game-description-title {
+  color: #fff;
+  text-align: center;
+
+  font-family: "Noto Sans TC";
+  font-size: 30px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  letter-spacing: 0.32px;
+  margin-bottom: 10px;
+}
 
 // 劉小帥平面圖
 .floor-plan-box {
@@ -9,12 +22,20 @@
   max-width: 1800px;
   width: 100%;
 
+  &.floor-plan-box-active {
+    .floor-plan {
+      border: none;
+      padding: 0;
+    }
+  }
   .floor-plan {
     display: flex;
     justify-content: space-around;
     opacity: 0;
     animation: fadeIn 1s ease forwards;
     margin-top: 40px;
+    border: 6px solid #000;
+    padding: 40px 0;
     .floor-plan-action {
       display: flex;
       flex-direction: column;
@@ -28,7 +49,37 @@
         }
       }
       .floor-action-animation {
-        animation: fadeIn 1s ease forwards;
+        position: relative;
+        z-index: 4;
+        border: 3px solid transparent;
+        animation: border-appear 0.5s ease forwards;
+        animation-delay: 5.5s;
+        padding: 4px;
+        &.animation-stop {
+          animation: none !important;
+          border: 3px solid #ef858c;
+          &::after {
+            animation: none !important;
+            opacity: 1;
+            transform: none;
+          }
+        }
+
+        &::after {
+          content: "";
+          background-image: url("../img/說明文字圖1.webp");
+          width: 300px;
+          height: 100px;
+          display: block;
+          position: absolute;
+          top: -64%;
+          left: 0;
+          background-size: contain;
+          background-repeat: no-repeat;
+          opacity: 0;
+          animation: fadeInFromBottom 1s ease forwards;
+          animation-delay: 6.5s;
+        }
       }
       .floor-smoke-animation,
       .floor-car-animation,
@@ -38,14 +89,29 @@
       .floor-smoke-animation {
         animation: fadeInFromBottom 1s ease forwards;
         animation-delay: 4s;
+        &.animation-stop {
+          animation: none !important;
+          opacity: 1;
+          transform: none;
+        }
       }
       .floor-car-animation {
         animation: fadeInFromBottom 1s ease forwards;
         animation-delay: 4.5s;
+        &.animation-stop {
+          animation: none !important;
+          opacity: 1;
+          transform: none;
+        }
       }
       .floor-person-animation {
         animation: fadeInFromBottom 1s ease forwards;
         animation-delay: 5s;
+        &.animation-stop {
+          animation: none !important;
+          opacity: 1;
+          transform: none;
+        }
       }
       .floor-plan-action-text {
         height: 207px;
@@ -75,9 +141,9 @@
             font-weight: 700;
             line-height: normal;
             letter-spacing: 1.5px;
-            text-shadow: 2px 2px 0 #ffee57, -2px -2px 0 #ffee57,
-              -2px 2px 0 #ffee57, 2px -2px 0 #ffee57, 2px 0 0 #ffee57,
-              -2px 0 0 #ffee57, 0 2px 0 #ffee57, 0 -2px 0 #ffee57;
+
+            text-shadow: 1px 1px 0 #ffee57, -1px -1px 0 #ffee57,
+              -1px 1px 0 #ffee57, 1px -1px 0 #ffee57;
           }
         }
       }
@@ -87,9 +153,9 @@
         .mamaLi-text2 {
           span {
             color: #ef4e74;
-            text-shadow: 2px 2px 0 #ffee57, -2px -2px 0 #ffee57,
-              -2px 2px 0 #ffee57, 2px -2px 0 #ffee57, 2px 0 0 #ffee57,
-              -2px 0 0 #ffee57, 0 2px 0 #ffee57, 0 -2px 0 #ffee57;
+
+            text-shadow: 1px 1px 0 #ffee57, -1px -1px 0 #ffee57,
+              -1px 1px 0 #ffee57, 1px -1px 0 #ffee57;
           }
         }
       }
@@ -104,12 +170,20 @@
       .floor-plan2-animation,
       .floor-plan3-animation,
       .floor-plan4-animation,
-      .floor-plan5-animation {
+      .floor-plan5-animation,
+      .floor-plan6-animation,
+      .floor-plan7-animation,
+      .floor-plan8-animation,
+      .floor-plan9-animation,
+      .floor-plan11-animation,
+      .floor-plan12-animation,
+      .floor-plan13-animation {
         position: absolute;
       }
       .design-drawing {
         width: 100%;
         animation: fadeIn 1s ease forwards;
+        z-index: -1;
       }
       .floor-plan4-animation {
         animation: fadeInFromBottom 1s ease forwards;
@@ -117,6 +191,11 @@
         opacity: 0;
         bottom: 23%;
         left: -20%;
+        &.animation-stop {
+          animation: none !important;
+          opacity: 1;
+          transform: none;
+        }
         &::after {
           content: "";
           display: inline-block;
@@ -136,6 +215,11 @@
         opacity: 0;
         top: -27px;
         left: 12%;
+        &.animation-stop {
+          animation: none !important;
+          opacity: 1;
+          transform: none;
+        }
         &::after {
           content: "";
           display: inline-block;
@@ -154,16 +238,22 @@
         animation-delay: 2.5s;
         opacity: 0;
         top: -27px;
+        z-index: -1;
+        &.animation-stop {
+          animation: none !important;
+          opacity: 1;
+          transform: none;
+        }
         &::after {
           content: "";
           display: inline-block;
-          width: 70px;
+          width: 55px;
           height: 3px;
           background: #ffee57;
           transform: rotateZ(-59deg);
           position: absolute;
           left: -25px;
-          top: 103%;
+          top: 96%;
           z-index: 10;
         }
       }
@@ -171,8 +261,13 @@
         animation: fadeInFromBottom 1s ease forwards;
         animation-delay: 3s;
         opacity: 0;
-        top: 0;
+        top: 5%;
         right: 5%;
+        &.animation-stop {
+          animation: none !important;
+          opacity: 1;
+          transform: none;
+        }
         &::after {
           content: "";
           display: inline-block;
@@ -192,6 +287,11 @@
         opacity: 0;
         bottom: 4%;
         right: -15%;
+        &.animation-stop {
+          animation: none !important;
+          opacity: 1;
+          transform: none;
+        }
         &::after {
           content: "";
           display: inline-block;
@@ -205,7 +305,94 @@
           z-index: 10;
         }
       }
+      .floor-plan6-animation {
+        left: -23%;
+        top: 21%;
+        opacity: 0;
+        animation: fadeInFromBottom 1s ease forwards;
+        animation-delay: 8s;
+        z-index: 14;
+        &.animation-stop {
+          animation: none !important;
+          opacity: 1;
+          transform: none;
+        }
+      }
+      .floor-plan7-animation {
+        top: 32%;
+        left: 28%;
+        opacity: 0;
+        animation: fadeInFromBottom 1s ease forwards;
+        animation-delay: 13.5s;
+        z-index: 20;
+        &.animation-stop {
+          animation: none !important;
+          opacity: 1;
+          transform: none;
+        }
+      }
+      .floor-plan8-animation {
+        bottom: -1%;
+        right: -5%;
+        opacity: 0;
+        animation: fadeInFromBottom 1s ease forwards;
+        animation-delay: 11s;
+        &.animation-stop {
+          animation: none !important;
+          opacity: 1;
+          transform: none;
+        }
+      }
+      .floor-plan9-animation {
+        left: 20%;
+        top: -1%;
+        opacity: 0;
+        animation: fadeInFromBottom 1s ease forwards;
+        animation-delay: 7.5s;
+        &.animation-stop {
+          animation: none !important;
+          opacity: 1;
+          transform: none;
+        }
+      }
 
+      .floor-plan11-animation {
+        left: -20%;
+        top: 80%;
+        opacity: 0;
+        animation: fadeInFromBottom 1s ease forwards;
+        animation-delay: 9s;
+        z-index: 14;
+        &.animation-stop {
+          animation: none !important;
+          opacity: 1;
+          transform: none;
+        }
+      }
+      .floor-plan12-animation {
+        top: 3%;
+        left: 53%;
+        opacity: 0;
+        animation: fadeInFromBottom 1s ease forwards;
+        animation-delay: 14s;
+        &.animation-stop {
+          animation: none !important;
+          opacity: 1;
+          transform: none;
+        }
+      }
+      .floor-plan13-animation {
+        bottom: -14%;
+        right: -9%;
+        opacity: 0;
+        animation: fadeInFromBottom 1s ease forwards;
+        animation-delay: 12.5s;
+        &.animation-stop {
+          animation: none !important;
+          opacity: 1;
+          transform: none;
+        }
+      }
       .floor-plan1,
       .floor-plan2,
       .floor-plan3,
@@ -238,7 +425,39 @@
   .mamaLi-floor-plan {
     display: flex;
     justify-content: space-around;
-    .mamaLi-action-animation,
+    .mamaLi-action-animation {
+      position: relative;
+      z-index: 4;
+      border: 3px solid transparent;
+      animation: border-appear 0.5s ease forwards;
+      animation-delay: 6.5s;
+      padding: 4px;
+      &.animation-stop {
+        animation: none !important;
+        border: 3px solid #ef858c;
+        &::after {
+          animation: none !important;
+          opacity: 1;
+          transform: none;
+        }
+      }
+      &::after {
+        content: "";
+        background-image: url("../img/說明文字圖1.webp");
+        width: 300px;
+        height: 150px;
+        display: block;
+        position: absolute;
+        top: -82%;
+        left: 0;
+        background-size: contain;
+        background-repeat: no-repeat;
+        opacity: 0;
+        animation: fadeInFromBottom 1s ease forwards;
+        animation-delay: 7s;
+      }
+    }
+
     .mamaLi-design-drawing {
       opacity: 0;
       animation: fadeIn 1s ease forwards;
@@ -247,16 +466,31 @@
       animation: fadeInFromBottom 1s ease forwards;
       animation-delay: 5s;
       opacity: 0;
+      &.animation-stop {
+        animation: none !important;
+        opacity: 1;
+        transform: none;
+      }
     }
     .mamaLi-car-animation {
       animation: fadeInFromBottom 1s ease forwards;
       animation-delay: 5.5s;
       opacity: 0;
+      &.animation-stop {
+        animation: none !important;
+        opacity: 1;
+        transform: none;
+      }
     }
     .mamaLi-person-animation {
       animation: fadeInFromBottom 1s ease forwards;
       animation-delay: 6s;
       opacity: 0;
+      &.animation-stop {
+        animation: none !important;
+        opacity: 1;
+        transform: none;
+      }
     }
     .floor-plan-content {
       .mamaLi-floor1-animation,
@@ -265,15 +499,27 @@
       .mamaLi-floor4-animation,
       .mamaLi-floor5-animation,
       .mamaLi-floor6-animation,
-      .mamaLi-floor7-animation {
+      .mamaLi-floor7-animation,
+      .mamaLi-floor8-animation,
+      .mamaLi-floor9-animation,
+      .mamaLi-floor10-animation,
+      .mamaLi-floor11-animation,
+      .mamaLi-floor12-animation,
+      .mamaLi-floor13-animation,
+      .mamaLi-floor14-animation {
         position: absolute;
       }
       .mamaLi-floor1-animation {
         animation: fadeInFromBottom 1s ease forwards;
         animation-delay: 2s;
         opacity: 0;
-        top: 28%;
+        top: 26%;
         left: -25%;
+        &.animation-stop {
+          animation: none !important;
+          opacity: 1;
+          transform: none;
+        }
         &::after {
           content: "";
           display: inline-block;
@@ -281,7 +527,7 @@
           background-size: cover;
           background-repeat: no-repeat;
           width: 490px;
-          height: 260px;
+          height: 264px;
           position: absolute;
           left: 55%;
           top: 95%;
@@ -291,8 +537,13 @@
         animation: fadeInFromBottom 1s ease forwards;
         animation-delay: 2.5s;
         opacity: 0;
-        top: -12%;
+        top: -14%;
         left: -9%;
+        &.animation-stop {
+          animation: none !important;
+          opacity: 1;
+          transform: none;
+        }
         &::after {
           content: "";
           display: inline-block;
@@ -310,8 +561,13 @@
         animation: fadeInFromBottom 1s ease forwards;
         animation-delay: 3s;
         opacity: 0;
-        top: -9%;
+        top: -10%;
         left: 17%;
+        &.animation-stop {
+          animation: none !important;
+          opacity: 1;
+          transform: none;
+        }
         &::after {
           content: "";
           display: inline-block;
@@ -331,6 +587,11 @@
         opacity: 0;
         right: 6%;
         top: -9%;
+        &.animation-stop {
+          animation: none !important;
+          opacity: 1;
+          transform: none;
+        }
         &::after {
           content: "";
           display: inline-block;
@@ -350,6 +611,11 @@
         opacity: 0;
         right: -13%;
         bottom: 34%;
+        &.animation-stop {
+          animation: none !important;
+          opacity: 1;
+          transform: none;
+        }
         &::after {
           content: "";
           display: inline-block;
@@ -370,6 +636,11 @@
         opacity: 0;
         right: -13%;
         bottom: 0%;
+        &.animation-stop {
+          animation: none !important;
+          opacity: 1;
+          transform: none;
+        }
         &::after {
           content: "";
           display: inline-block;
@@ -389,6 +660,11 @@
         animation-delay: 1.5s;
         opacity: 0;
         left: -25%;
+        &.animation-stop {
+          animation: none !important;
+          opacity: 1;
+          transform: none;
+        }
         &::after {
           content: "";
           display: inline-block;
@@ -403,7 +679,94 @@
           transform: rotateZ(90deg);
         }
       }
+      .mamaLi-floor8-animation {
+        left: -23%;
+        top: 15%;
+        opacity: 0;
 
+        animation: fadeInFromBottom 1s ease forwards;
+
+        animation-delay: 9s;
+        z-index: 5;
+        &.animation-stop {
+          animation: none !important;
+          opacity: 1;
+          transform: none;
+        }
+      }
+      .mamaLi-floor9-animation {
+        top: 32%;
+        left: 28%;
+        opacity: 0;
+        animation: fadeInFromBottom 1s ease forwards;
+        animation-delay: 14.5s;
+        z-index: 7;
+        &.animation-stop {
+          animation: none !important;
+          opacity: 1;
+          transform: none;
+        }
+      }
+      .mamaLi-floor10-animation {
+        bottom: -6%;
+        right: -5%;
+        opacity: 0;
+        animation: fadeInFromBottom 1s ease forwards;
+        animation-delay: 12s;
+        &.animation-stop {
+          animation: none !important;
+          opacity: 1;
+          transform: none;
+        }
+      }
+      .mamaLi-floor11-animation {
+        left: 3%;
+        top: -5%;
+        opacity: 0;
+        animation: fadeInFromBottom 1s ease forwards;
+        animation-delay: 8.5s;
+        &.animation-stop {
+          animation: none !important;
+          opacity: 1;
+          transform: none;
+        }
+      }
+      .mamaLi-floor12-animation {
+        left: -25%;
+        top: 75%;
+        opacity: 0;
+        animation: fadeInFromBottom 1s ease forwards;
+        animation-delay: 10s;
+        &.animation-stop {
+          animation: none !important;
+          opacity: 1;
+          transform: none;
+        }
+      }
+      .mamaLi-floor13-animation {
+        top: 3%;
+        left: 53%;
+        opacity: 0;
+        animation: fadeInFromBottom 1s ease forwards;
+        animation-delay: 15s;
+        &.animation-stop {
+          animation: none !important;
+          opacity: 1;
+          transform: none;
+        }
+      }
+      .mamaLi-floor14-animation {
+        bottom: -14%;
+        right: -9%;
+        opacity: 0;
+        animation: fadeInFromBottom 1s ease forwards;
+        animation-delay: 13.5s;
+        &.animation-stop {
+          animation: none !important;
+          opacity: 1;
+          transform: none;
+        }
+      }
       .mamaLi-floor1,
       .mamaLi-floor2,
       .mamaLi-floor3,
@@ -445,18 +808,32 @@
 
 // 劉小帥按鈕
 .Liu-btn {
-  opacity: 0;
-  animation: fadeInFromBottom 1s ease forwards;
-  animation-delay: 7s;
+  a {
+    opacity: 0;
+    animation: fadeInFromBottom 1s ease forwards;
+    animation-delay: 14.5s;
+    &.animation-stop {
+      animation: none !important;
+      opacity: 1;
+      transform: none;
+    }
+  }
 }
 .mama-btn {
-  animation: fadeInFromBottom 1s ease forwards;
-  animation-delay: 7.5s;
-  opacity: 0;
+  a {
+    animation: fadeInFromBottom 1s ease forwards;
+    animation-delay: 16s;
+    opacity: 0;
+    &.animation-stop {
+      animation: none !important;
+      opacity: 1;
+      transform: none;
+    }
+  }
 }
 
 @media (max-width: 1024px) {
-  .floor-plan-box {
+  .containerBox {
     overflow: hidden;
   }
 }
@@ -464,9 +841,18 @@
 // 劉小帥平面圖
 @media only screen and (min-width: 1280px) and (max-width: 1920px) and (orientation: landscape) {
   .floor-plan-box {
-    margin-top: 80px;
+    max-width: 1440px;
+    margin-top: 20px;
+    &.floor-plan-box-active {
+      margin-top: 80px;
+      max-width: 1800px;
+    }
     .floor-plan {
       justify-content: space-evenly;
+      margin-top: 40px;
+      border: 6px solid #000;
+      padding: 100px 0 20px;
+      margin: 0 30px;
       .floor-plan-action {
         .floor-plan-action-text {
           width: 130px;
@@ -500,6 +886,22 @@
         }
         .floor-action-animation {
           max-width: 110px;
+          position: relative;
+          &::after {
+            content: "";
+            background-image: url("../img/說明文字圖1.webp");
+            width: 300px;
+            height: 150px;
+            display: block;
+            position: absolute;
+            top: -85%;
+            left: 0;
+            background-size: contain;
+            background-repeat: no-repeat;
+            opacity: 0;
+            animation: fadeInFromBottom 1s ease forwards;
+            animation-delay: 6.5s;
+          }
           img {
             width: 100%;
           }
@@ -532,11 +934,11 @@
         }
         .floor-plan1-animation {
           left: 15%;
-          top: -55px;
+          top: -34px;
           &::after {
             width: 220px;
             left: -47%;
-            top: 216%;
+            top: 206%;
           }
           img {
             height: 106px;
@@ -587,6 +989,77 @@
             height: 106px;
           }
         }
+        .floor-plan6-animation {
+          left: -23%;
+          top: 8%;
+          opacity: 0;
+          animation: fadeInFromBottom 1s ease forwards;
+          animation-delay: 8s;
+          img {
+            width: 500px;
+          }
+        }
+        .floor-plan7-animation {
+          top: 32%;
+          left: 28%;
+          opacity: 0;
+          animation: fadeInFromBottom 1s ease forwards;
+          animation-delay: 13.5s;
+          img {
+            width: 500px;
+          }
+        }
+        .floor-plan8-animation {
+          bottom: 3%;
+          right: -5%;
+          opacity: 0;
+          animation: fadeInFromBottom 1s ease forwards;
+          animation-delay: 12s;
+          img {
+            width: 500px;
+          }
+        }
+        .floor-plan9-animation {
+          left: 24%;
+          top: -3%;
+          opacity: 0;
+          animation: fadeInFromBottom 1s ease forwards;
+          animation-delay: 7.5s;
+          img {
+            width: 80px;
+          }
+        }
+
+        .floor-plan11-animation {
+          left: -20%;
+          top: 64%;
+          opacity: 0;
+          animation: fadeInFromBottom 1s ease forwards;
+          animation-delay: 9s;
+          img {
+            width: 300px;
+          }
+        }
+        .floor-plan12-animation {
+          top: 3%;
+          left: 53%;
+          opacity: 0;
+          animation: fadeInFromBottom 1s ease forwards;
+          animation-delay: 14s;
+          img {
+            width: 300px;
+          }
+        }
+        .floor-plan13-animation {
+          bottom: -6%;
+          right: -7%;
+          opacity: 0;
+          animation: fadeInFromBottom 1s ease forwards;
+          animation-delay: 12.5s;
+          img {
+            width: 80px;
+          }
+        }
         .floor-plan1 {
           width: 130px;
 
@@ -626,11 +1099,83 @@
 // 劉小帥平面圖
 @media (orientation: landscape) and (max-width: 1280px) {
   .floor-plan-box {
+    max-width: 1440px;
+
     margin-top: 20px;
     .floor-plan {
+      padding: 80px 0 50px;
+      margin: 0 30px;
+      &.align-items {
+        align-items: center;
+        padding: 80px 0 0;
+        .floor-plan-content {
+          .floor-plan1-animation {
+            top: -147px;
+          }
+          .floor-plan2-animation {
+            top: -123px;
+            left: 40%;
+          }
+          .floor-plan3-animation {
+            right: 2%;
+            top: -42%;
+          }
+          .floor-plan4-animation {
+            left: -19%;
+            bottom: 22%;
+          }
+          .floor-plan5-animation {
+            bottom: 8%;
+            right: -16%;
+          }
+          .floor-plan6-animation {
+            left: -23%;
+            top: -7%;
+          }
+          .floor-plan7-animation {
+            top: 17%;
+            left: 38%;
+          }
+          .floor-plan8-animation {
+            bottom: -7%;
+          }
+          .floor-plan9-animation {
+            left: 24%;
+            top: -38%;
+          }
+          .floor-plan11-animation {
+            left: -10%;
+            top: 62%;
+          }
+          .floor-plan12-animation {
+            top: -13%;
+            left: 58%;
+          }
+          .floor-plan13-animation {
+            bottom: -21%;
+            right: -9%;
+          }
+        }
+      }
       .floor-plan-action {
         .floor-action-animation {
           max-width: 110px;
+          position: relative;
+          &::after {
+            content: "";
+            background-image: url("../img/說明文字圖1.webp");
+            width: 300px;
+            height: 100px;
+            display: block;
+            position: absolute;
+            top: -84%;
+            left: 0;
+            background-size: contain;
+            background-repeat: no-repeat;
+            opacity: 0;
+            animation: fadeInFromBottom 1s ease forwards;
+            animation-delay: 5.5s;
+          }
           img {
             width: 100%;
           }
@@ -738,6 +1283,54 @@
             top: 79%;
           }
         }
+        .floor-plan6-animation {
+          left: -23%;
+          top: 35%;
+          img {
+            width: 380px;
+          }
+        }
+        .floor-plan7-animation {
+          top: 47%;
+          left: 38%;
+          img {
+            width: 380px;
+          }
+        }
+        .floor-plan8-animation {
+          bottom: -1%;
+          img {
+            width: 480px;
+          }
+        }
+        .floor-plan9-animation {
+          left: 24%;
+          top: 20%;
+          img {
+            width: 80px;
+          }
+        }
+        .floor-plan11-animation {
+          left: -10%;
+          top: 77%;
+          img {
+            width: 200px;
+          }
+        }
+        .floor-plan12-animation {
+          top: 27%;
+          left: 58%;
+          img {
+            width: 200px;
+          }
+        }
+        .floor-plan13-animation {
+          bottom: -10%;
+          right: -9%;
+          img {
+            width: 80px;
+          }
+        }
         .floor-plan1 {
           top: 10%;
           left: 13%;
@@ -793,6 +1386,132 @@
 @media (orientation: landscape) and (max-width: 960px) {
   .floor-plan-box {
     .floor-plan {
+      &.align-items {
+        align-items: normal;
+        padding: 80px 0 50px;
+        .floor-plan-content {
+          .floor-plan1-animation {
+            max-width: 90px;
+            max-height: 90px;
+            left: 12%;
+            top: 6px;
+            &::after {
+              width: 130px;
+              left: -21%;
+              top: 178%;
+            }
+            img {
+              width: 100%;
+              height: 100%;
+            }
+          }
+          .floor-plan2-animation {
+            max-width: 90px;
+            max-height: 90px;
+            top: 30px;
+            left: 42%;
+            &::after {
+              width: 35px;
+              left: -23px;
+            }
+            img {
+              width: 100%;
+              height: 100%;
+            }
+          }
+          .floor-plan3-animation {
+            max-width: 85px;
+            max-height: 85px;
+            right: 3%;
+            top: 11%;
+            &::after {
+              width: 95px;
+              top: 122%;
+              left: -5%;
+            }
+            img {
+              width: 100%;
+              height: 100%;
+            }
+          }
+          .floor-plan4-animation {
+            max-width: 90px;
+            max-height: 90px;
+            left: -12%;
+            bottom: 18%;
+            &::after {
+              width: 20px;
+              left: 93%;
+            }
+            img {
+              width: 100%;
+              height: 100%;
+            }
+          }
+          .floor-plan5-animation {
+            max-width: 90px;
+            max-height: 90px;
+            bottom: 7%;
+            right: -9%;
+            &::after {
+              width: 95px;
+              left: -96%;
+              top: 78%;
+            }
+            img {
+              width: 100%;
+              height: 100%;
+            }
+          }
+          .floor-plan6-animation {
+            left: -11%;
+            top: 23%;
+            img {
+              width: 300px;
+            }
+          }
+          .floor-plan7-animation {
+            top: 44%;
+            left: 35%;
+            img {
+              width: 300px;
+            }
+          }
+          .floor-plan8-animation {
+            img {
+              width: 300px;
+            }
+          }
+          .floor-plan9-animation {
+            left: 24%;
+            top: 4%;
+            img {
+              width: 60px;
+            }
+          }
+          .floor-plan11-animation {
+            left: -10%;
+            top: 74%;
+            img {
+              width: 180px;
+            }
+          }
+          .floor-plan12-animation {
+            top: 20%;
+            left: 59%;
+            img {
+              width: 180px;
+            }
+          }
+          .floor-plan13-animation {
+            bottom: -17%;
+            right: -9%;
+            img {
+              width: 60px;
+            }
+          }
+        }
+      }
       .floor-plan-action {
         .floor-plan-action-text {
           width: 70px;
@@ -817,6 +1536,22 @@
         }
         .floor-action-animation {
           max-width: 70px;
+          position: relative;
+          &::after {
+            content: "";
+            background-image: url("../img/說明文字圖1.webp");
+            width: 180px;
+            height: 100px;
+            display: block;
+            position: absolute;
+            top: -80%;
+            left: 0;
+            background-size: contain;
+            background-repeat: no-repeat;
+            opacity: 0;
+            animation: fadeInFromBottom 1s ease forwards;
+            animation-delay: 5.5s;
+          }
         }
         .floor-smoke-animation {
           max-width: 70px;
@@ -838,79 +1573,7 @@
         .floor-plan-img {
           max-width: 430px;
         }
-        .floor-plan1-animation {
-          max-width: 90px;
-          max-height: 90px;
-          left: 12%;
-          top: 6px;
-          &::after {
-            width: 130px;
-            left: -21%;
-            top: 178%;
-          }
-          img {
-            width: 100%;
-            height: 100%;
-          }
-        }
-        .floor-plan2-animation {
-          max-width: 90px;
-          max-height: 90px;
-          top: 30px;
-          left: 42%;
-          &::after {
-            width: 35px;
-            left: -23px;
-          }
-          img {
-            width: 100%;
-            height: 100%;
-          }
-        }
-        .floor-plan3-animation {
-          max-width: 85px;
-          max-height: 85px;
-          right: 3%;
-          top: 11%;
-          &::after {
-            width: 95px;
-            top: 122%;
-            left: -5%;
-          }
-          img {
-            width: 100%;
-            height: 100%;
-          }
-        }
-        .floor-plan4-animation {
-          max-width: 90px;
-          max-height: 90px;
-          left: -12%;
-          bottom: 18%;
-          &::after {
-            width: 20px;
-            left: 93%;
-          }
-          img {
-            width: 100%;
-            height: 100%;
-          }
-        }
-        .floor-plan5-animation {
-          max-width: 90px;
-          max-height: 90px;
-          bottom: 7%;
-          right: -9%;
-          &::after {
-            width: 95px;
-            left: -96%;
-            top: 78%;
-          }
-          img {
-            width: 100%;
-            height: 100%;
-          }
-        }
+
         .floor-plan1 {
           width: 90px;
           height: auto;
@@ -948,6 +1611,21 @@
   .floor-plan-box {
     .mamaLi-floor-plan {
       .floor-plan-action {
+        .mamaLi-smoke-animation {
+          img {
+            width: 110px;
+          }
+        }
+        .mamaLi-car-animation {
+          img {
+            width: 110px;
+          }
+        }
+        .mamaLi-person-animation {
+          img {
+            width: 110px;
+          }
+        }
         .mamaLi-text {
           max-width: 100px;
           max-height: 100px;
@@ -984,6 +1662,19 @@
         }
         .mamaLi-action-animation {
           max-width: 110px;
+          position: relative;
+          &::after {
+            content: "";
+            background-image: url("../img/說明文字圖1.webp");
+            width: 300px;
+            height: 150px;
+            display: block;
+            position: absolute;
+            top: -78%;
+            left: 0;
+            background-size: contain;
+            background-repeat: no-repeat;
+          }
           img {
             width: 100%;
           }
@@ -1056,10 +1747,10 @@
           }
         }
         .mamaLi-floor3-animation {
-          top: -20%;
+          top: -17%;
           left: 20%;
           &::after {
-            height: 60px;
+            height: 35px;
           }
         }
         .mamaLi-floor4-animation {
@@ -1101,6 +1792,68 @@
             top: -71%;
           }
         }
+        .mamaLi-floor8-animation {
+          left: -23%;
+          top: 8%;
+
+          img {
+            width: 500px;
+          }
+        }
+        .mamaLi-floor9-animation {
+          top: 32%;
+          left: 28%;
+          opacity: 0;
+
+          img {
+            width: 500px;
+          }
+        }
+        .mamaLi-floor10-animation {
+          bottom: 3%;
+          right: -1%;
+          opacity: 0;
+
+          img {
+            width: 500px;
+          }
+        }
+        .mamaLi-floor11-animation {
+          left: 11%;
+          top: -8%;
+          opacity: 0;
+
+          img {
+            width: 80px;
+          }
+        }
+        .mamaLi-floor12-animation {
+          left: -20%;
+          top: 64%;
+          opacity: 0;
+
+          img {
+            width: 300px;
+          }
+        }
+        .mamaLi-floor13-animation {
+          top: 3%;
+          left: 53%;
+          opacity: 0;
+
+          img {
+            width: 300px;
+          }
+        }
+        .mamaLi-floor14-animation {
+          bottom: -5%;
+          right: -3%;
+          opacity: 0;
+
+          img {
+            width: 80px;
+          }
+        }
         .mamaLi-floor1 {
           top: 48%;
           left: -9%;
@@ -1136,11 +1889,29 @@
 @media (orientation: landscape) and (max-width: 1280px) {
   .floor-plan-box {
     .mamaLi-floor-plan {
-      justify-content: space-evenly;
-      margin-top: 60px;
+      justify-content: space-around;
+
       .floor-plan-action {
+        .mamaLi-smoke-animation {
+          img {
+            width: 110px;
+          }
+        }
+        .mamaLi-car-animation {
+          img {
+            width: 110px;
+          }
+        }
+        .mamaLi-person-animation {
+          img {
+            width: 110px;
+          }
+        }
         .mamaLi-action-animation {
           width: 110px;
+          &::after {
+            top: -78%;
+          }
           img {
             width: 100%;
           }
@@ -1223,15 +1994,25 @@
           }
         }
         .mamaLi-floor2-animation {
-          top: -17%;
-          left: -1%;
+          top: 1%;
+          left: -6%;
           &::after {
-            width: 53px;
-            height: 44px;
+            content: "";
+            display: inline-block;
+            background-image: url("../img/李媽媽線4.webp");
+            background-size: cover;
+            background-repeat: no-repeat;
+            width: 2px;
+            height: 70px;
+            position: absolute;
+            left: 97%;
+            top: 33%;
+            transform: rotateZ(90deg);
+            z-index: -1;
           }
         }
         .mamaLi-floor3-animation {
-          top: -20%;
+          top: -17%;
           left: 20%;
           &::after {
             height: 60px;
@@ -1275,6 +2056,55 @@
             height: 250px;
             left: 158%;
             z-index: -1;
+          }
+        }
+        .mamaLi-floor8-animation {
+          left: -7%;
+          top: 29%;
+          img {
+            width: 380px;
+          }
+        }
+        .mamaLi-floor9-animation {
+          top: 44%;
+          left: 35%;
+          img {
+            width: 380px;
+          }
+        }
+        .mamaLi-floor10-animation {
+          bottom: -2%;
+          right: -2%;
+          img {
+            width: 480px;
+          }
+        }
+        .mamaLi-floor11-animation {
+          left: 5%;
+          top: 10%;
+          img {
+            width: 80px;
+          }
+        }
+        .mamaLi-floor12-animation {
+          left: 2%;
+          top: 75%;
+          img {
+            width: 200px;
+          }
+        }
+        .mamaLi-floor13-animation {
+          top: 23%;
+          left: 53%;
+          img {
+            width: 200px;
+          }
+        }
+        .mamaLi-floor14-animation {
+          bottom: -11%;
+          right: -2%;
+          img {
+            width: 80px;
           }
         }
         .mamaLi-floor1 {
@@ -1348,7 +2178,23 @@
 @media (orientation: landscape) and (max-width: 960px) {
   .floor-plan-box {
     .mamaLi-floor-plan {
+      margin-top: 24px;
       .floor-plan-action {
+        .mamaLi-smoke-animation {
+          img {
+            width: 70px;
+          }
+        }
+        .mamaLi-car-animation {
+          img {
+            width: 70px;
+          }
+        }
+        .mamaLi-person-animation {
+          img {
+            width: 70px;
+          }
+        }
         .mamaLi-text {
           width: 90px;
           height: 90px;
@@ -1370,11 +2216,23 @@
           width: 70px;
           height: 70px;
         }
+        .mamaLi-action-animation {
+          max-width: 90px;
+          &::after {
+            content: "";
+            background-image: url("../img/說明文字圖1.webp");
+            width: 180px;
+            height: 100px;
+            display: block;
+            position: absolute;
+            top: -60%;
+            left: 0;
+            background-size: contain;
+            background-repeat: no-repeat;
+          }
+        }
       }
 
-      .mamaLi-action-animation {
-        max-width: 90px;
-      }
       .floor-plan-content {
         .mama-floor-img {
           width: 430px;
@@ -1416,7 +2274,7 @@
           width: 80px;
         }
         .mamaLi-floor1-animation {
-          top: 48%;
+          top: 46%;
           left: -13%;
           &::after {
             width: 247px;
@@ -1427,23 +2285,33 @@
           }
         }
         .mamaLi-floor2-animation {
-          top: 1%;
-          left: -3%;
+          top: 16%;
+          left: -8%;
           &::after {
-            width: 42px;
-            height: 44px;
+            content: "";
+            display: inline-block;
+            background-image: url("../img/李媽媽線4.webp");
+            background-size: cover;
+            background-repeat: no-repeat;
+            width: 2px;
+            height: 70px;
+            position: absolute;
+            left: 97%;
+            top: 10%;
+            transform: rotateZ(90deg);
+            z-index: -1;
           }
         }
         .mamaLi-floor3-animation {
-          top: -3%;
+          top: -1%;
           left: 19%;
           &::after {
-            height: 60px;
+            height: 30px;
           }
         }
         .mamaLi-floor4-animation {
           right: -3%;
-          top: 17%;
+          top: 14%;
           &::after {
             top: -63%;
             left: -65%;
@@ -1475,6 +2343,55 @@
           bottom: 5%;
           &::after {
             height: 158px;
+          }
+        }
+        .mamaLi-floor8-animation {
+          left: -19%;
+          top: 36%;
+          img {
+            width: 300px;
+          }
+        }
+        .mamaLi-floor9-animation {
+          top: 52%;
+          left: 35%;
+          img {
+            width: 300px;
+          }
+        }
+        .mamaLi-floor10-animation {
+          bottom: -7%;
+          right: -5%;
+          img {
+            width: 300px;
+          }
+        }
+        .mamaLi-floor11-animation {
+          left: 1%;
+          top: 19%;
+          img {
+            width: 60px;
+          }
+        }
+        .mamaLi-floor12-animation {
+          left: -15%;
+          top: 83%;
+          img {
+            width: 180px;
+          }
+        }
+        .mamaLi-floor13-animation {
+          top: 26%;
+          left: 53%;
+          img {
+            width: 180px;
+          }
+        }
+        .mamaLi-floor14-animation {
+          bottom: -15%;
+          right: -12%;
+          img {
+            width: 60px;
           }
         }
         .mamaLi-floor1 {

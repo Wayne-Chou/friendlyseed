@@ -23,6 +23,12 @@
       2px -2px 0 #fff, 2px 0 0 #fff, -2px 0 0 #fff, 0 2px 0 #fff, 0 -2px 0 #fff;
   }
 }
+.qrcode-img {
+  max-width: 800px;
+  width: 100%;
+  margin: 20px auto 0;
+  text-align: center;
+}
 // 老鷹位置
 .eagle {
   position: absolute;

@@ -367,43 +367,6 @@ module.exports = {
       filename: "member-page.html",
       chunks: ["mains", "main"],
     }),
-    // 個人劉遊戲操作說明頁
-    new HtmlWebpackPlugin({
-      template: path.resolve(__dirname, "./src/game-description-page-liu.html"),
-      minify: false,
-      filename: "game-description-page-liu.html",
-      chunks: ["mains", "main"],
-    }),
-    // 個人李媽媽遊戲操作說明頁
-    new HtmlWebpackPlugin({
-      template: path.resolve(
-        __dirname,
-        "./src/game-description-page-mama.html"
-      ),
-      minify: false,
-      filename: "game-description-page-mama.html",
-      chunks: ["mains", "main"],
-    }),
-    // 登入劉遊戲操作說明頁
-    new HtmlWebpackPlugin({
-      template: path.resolve(
-        __dirname,
-        "./src/login-game-description-page-liu.html"
-      ),
-      minify: false,
-      filename: "login-game-description-page-liu.html",
-      chunks: ["mains", "main"],
-    }),
-    // 登入李媽媽遊戲操作說明頁
-    new HtmlWebpackPlugin({
-      template: path.resolve(
-        __dirname,
-        "./src/login-game-description-page-mama.html"
-      ),
-      minify: false,
-      filename: "login-game-description-page-mama.html",
-      chunks: ["mains", "main"],
-    }),
 
     new HtmlWebpackPartialsPlugin({
       path: path.join(__dirname, "./src/layout/header.html"),

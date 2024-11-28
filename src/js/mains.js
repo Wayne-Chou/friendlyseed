@@ -1,6 +1,7 @@
 import good from "../img/good博士.webp";
 import accessibility from "../img/無障礙.webp";
 import homepicture from "../img/首頁圖.webp";
+import homepicture2 from "../img/首頁圖動畫.svg";
 import indexBac from "../img/首頁背景.webp";
 import personalBtn from "../img/首頁個人按鈕.webp";
 import groupBtn from "../img/首頁分組按鈕.webp";
@@ -178,6 +179,19 @@ import scorearrow from "../img/計分箭頭.webp";
 import gamedescriptionliu from "../img/劉遊戲操作說明圖.webp";
 import gamedescriptionmama from "../img/李媽媽遊戲操作說明圖.webp";
 import qrcodetext from "../img/qrcode文字.webp";
+import handpointingup from "../img/hand-pointing-up.webp";
+
+import directionsimg1 from "../img/說明圖2.webp";
+import directionsimg2 from "../img/說明圖3.webp";
+import directionsimg3 from "../img/說明圖4.webp";
+import directionsimg4 from "../img/說明文字圖2.webp";
+import directionsimg5 from "../img/說明文字圖1.webp";
+import directionsimg6 from "../img/說明文字圖3.webp";
+import directionsimg7 from "../img/說明圖1.webp";
+import directionsimg8 from "../img/說明圖5.webp";
+import directionsimg9 from "../img/說明圖6.webp";
+import directionsimg10 from "../img/說明圖7.webp";
+import playIcon from "../img/play-icon.webp";
 // 漢堡選單開關
 let hamburgerIcon = document.querySelector(".hamburger-icon");
 let headerNav = document.querySelector(".header-nav");
@@ -222,4 +236,107 @@ $(document).ready(function () {
   $(window).on("resize", function () {
     checkOrientation();
   });
+});
+
+// 跳過動畫按鈕
+
+document.addEventListener("DOMContentLoaded", () => {
+  const stopButton = document.querySelector(".stop-animation-btn");
+
+  if (stopButton) {
+    stopButton.addEventListener("click", () => {
+      const elements = document.querySelectorAll(`
+        .containerBox .choose-box, 
+        .choose-title, 
+        .choose-item a, 
+        .arrow, 
+        .choose-text,
+        .transitions-img, 
+        .cutscene1, 
+        .cutscene2, 
+        .cutscene3, 
+        .cutscene4,
+        .trans-btns a, 
+        .trans-title, 
+        .trans-item,
+        .action-img-box,
+        .role-name-img,
+        .role-person,
+        .role-text1,
+        .role-text2,
+        .role1-btns a,
+        .action-img,
+        .work-rest,
+        .work-rest-title,
+        .mamaLi-title,
+        .work-img1,
+        .Liuarr1,
+        .work-img2,
+        .Liuarr2,
+        .work-img6,
+        .Liuarr3,
+        .work-img5,
+        .Liuarr4,
+        .work-img3,
+        .work-img4,
+        .work-rest-action-img,
+        .work-rest-btn a,
+        .mama-btn a,
+        .mamaLi-action-img,
+        .mamaLi-work-img1,
+        .mamaLi-work-img2,
+        .mamaLi-work-img3,
+        .mamaLi-work-img4,
+        .mamaLi-work-img5,
+        .mamaLi-work-img6,
+        .mamaLi-work-img7,
+        .mamaLi-work-img8,
+        .mamaLi-arr1,
+        .mamaLi-arr2,
+        .mamaLi-arr3,
+        .mamaLi-arr4,
+        .mamaLi-arr5,
+        .mamaLi-arr6,
+        .floor-plan1-animation,
+        .floor-plan2-animation,
+        .floor-plan3-animation,
+        .floor-plan4-animation,
+        .floor-plan5-animation,
+        .floor-plan6-animation,
+        .floor-plan7-animation,
+        .floor-plan8-animation,
+        .floor-plan9-animation,
+        .floor-plan11-animation,
+        .floor-plan12-animation,
+        .floor-plan13-animation,
+        .floor-smoke-animation,
+        .floor-car-animation,
+        .floor-person-animation,
+        .Liu-btn a,
+        .floor-action-animation,
+        .mamaLi-action-animation,
+        .mamaLi-smoke-animation,
+        .mamaLi-car-animation,
+        .mamaLi-person-animation,
+        .mamaLi-floor1-animation,
+        .mamaLi-floor2-animation,
+        .mamaLi-floor3-animation,
+        .mamaLi-floor4-animation,
+        .mamaLi-floor5-animation,
+        .mamaLi-floor6-animation,
+        .mamaLi-floor7-animation,
+        .mamaLi-floor8-animation,
+        .mamaLi-floor9-animation,
+        .mamaLi-floor10-animation,
+        .mamaLi-floor11-animation,
+        .mamaLi-floor12-animation,
+        .mamaLi-floor13-animation,
+        .mamaLi-floor14-animation
+      `);
+
+      elements.forEach((element) => {
+        element.classList.add("animation-stop");
+      });
+    });
+  }
 });

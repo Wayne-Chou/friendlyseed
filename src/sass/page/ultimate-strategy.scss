@@ -54,4 +54,25 @@
       }
     }
   }
+  .button-group {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    a {
+      display: block;
+      text-decoration: none;
+      color: #fff;
+      font-family: "Noto Sans TC";
+      font-size: 26px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: normal;
+      letter-spacing: 0.208px;
+      border: 5px solid #fff;
+      text-align: center;
+      background: #f9be00;
+      margin-bottom: 20px;
+      padding: 10px 20px;
+    }
+  }
 }

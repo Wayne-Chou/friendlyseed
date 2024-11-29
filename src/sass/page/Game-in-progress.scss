@@ -40,6 +40,26 @@
     width: 100%;
   }
 }
+.return-btn {
+  text-align: center;
+  margin-top: 20px;
+  button {
+    border: 5px solid #fff;
+    display: inline-block;
+    background: #f9be00;
+    color: #fff;
+    font-family: "Noto Sans TC";
+    font-size: 26px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 0.208px;
+    padding: 10px 70px;
+    width: 100%;
+    max-width: 340px;
+    cursor: pointer;
+  }
+}
 
 @media (orientation: landscape) and (max-width: 1280px) {
   .height-style-2 {
@@ -63,8 +83,21 @@
       }
     }
   }
+  .return-btn {
+    button {
+      padding: 10px 40px;
+      font-size: 20px;
+    }
+  }
 }
 
+@media (orientation: landscape) and (max-width: 960px) {
+  .return-btn {
+    button {
+      max-width: 200px;
+    }
+  }
+}
 @media (orientation: landscape) and (max-width: 700px) {
   .containerBox {
     .game-results-btn {

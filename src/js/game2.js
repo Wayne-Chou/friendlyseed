@@ -133,7 +133,28 @@ document.addEventListener("DOMContentLoaded", () => {
   const cards = document.querySelectorAll(".cards");
   // 已被選取卡牌位置
   const selectActions = document.querySelectorAll(".Select-action");
+  const submitBtn = document.getElementById("submitBtn");
+  // 檢查是否有卡片被選取並計算
+  const hasSelectedCards = () => {
+    let hasCards = false;
 
+    // 檢查選取區域是否有卡牌
+    selectActions.forEach((selectAction) => {
+      if (selectAction.querySelectorAll("img.cards").length > 0) {
+        hasCards = true;
+      }
+    });
+
+    return hasCards;
+  };
+
+  // 當選取區塊沒有卡片不能送出
+  submitBtn.addEventListener("click", (event) => {
+    if (!hasSelectedCards()) {
+      event.preventDefault(); // 阻止跳轉
+      alert("未選取卡片，無法送出！");
+    }
+  });
   // 讀取SessionStorage中的已選取卡牌資料
   const loadSelectedCardsFromSessionStorage = () => {
     const storedCards =

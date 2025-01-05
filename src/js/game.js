@@ -215,7 +215,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const value = parseInt(card.getAttribute("data-value"), 10);
       // 取得卡片顏色
       const color = card.getAttribute("data-color");
-      // 判斷是否應該添加disabled
+      // 判斷是否應該添加option-disabled
       if (
         // 總分小於卡片值且卡片沒有被選取
         (total < value && !card.classList.contains("active")) ||
@@ -223,12 +223,12 @@ document.addEventListener("DOMContentLoaded", () => {
         (greenCardSelected &&
           color === "green" &&
           !card.classList.contains("active"))
-        // 哪個條件成立就加上disabled
+        // 哪個條件成立就加上option-disabled
       ) {
-        card.classList.add("disabled");
-        // 否則移除disabled
+        card.classList.add("option-disabled");
+        // 否則移除option-disabled
       } else {
-        card.classList.remove("disabled");
+        card.classList.remove("option-disabled");
       }
     });
   };

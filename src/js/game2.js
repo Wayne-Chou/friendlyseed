@@ -261,15 +261,15 @@ document.addEventListener("DOMContentLoaded", () => {
 
       if (
         // 總分小於卡片值且卡片沒有被選取
-        // 已選取2張綠色卡片後，將其他綠色卡片設為disabled
+        // 已選取2張綠色卡片後，將其他綠色卡片設為option-disabled
         (total < value && !card.classList.contains("active")) ||
         (greenCardCount >= 2 &&
           color === "green" &&
           !card.classList.contains("active"))
       ) {
-        card.classList.add("disabled");
+        card.classList.add("option-disabled");
       } else {
-        card.classList.remove("disabled");
+        card.classList.remove("option-disabled");
       }
     });
   };

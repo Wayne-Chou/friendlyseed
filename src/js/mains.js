@@ -340,3 +340,19 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 });
+document.addEventListener("DOMContentLoaded", function () {
+  const selectElement = document.getElementById("group-select");
+
+  if (selectElement) {
+    //  change 事件
+    selectElement.addEventListener("change", function () {
+      const selectedOption = selectElement.options[selectElement.selectedIndex];
+
+      // 如果選中項不是已禁用，則禁用該選項
+      if (!selectedOption.disabled) {
+        selectedOption.disabled = true; // 禁用選項
+        selectedOption.classList.add("disabled"); // 添加樣式
+      }
+    });
+  }
+});

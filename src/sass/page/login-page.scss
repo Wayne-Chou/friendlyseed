@@ -27,41 +27,49 @@
         letter-spacing: 0.12px;
       }
     }
-    .name {
-      color: #00517a;
-      font-family: "Noto Sans TC";
-      font-size: 15px;
-      font-style: normal;
-      font-weight: 400;
-      line-height: normal;
-      letter-spacing: 0.12px;
-      position: relative;
-      padding: 14px 0;
+    .name-logout {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      .name {
+        color: #00517a;
+        font-family: "Noto Sans TC";
+        font-size: 15px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        letter-spacing: 0.12px;
+        position: relative;
+        padding: 14px 0;
 
-      &:hover {
+        &:hover {
+          .name-dropdown {
+            display: block;
+          }
+        }
         .name-dropdown {
-          display: block;
+          position: absolute;
+          background: rgba(255, 255, 255, 0.4);
+          padding: 10px;
+          text-align: center;
+          top: 48px;
+          display: none;
+          a {
+            display: inline-block;
+            width: 100%;
+            text-decoration: none;
+            color: #00517a;
+            font-family: "Noto Sans TC";
+            font-size: 15px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: normal;
+            letter-spacing: 0.12px;
+          }
         }
       }
-      .name-dropdown {
-        position: absolute;
-        background: rgba(255, 255, 255, 0.4);
-        padding: 10px;
-        text-align: center;
-        top: 48px;
-        display: none;
-        a {
-          display: inline-block;
-          width: 100%;
-          text-decoration: none;
-          color: #00517a;
-          font-family: "Noto Sans TC";
-          font-size: 15px;
-          font-style: normal;
-          font-weight: 400;
-          line-height: normal;
-          letter-spacing: 0.12px;
-        }
+      .login-out {
+        cursor: pointer;
       }
     }
   }

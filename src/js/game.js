@@ -124,7 +124,7 @@ document.addEventListener("DOMContentLoaded", () => {
   submitBtn.addEventListener("click", (event) => {
     if (!hasSelectedCards()) {
       event.preventDefault(); // 阻止跳轉
-      alert("未選取卡片，無法送出！");
+      alert("尚未選取行動，無法送出！");
     }
   });
   // 讀取SessionStorage中的已選取卡牌資料

@@ -339,4 +339,15 @@ document.addEventListener("DOMContentLoaded", () => {
       });
     });
   }
+  // 分組頁面檢查選單是否為空值
+  const form = document.querySelector("form");
+  const groupSelect = document.getElementById("group-select");
+
+  form.addEventListener("submit", function (event) {
+    // 檢查下拉選單值是否為空
+    if (groupSelect.value === "") {
+      event.preventDefault(); // 阻止表單提交
+      alert("請選擇一個組別！");
+    }
+  });
 });
